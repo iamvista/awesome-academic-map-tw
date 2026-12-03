@@ -10,10 +10,10 @@ const root = new URL("../", import.meta.url).pathname;
 const files = [];
 (function walk(d) {
   for (const f of readdirSync(d)) {
-    if (f.startsWith(".") && f !== ".github" || f === "node_modules") continue;
+    if (f.startsWith(".") && f !== ".github" || ["node_modules", "zh-CN", "en", "ja"].includes(f)) continue;
     const p = join(d, f);
     if (statSync(p).isDirectory()) walk(p);
-    else if (/\.md$/.test(f) || f === "curated.json") files.push(p);
+    else if ((/\.md$/.test(f) && f !== "glossary.md") || f === "curated.json") files.push(p); // 譯名表含日文「台」
   }
 })(root);
 

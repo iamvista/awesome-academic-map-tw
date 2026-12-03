@@ -4,6 +4,10 @@
 [![語言：繁體中文](https://img.shields.io/badge/語言-繁體中文-blue.svg)](README.md)
 [![線上版：研究者基地](https://img.shields.io/badge/線上版-researcher.tw-1f3a5f.svg)](https://researcher.tw/)
 
+<!-- BEGIN:lang -->
+**繁體中文**｜[简体中文](zh-CN/README.md)｜[English](en/README.md)｜[日本語](ja/README.md)
+<!-- END:lang -->
+
 給臺灣研究生、博士後與大學教師的開源資源地圖：照研究實際推進的順序，一站一站整理**該讀什麼、能用什麼工具、AI 的界線在哪裡**。
 
 <!-- BEGIN:stats -->

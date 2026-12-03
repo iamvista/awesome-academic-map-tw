@@ -15,8 +15,11 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - run: npm ci
       - name: 產生檔案與 data/ 一致
         run: node scripts/build.mjs --check
+      - name: 多語版本（簡體自動轉換一致、英日譯文齊全、連結與錨點有效）
+        run: node scripts/i18n.mjs --check
       - name: 中文用字
         run: node scripts/lint-zh.mjs
       - name: 失效連結

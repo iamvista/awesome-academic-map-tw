@@ -1,0 +1,12 @@
+{
+  "name": "awesome-ai-academic-research-zh",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs && node scripts/i18n.mjs",
+    "check": "node scripts/build.mjs --check && node scripts/i18n.mjs --check && node scripts/lint-zh.mjs"
+  },
+  "devDependencies": {
+    "opencc-js": "1.4.2"
+  }
+}
