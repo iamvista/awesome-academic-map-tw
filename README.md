@@ -1,13 +1,13 @@
 # AI 賦能學術研究與寫作：研究生與研究者的資源地圖
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](LICENSE)
-[![語言：繁體中文](https://img.shields.io/badge/語言-繁體中文-blue.svg)](#)
+[![語言：繁體中文](https://img.shields.io/badge/語言-繁體中文-blue.svg)](README.md)
 [![線上版：研究者基地](https://img.shields.io/badge/線上版-researcher.tw-1f3a5f.svg)](https://researcher.tw/)
 
 給臺灣研究生、博士後與大學教師的開源資源地圖：照研究實際推進的順序，一站一站整理**該讀什麼、能用什麼工具、AI 的界線在哪裡**。
 
 <!-- BEGIN:stats -->
-10 站路線｜77 項外部工具｜8 支免費小工具｜6 堂免費課｜21 個卡關情境
+10 站路線｜76 項外部工具｜8 支免費小工具｜6 堂免費課｜21 個卡關情境
 <!-- END:stats -->
 
 ---
@@ -82,7 +82,7 @@
 
 ## 全部資源一覽
 
-- 🧰 **[學術研究工具總表](RESOURCES.md)**：依研究流程八個階段整理的外部工具，每項寫明做什麼、什麼時候用、價格與限制。
+- 🧰 **[學術研究工具總表](RESOURCES.md)**：依研究流程分成八類的工具清單（這是工具分類，和上面的十站路線不同），每項寫明做什麼、什麼時候用與價格。
 - 🏠 **研究者基地自製的免費小工具**：[研究提問鷹架、文獻回顧矩陣、摘要串燒偵測、AI 使用揭露＋倫理自檢等](https://researcher.tw/tools/)，瀏覽器內執行、免註冊。
 - 🎓 **[六堂免費線上課](https://researcher.tw/free/)**：分得清、讀得懂、寫得住、問得準、做得動、投得中，免帳號。
 - 🗺️ **[論文卡關地圖](https://researcher.tw/thesis-map/)**：用研究生說得出口的卡關句子當入口，每題附今天就能做的第一步。
@@ -97,7 +97,7 @@
 
 歡迎補充工具、更正過期資訊、回報失效連結。收錄標準與格式見 [CONTRIBUTING.md](CONTRIBUTING.md)。
 
-最簡單的貢獻方式：[開一個 issue](../../issues/new/choose)，告訴我們哪裡錯了、哪裡缺了。
+最簡單的貢獻方式：[開一個 issue](https://github.com/iamvista/awesome-ai-academic-research-zh/issues/new/choose)，告訴我們哪裡錯了、哪裡缺了。
 
 ## 關於這份地圖
 
@@ -105,7 +105,7 @@
 
 > 研究者不是一顆孤星，在這裡看得見整片星空。
 
-**利益揭露**：本 repo 列有維護者自製的付費手冊與課程，一律標示「作者自製」，集中在 [HANDBOOKS.md](HANDBOOKS.md) 與各站末尾。外部工具的收錄與維護者沒有任何金錢往來。
+**利益揭露**：本 repo 列有維護者自製的付費手冊與課程，一律標示「作者自製」，集中在 [HANDBOOKS.md](HANDBOOKS.md) 與各站末尾。外部工具的收錄與維護者沒有任何金錢往來；資源總表裡標示 🏠 的是維護者自製的免費工具。
 
 ## 授權與引用
 

@@ -2,7 +2,7 @@
 
 # 學術研究工具總表
 
-依研究流程的 8 個階段整理 77 項外部工具。收錄標準與更新原則見研究者基地的[內容方法](https://researcher.tw/methodology/)；線上版可以篩選免費、開源、中文：[研究者基地資源庫](https://researcher.tw/resources/)。
+依研究流程的 8 個階段整理 77 項工具，其中 76 項外部工具、1 項標示 🏠 的是本 repo 維護者自製的免費工具。收錄標準與更新原則見研究者基地的[內容方法](https://researcher.tw/methodology/)；線上版可以篩選免費、開源、中文：[研究者基地資源庫](https://researcher.tw/resources/)。
 
 > 列在這裡不代表推薦你全部用。每個階段挑一兩個順手的就夠了。所有 AI 工具都不是文獻資料庫，書目一律要自己查證。
 
@@ -57,7 +57,7 @@
 | [Obsidian](https://obsidian.md/) | 以雙向連結為核心的知識庫 | 想建立一套跨年度、能持續長大的個人研究知識庫 | 免費＋付費 |
 | [Heptabase](https://heptabase.com/) | 在白板上攤開整個研究脈絡 | 概念太多理不清，需要把它們攤開在桌面上重新排列 | 付費 |
 | [Hypothesis](https://web.hypothes.is/) | 在任何網頁上做公開標註 | 帶讀書會或研究小組共讀同一篇論文 | 免費 |
-| [SciSpace](https://scispace.com/) | 一站式的 AI 研究工作臺 | 想在一個地方跑完從找文獻到寫初稿，不想在好幾個工具之間搬資料 | 免費＋付費 |
+| [SciSpace](https://scispace.com/) | 一站式的 AI 研究工作臺 | 想在一個地方從找文獻、讀文獻到整理素材，不想在好幾個工具之間搬資料 | 免費＋付費 |
 
 每項的限制與提醒見[研究者基地資源庫](https://researcher.tw/resources/#stage-read-and-note)。
 
@@ -145,8 +145,8 @@
 | [Elsevier JournalFinder](https://journalfinder.elsevier.com/) | 用摘要配對合適的期刊 | 稿子寫完了，還沒決定要投哪一本 | 免費 |
 | [Turnitin](https://www.turnitin.com/) | 學位論文的相似度比對標準 | 學位論文口試前，系上要求附上原創性比對報告 | 機構授權 |
 | [ORCID](https://orcid.org/) | 研究者的全球唯一識別碼 | 第一次投國際期刊，系統要求填 ORCID | 免費 |
-| [AI 使用揭露產生器](https://researcher.tw/tools/ai-disclosure/) | 三分鐘產出投稿用的 AI 揭露聲明 | 投稿系統跳出「請說明 AI 使用情形」欄位，不知道怎麼寫 | 免費 |
-| [Stanford Agentic Reviewer](https://paperreview.ai/) | 投稿前先讓 AI 審一次 | 稿子投出去之前，想先知道審稿人可能會攻哪裡 | 免費 |
+| 🏠 [AI 使用揭露產生器](https://researcher.tw/tools/ai-disclosure/)（作者自製） | 依你實際的 AI 用途起草揭露聲明 | 投稿系統跳出「請說明 AI 使用情形」欄位，不知道怎麼寫 | 免費 |
+| [Stanford Agentic Reviewer](https://paperreview.ai/) | 投稿前先讓 AI 審一次 | 稿子投出去之前，想先知道審稿人可能在哪裡提出疑問 | 免費 |
 | [Open policy finder](https://openpolicyfinder.jisc.ac.uk/) | 查期刊的開放取用政策 | 想把接受稿放上 arXiv 或機構典藏，但不確定會不會違約 | 免費 |
 | [JANE](https://jane.biosemantics.org/) | 用摘要找生醫期刊 | 生醫論文寫完了，想知道除了心目中那本還有哪些期刊適合 | 免費 |
 

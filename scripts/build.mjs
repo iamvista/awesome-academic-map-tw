@@ -22,6 +22,15 @@ const tools = read("data/tools.json");
 const learn = read("data/learn.json");
 const map = read("data/thesis-map.json");
 
+// 同步資料的措辭覆寫（見 curated.json 的 overrides）
+const ov = curated.overrides ?? {};
+const applyOv = (list, key, table) => list.forEach((x) => Object.assign(x, table?.[x[key]] ?? {}));
+applyOv(resources, "id", ov.resources);
+applyOv(tools, "slug", ov.tools);
+applyOv(free.courses, "title", ov.courses);
+const isOwn = (r) => r.tags?.includes("自製工具");
+const externalCount = resources.filter((r) => !isOwn(r)).length;
+
 const SITE = "https://researcher.tw";
 const DECK = "https://deck.researcher.tw";
 const GEN = "<!-- 本檔由 scripts/build.mjs 自動產生，請改 data/ 後重跑，不要手改 -->";
@@ -70,7 +79,7 @@ const resourceEntry = (r) => {
   const tags = r.tags?.length ? `｜${r.tags.join("、")}` : "";
   const reads = (r.articles ?? []).map((s) => `[延伸閱讀](${url.article(s)})`).join("、");
   return [
-    `#### [${r.name}](${r.url})`,
+    `#### ${isOwn(r) ? "🏠 " : ""}[${r.name}](${r.url})${isOwn(r) ? "（作者自製）" : ""}`,
     "",
     `- **做什麼**：${r.tagline}`,
     `- **什麼時候用**：${r.useCase}`,
@@ -177,7 +186,7 @@ for (const r of curated.roles) {
 
 {
   const L = [GEN, "", "# 學術研究工具總表", ""];
-  L.push(`依研究流程的 ${stagesMeta.length} 個階段整理 ${resources.length} 項外部工具。收錄標準與更新原則見研究者基地的[內容方法](https://researcher.tw/methodology/)；線上版可以篩選免費、開源、中文：[研究者基地資源庫](https://researcher.tw/resources/)。`, "");
+  L.push(`依研究流程的 ${stagesMeta.length} 個階段整理 ${resources.length} 項工具，其中 ${externalCount} 項外部工具、${resources.length - externalCount} 項標示 🏠 的是本 repo 維護者自製的免費工具。收錄標準與更新原則見研究者基地的[內容方法](https://researcher.tw/methodology/)；線上版可以篩選免費、開源、中文：[研究者基地資源庫](https://researcher.tw/resources/)。`, "");
   L.push("> 列在這裡不代表推薦你全部用。每個階段挑一兩個順手的就夠了。所有 AI 工具都不是文獻資料庫，書目一律要自己查證。", "");
   L.push("## 目錄", "");
   for (const m of stagesMeta) L.push(`- [${m.name}](#${m.name.toLowerCase().replace(/\s/g, "-")})（${resources.filter((r) => r.stage === m.name).length} 項）`);
@@ -185,7 +194,7 @@ for (const r of curated.roles) {
   for (const m of stagesMeta) {
     const list = resources.filter((r) => r.stage === m.name);
     L.push(`## ${m.name}`, "", m.intro, "", "| 工具 | 做什麼 | 什麼時候用 | 價格 |", "|---|---|---|---|");
-    for (const r of list) L.push(`| [${r.name}](${r.url}) | ${r.tagline} | ${r.useCase} | ${r.pricing} |`);
+    for (const r of list) L.push(`| ${isOwn(r) ? "🏠 " : ""}[${r.name}](${r.url})${isOwn(r) ? "（作者自製）" : ""} | ${r.tagline} | ${r.useCase} | ${r.pricing} |`);
     L.push("", `每項的限制與提醒見[研究者基地資源庫](${url.resStage(m.slug)})。`, "");
   }
   emit("RESOURCES.md", L.join("\n"));
@@ -196,8 +205,8 @@ for (const r of curated.roles) {
 {
   const L = [GEN, "", "# 延伸：研究者手冊與課程（作者自製）", ""];
   L.push("> **利益揭露**：這一頁列的是本 repo 維護者 Vista（研究者基地站長）自己做的付費商品與課程。放在這裡，是因為它們和本 repo 的免費內容用的是同一套方法；不代表比其他資源好，也不是走完路線的必要條件。", "");
-  L.push("## 這八本手冊的共同承諾", "", ...hb.promises.map((p) => `- ${p}`), "");
-  L.push("價格與創始名額會變動，一律以商品頁為準。全部手冊的介紹也可以在研究者基地的[手冊頁](https://researcher.tw/handbooks/)看。", "");
+  L.push("## 這八本手冊的共同承諾", "", ...hb.promises.filter((p) => !p.includes("付款")).map((p) => `- ${p}`), "");
+  L.push("價格以商品頁為準。全部手冊的介紹也可以在研究者基地的[手冊頁](https://researcher.tw/handbooks/)看。", "");
   L.push("## 八本手冊（依研究流程排序）", "");
   hb.books.forEach((b) => L.push(handbookBlock(b.key, "handbooks-page").replace(/^### /, `### ${b.stage}｜`)));
   L.push("## 合購與搭配工具", "");
@@ -219,7 +228,7 @@ for (const r of curated.roles) {
     tasks: ["| 你現在想…… | 從這一站開始 |", "|---|---|", ...curated.tasks.map(([t, no]) => { const s = must(stageByNo, no, "tasks"); return `| ${t} | [第 ${s.no} 站｜${s.title}](${fileOf(s)}) |`; })].join("\n"),
     stages: ["| 站 | 主題 | 走完你能 |", "|---|---|---|", ...STAGES.map((s) => `| ${s.no} | [${s.title}](${fileOf(s)}) | ${s.outcome} |`)].join("\n"),
     roles: curated.roles.map((r) => `- **[${r.title}](roles/${r.slug}.md)**：${r.focus}`).join("\n"),
-    stats: `${STAGES.length} 站路線｜${resources.length} 項外部工具｜${tools.length} 支免費小工具｜${free.courses.length} 堂免費課｜${map.symptoms.length} 個卡關情境`,
+    stats: `${STAGES.length} 站路線｜${externalCount} 項外部工具｜${tools.length} 支免費小工具｜${free.courses.length} 堂免費課｜${map.symptoms.length} 個卡關情境`,
   };
   const path = "README.md";
   let md = readFileSync(new URL(path, root), "utf8");

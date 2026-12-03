@@ -7,20 +7,57 @@
       "title": "先修：AI 用在研究裡的界線",
       "solves": "還沒開始用 AI 之前，先知道哪些事可以交出去、哪些事一定要自己做，以及用了之後怎麼交代。",
       "outcome": "說得出學術界的三條紅線，能替自己的研究畫一張「我主導、AI 輔助、AI 代勞」的界線圖。",
-      "resourceStages": ["通用 AI 助理"],
-      "symptoms": [],
-      "tools": ["ai-boundary"],
-      "learn": ["phd-not-prompt"],
-      "courses": ["分得清"],
-      "articles": [
-        ["grad-students-use-ai", "研究生該怎麼用 AI 才不踩線"],
-        ["phd-not-prompt", "博士的 P 不是 prompt"],
-        ["ai-research-seven-checks", "研究生用 AI 做研究前先過七道檢查"],
-        ["dont-copy-ai-citations", "論文腳註裡的 Gemini 分享連結"],
-        ["chatgpt-intro-retracted-paper", "論文開頭忘記刪的 ChatGPT 開場白"]
+      "resourceStages": [
+        "通用 AI 助理"
       ],
-      "videos": [["f8Fxn4p7Foc", "研究生用 AI 之前，先過這七道檢查"]],
-      "decks": [["phd-not-prompt", "博士的 P 不是 prompt：研究生的判斷力保衛戰"], ["ai-academic-pitfalls", "一小時寫完論文的指令，錯在哪裡"]],
+      "symptoms": [],
+      "tools": [
+        "ai-boundary"
+      ],
+      "learn": [
+        "phd-not-prompt"
+      ],
+      "courses": [
+        "分得清"
+      ],
+      "articles": [
+        [
+          "grad-students-use-ai",
+          "研究生該怎麼用 AI 才不踩線"
+        ],
+        [
+          "phd-not-prompt",
+          "博士的 P 不是 prompt"
+        ],
+        [
+          "ai-research-seven-checks",
+          "研究生用 AI 做研究前先過七道檢查"
+        ],
+        [
+          "dont-copy-ai-citations",
+          "論文腳註裡的 Gemini 分享連結"
+        ],
+        [
+          "chatgpt-intro-retracted-paper",
+          "論文開頭忘記刪的 ChatGPT 開場白"
+        ]
+      ],
+      "videos": [
+        [
+          "f8Fxn4p7Foc",
+          "研究生用 AI 之前，先過這七道檢查"
+        ]
+      ],
+      "decks": [
+        [
+          "phd-not-prompt",
+          "博士的 P 不是 prompt：研究生的判斷力保衛戰"
+        ],
+        [
+          "ai-academic-pitfalls",
+          "一小時寫完論文的指令，錯在哪裡"
+        ]
+      ],
       "handbooks": [],
       "redline": "研究問題、詮釋判斷、作者掛名、引用查證與定案，這四件事不交給 AI。",
       "selfCheck": [
@@ -28,7 +65,7 @@
         "交出去的每一段文字，我都能逐字為它負責。",
         "我知道自己系所、期刊或研討會對 AI 使用的規定寫在哪裡。"
       ],
-      "tryIt": "打開 AI 協作界線卡，把你目前研究的八個環節各放到光譜上。把落在「AI 代勞」的環節抄下來，下週和指導教授討論其中一項。"
+      "tryIt": "打開 AI 協作界線卡，把你目前研究的八個環節各放到光譜上。落在「AI 代勞」的環節，多半要收回來自己做；把它們抄下來，下週和指導教授討論怎麼調整。"
     },
     {
       "no": "01",
@@ -37,20 +74,56 @@
       "solves": "從一個模糊的興趣，收斂成一句回答得了、別人也在乎的研究問題。",
       "outcome": "寫得出一頁研究備忘錄：研究問題一句話、為什麼重要、和既有研究差在哪。",
       "resourceStages": [],
-      "symptoms": ["topic-too-broad", "so-what", "no-gap"],
-      "tools": ["research-prompt", "good-question"],
-      "learn": [],
-      "courses": ["問得準"],
-      "articles": [
-        ["how-to-start-your-thesis", "教授叫你先寫點東西，到底要寫什麼"],
-        ["thesis-read-note-think-write", "題目還沒定，就能開始寫論文"],
-        ["research-prompt-scaffold", "別再叫 AI 幫你整理論文主題"],
-        ["tools-workflow-guide", "教授說題目太大之後：六支免費工具"],
-        ["grad-school-first-month-decoder", "聽不懂教授、找不到方向"]
+      "symptoms": [
+        "topic-too-broad",
+        "so-what",
+        "no-gap"
       ],
-      "videos": [["VIih6kkd8_4", "讀、記、想、寫的四步循環"]],
-      "decks": [["grad-school-first-month-decoder", "聽不懂教授、找不到方向"]],
-      "handbooks": ["prompt"],
+      "tools": [
+        "research-prompt",
+        "good-question"
+      ],
+      "learn": [],
+      "courses": [
+        "問得準"
+      ],
+      "articles": [
+        [
+          "how-to-start-your-thesis",
+          "教授叫你先寫點東西，到底要寫什麼"
+        ],
+        [
+          "thesis-read-note-think-write",
+          "題目還沒定，就能開始寫論文"
+        ],
+        [
+          "research-prompt-scaffold",
+          "別再叫 AI 幫你整理論文主題"
+        ],
+        [
+          "tools-workflow-guide",
+          "教授說題目太大之後：六支免費工具"
+        ],
+        [
+          "grad-school-first-month-decoder",
+          "聽不懂教授、找不到方向"
+        ]
+      ],
+      "videos": [
+        [
+          "VIih6kkd8_4",
+          "讀、記、想、寫的四步循環"
+        ]
+      ],
+      "decks": [
+        [
+          "grad-school-first-month-decoder",
+          "聽不懂教授、找不到方向"
+        ]
+      ],
+      "handbooks": [
+        "prompt"
+      ],
       "redline": "研究問題由你決定。AI 可以追問、可以指出問題太大，但「要研究什麼」不能由它選。",
       "selfCheck": [
         "研究問題能寫成一句問句，裡面的每個名詞都說得出定義。",
@@ -65,22 +138,60 @@
       "title": "找文獻：從關鍵字到引文網絡",
       "solves": "把研究問題拆成檢索式，在兩種以上的來源查過，再沿引文網絡找出關鍵節點。",
       "outcome": "有一份每筆都查過 DOI 或出處、說得出為什麼收錄的候選書目。",
-      "resourceStages": ["找文獻"],
-      "symptoms": ["search-keywords"],
+      "resourceStages": [
+        "找文獻"
+      ],
+      "symptoms": [
+        "search-keywords"
+      ],
       "tools": [],
       "learn": [],
       "courses": [],
       "articles": [
-        ["what-is-literature", "文獻是什麼？"],
-        ["ai-literature-exploration-five-steps", "用 AI 找文獻，別再叫它「給我十篇」"],
-        ["ai-agent-literature-search", "找文獻為什麼該用 AI Agent"],
-        ["research-rabbit-guide", "Research Rabbit 怎麼用"],
-        ["publish-or-perish-guide", "Publish or Perish 怎麼用"],
-        ["buy-or-borrow-academic-books", "研究生的書該買還是該借"]
+        [
+          "what-is-literature",
+          "文獻是什麼？"
+        ],
+        [
+          "ai-literature-exploration-five-steps",
+          "用 AI 找文獻，別再叫它「給我十篇」"
+        ],
+        [
+          "ai-agent-literature-search",
+          "找文獻為什麼該用 AI Agent"
+        ],
+        [
+          "research-rabbit-guide",
+          "Research Rabbit 怎麼用"
+        ],
+        [
+          "publish-or-perish-guide",
+          "Publish or Perish 怎麼用"
+        ],
+        [
+          "buy-or-borrow-academic-books",
+          "研究生的書該買還是該借"
+        ]
       ],
-      "videos": [["IC7ZZ9wDJu4", "用 AI 找文獻別再叫它「給我十篇」"]],
-      "decks": [["what-is-literature", "文獻是什麼？"], ["lit-search-skill", "從零開發文獻搜尋 Skill"]],
-      "handbooks": ["agent"],
+      "videos": [
+        [
+          "IC7ZZ9wDJu4",
+          "用 AI 找文獻別再叫它「給我十篇」"
+        ]
+      ],
+      "decks": [
+        [
+          "what-is-literature",
+          "文獻是什麼？"
+        ],
+        [
+          "lit-search-skill",
+          "從零開發文獻搜尋 Skill"
+        ]
+      ],
+      "handbooks": [
+        "agent"
+      ],
       "redline": "AI 憑記憶列出的文獻一律當成待查證。每一筆都要回到資料庫、DOI 或原文確認存在，確認前不進書目。",
       "selfCheck": [
         "檢索式寫得出來：概念之間用 AND，同義詞之間用 OR。",
@@ -95,20 +206,61 @@
       "title": "讀文獻與筆記：讀得懂、記得住、找得回",
       "solves": "決定先讀哪一篇、怎麼讀，並把讀過的東西寫成日後找得回來的筆記。",
       "outcome": "有一張「論文 × 維度」的文獻矩陣，看得出哪些研究一致、哪些分歧。",
-      "resourceStages": ["讀文獻與筆記"],
-      "symptoms": ["too-many-pdfs", "forgot-source", "unfamiliar-method"],
-      "tools": ["litmatrix", "output-note"],
-      "learn": ["grad-reading-and-weekly-presentation"],
-      "courses": ["讀得懂"],
-      "articles": [
-        ["exam-first-reading", "讀文獻前，先寫考卷"],
-        ["grad-reading-and-weekly-presentation", "研究生怎麼讀文獻跟報告指定閱讀"],
-        ["gemini-notebook-research-guide", "Gemini Notebook 學術用法指南"],
-        ["ai-academic-research-copilot-system", "打造可重複運作的學術副駕駛"]
+      "resourceStages": [
+        "讀文獻與筆記"
       ],
-      "videos": [["23pYNt6FQQc", "讀文獻前，先寫考卷"]],
-      "decks": [["grad-reading-and-weekly-presentation", "研究生怎麼讀文獻跟報告指定閱讀"], ["gemini-notebook-research-guide", "Gemini Notebook 學術用法指南"]],
-      "handbooks": ["gemini"],
+      "symptoms": [
+        "too-many-pdfs",
+        "forgot-source",
+        "unfamiliar-method"
+      ],
+      "tools": [
+        "litmatrix",
+        "output-note"
+      ],
+      "learn": [
+        "grad-reading-and-weekly-presentation"
+      ],
+      "courses": [
+        "讀得懂"
+      ],
+      "articles": [
+        [
+          "exam-first-reading",
+          "讀文獻前，先寫考卷"
+        ],
+        [
+          "grad-reading-and-weekly-presentation",
+          "研究生怎麼讀文獻跟報告指定閱讀"
+        ],
+        [
+          "gemini-notebook-research-guide",
+          "Gemini Notebook 學術用法指南"
+        ],
+        [
+          "ai-academic-research-copilot-system",
+          "打造可重複運作的學術副駕駛"
+        ]
+      ],
+      "videos": [
+        [
+          "23pYNt6FQQc",
+          "讀文獻前，先寫考卷"
+        ]
+      ],
+      "decks": [
+        [
+          "grad-reading-and-weekly-presentation",
+          "研究生怎麼讀文獻跟報告指定閱讀"
+        ],
+        [
+          "gemini-notebook-research-guide",
+          "Gemini Notebook 學術用法指南"
+        ]
+      ],
+      "handbooks": [
+        "gemini"
+      ],
       "redline": "AI 摘要不能取代你讀原文。要引用的句子、數字與頁碼，一律回到原文核對。",
       "selfCheck": [
         "每篇讀之前，先寫下它要回答我研究問題的哪一部分。",
@@ -123,20 +275,44 @@
       "title": "管文獻與引用：讓書目自己排好",
       "solves": "用書目管理工具收文獻、做標註、在 Word 裡插入引用，最後一哩不用熬夜排參考文獻。",
       "outcome": "全部引用都來自書目管理工具，參考文獻清單一鍵產生，格式符合系所或期刊規定。",
-      "resourceStages": ["管文獻與引用"],
-      "symptoms": ["fake-citation"],
+      "resourceStages": [
+        "管文獻與引用"
+      ],
+      "symptoms": [
+        "fake-citation"
+      ],
       "tools": [],
       "learn": [],
       "courses": [],
       "articles": [
-        ["zotero-beginner-guide", "別再讓文獻淹沒你：Zotero 入門"],
-        ["zotero-mcp-guide", "Zotero MCP 完整教學"],
-        ["thesis-citation-workflow", "註腳對到眼睛快瞎掉？"],
-        ["apa-mla-citation-tools", "APA、MLA 論文格式不用背"]
+        [
+          "zotero-beginner-guide",
+          "別再讓文獻淹沒你：Zotero 入門"
+        ],
+        [
+          "zotero-mcp-guide",
+          "Zotero MCP 完整教學"
+        ],
+        [
+          "thesis-citation-workflow",
+          "註腳對到眼睛快瞎掉？"
+        ],
+        [
+          "apa-mla-citation-tools",
+          "APA、MLA 論文格式不用背"
+        ]
       ],
       "videos": [],
-      "decks": [["paperbrain", "PaperBrain 論文腦"]],
-      "handbooks": ["agent", "prompt"],
+      "decks": [
+        [
+          "paperbrain",
+          "PaperBrain 論文腦"
+        ]
+      ],
+      "handbooks": [
+        "agent",
+        "prompt"
+      ],
       "redline": "書目欄位由書目管理工具和原始出處決定，不讓 AI 憑印象補作者、年份或頁碼。",
       "selfCheck": [
         "論文裡每一筆引用都對得到書目管理工具裡的條目。",
@@ -152,19 +328,47 @@
       "solves": "把「甲說、乙說、丙說」改寫成以概念為中心、有比較、有立場的文獻回顧。",
       "outcome": "每一段的第一句都是論點，段落裡比較了一致與分歧，說得出和自己研究的關係。",
       "resourceStages": [],
-      "symptoms": ["summary-chain", "review-structure"],
-      "tools": ["summary-chain"],
+      "symptoms": [
+        "summary-chain",
+        "review-structure"
+      ],
+      "tools": [
+        "summary-chain"
+      ],
       "learn": [],
       "courses": [],
       "articles": [
-        ["literature-review-guide", "文獻探討到底在做什麼？"],
-        ["literature-review-chinese-terms", "Literature review 中文怎麼說？"],
-        ["literature-review-well-parable", "淺談文獻探討：鑿井人的三個春天"],
-        ["claude-literature-review-prompts", "十條 Claude 文獻回顧提示詞"]
+        [
+          "literature-review-guide",
+          "文獻探討到底在做什麼？"
+        ],
+        [
+          "literature-review-chinese-terms",
+          "Literature review 中文怎麼說？"
+        ],
+        [
+          "literature-review-well-parable",
+          "淺談文獻探討：鑿井人的三個春天"
+        ],
+        [
+          "claude-literature-review-prompts",
+          "十條 Claude 文獻回顧提示詞"
+        ]
       ],
       "videos": [],
-      "decks": [["literature-review-guide", "文獻探討到底在做什麼？"], ["literature-review-chinese-terms", "Literature review 中文怎麼說？"]],
-      "handbooks": ["gemini"],
+      "decks": [
+        [
+          "literature-review-guide",
+          "文獻探討到底在做什麼？"
+        ],
+        [
+          "literature-review-chinese-terms",
+          "Literature review 中文怎麼說？"
+        ]
+      ],
+      "handbooks": [
+        "gemini"
+      ],
       "redline": "比較與詮釋是你的貢獻。AI 可以指出哪一段是串燒，但「這些研究合起來代表什麼」要你自己寫。",
       "selfCheck": [
         "每段第一句的主詞是概念或論點，不是作者名字。",
@@ -179,19 +383,43 @@
       "title": "研究設計與資料分析：問題、資料、分析對得上",
       "solves": "確認研究問題、資料、分析方法和結論彼此對得上，分析可重現，圖表看得懂。",
       "outcome": "有一張研究對齊表，每個研究問題都對得到一種資料與一種分析；分析程式與資料留有紀錄。",
-      "resourceStages": ["資料分析與方法", "製圖與數據公開"],
-      "symptoms": ["coding-start", "design-mismatch"],
+      "resourceStages": [
+        "資料分析與方法",
+        "製圖與數據公開"
+      ],
+      "symptoms": [
+        "coding-start",
+        "design-mismatch"
+      ],
       "tools": [],
       "learn": [],
-      "courses": ["做得動"],
+      "courses": [
+        "做得動"
+      ],
       "articles": [
-        ["ai-survey-interview-check", "請 AI 檢查問卷，跑三次結果都不同"],
-        ["jasp-statistics-guide", "JASP 怎麼用？"],
-        ["vibe-coding-research-tools", "研究生與大學教師的 Vibe Coding 入門"]
+        [
+          "ai-survey-interview-check",
+          "請 AI 檢查問卷，跑三次結果都不同"
+        ],
+        [
+          "jasp-statistics-guide",
+          "JASP 怎麼用？"
+        ],
+        [
+          "vibe-coding-research-tools",
+          "研究生與大學教師的 Vibe Coding 入門"
+        ]
       ],
       "videos": [],
-      "decks": [["research-copilot", "讓 AI Agent 當你的研究副駕駛"]],
-      "handbooks": ["method"],
+      "decks": [
+        [
+          "research-copilot",
+          "讓 AI Agent 當你的研究副駕駛"
+        ]
+      ],
+      "handbooks": [
+        "method"
+      ],
       "redline": "AI 不產生任何數字。統計由你的軟體在本機跑，可識別個人的原始資料不上傳到雲端 AI，質性主題的命名與詮釋由你自己做。",
       "selfCheck": [
         "每個研究問題都對得到一種資料與一種分析方法。",
@@ -206,22 +434,67 @@
       "title": "寫作與潤稿：寫得出來、改得下去",
       "solves": "跨過開頭那一段，排出寫作進度，用 AI 改稿而不是換掉你的稿子。",
       "outcome": "有一份按週排定的寫作進度；改稿時留得住自己的論點與語氣。",
-      "resourceStages": ["寫作與潤稿"],
-      "symptoms": [],
-      "tools": ["thesis-planner"],
-      "learn": [],
-      "courses": ["寫得住"],
-      "articles": [
-        ["claude-thesis-writing", "用 Claude 寫論文：八個環節哪些能交給 AI"],
-        ["ai-research-prompt-tested", "AI 為什麼會捏造文獻？120 次實測"],
-        ["ai-flavor-academic-writing", "學術寫作的 AI 味"],
-        ["abstract-writing-guide", "論文摘要到底要寫什麼？"],
-        ["thesis-daily-five-habits", "論文卡在開機那一刻"],
-        ["thesis-procrastination-treatment", "論文寫作拖延症療癒手冊"]
+      "resourceStages": [
+        "寫作與潤稿"
       ],
-      "videos": [["tlhpwe9_YI0", "論文卡在開機那一刻"]],
-      "decks": [["abstract-writing-guide", "論文摘要到底要寫什麼？"], ["thesis-procrastination-treatment", "洞察寫作抗拒：論文寫作拖延症患者的療癒手冊"], ["grad-school-term-paper-guide", "研究所的期末報告怎麼寫"]],
-      "handbooks": ["prompt", "agent"],
+      "symptoms": [],
+      "tools": [
+        "thesis-planner"
+      ],
+      "learn": [],
+      "courses": [
+        "寫得住"
+      ],
+      "articles": [
+        [
+          "claude-thesis-writing",
+          "用 Claude 寫論文：八個環節哪些能交給 AI"
+        ],
+        [
+          "ai-research-prompt-tested",
+          "AI 為什麼會捏造文獻？120 次實測"
+        ],
+        [
+          "ai-flavor-academic-writing",
+          "學術寫作的 AI 味"
+        ],
+        [
+          "abstract-writing-guide",
+          "論文摘要到底要寫什麼？"
+        ],
+        [
+          "thesis-daily-five-habits",
+          "論文卡在開機那一刻"
+        ],
+        [
+          "thesis-procrastination-treatment",
+          "論文寫作拖延症療癒手冊"
+        ]
+      ],
+      "videos": [
+        [
+          "tlhpwe9_YI0",
+          "論文卡在開機那一刻"
+        ]
+      ],
+      "decks": [
+        [
+          "abstract-writing-guide",
+          "論文摘要到底要寫什麼？"
+        ],
+        [
+          "thesis-procrastination-treatment",
+          "洞察寫作抗拒：論文寫作拖延症患者的療癒手冊"
+        ],
+        [
+          "grad-school-term-paper-guide",
+          "研究所的期末報告怎麼寫"
+        ]
+      ],
+      "handbooks": [
+        "prompt",
+        "agent"
+      ],
       "redline": "論點與詮釋要是你的。請 AI 改句子、指出不清楚的地方可以；請它產出論點再由你修飾文字，就越線了。",
       "selfCheck": [
         "AI 改過的段落，我比對過前後差異，沒有被改掉的意思。",
@@ -237,22 +510,54 @@
       "solves": "把每週進度報告、研討會發表與學位口試準備好，讓討論落在值得討論的事上。",
       "outcome": "投影片每頁標題都是結論句；口試前列得出最可能被問的題目，而且每一題都出聲練過。",
       "resourceStages": [],
-      "symptoms": ["axis-question", "wordy-slides", "behind-schedule", "know-but-cant-say", "predict-questions", "follow-up-panic", "defense-time"],
+      "symptoms": [
+        "axis-question",
+        "wordy-slides",
+        "behind-schedule",
+        "know-but-cant-say",
+        "predict-questions",
+        "follow-up-panic",
+        "defense-time"
+      ],
       "tools": [],
       "learn": [],
       "courses": [],
       "articles": [
-        ["progress-report-clarity", "進度報告十分鐘"],
-        ["conference-talk-mindset", "研討會發表不是縮小版口試"],
-        ["conference-talk-slide-craft", "12 分鐘的研討會簡報怎麼做"],
-        ["conference-talk-delivery", "上臺發表的那 15 分鐘與之後"],
-        ["slide-text-and-backup-slides", "投影片的字愈塞愈多？"],
-        ["thesis-defense-prep", "論文口試準備"],
-        ["paper-academic-poster-skill", "研究者的學術海報救星"]
+        [
+          "progress-report-clarity",
+          "進度報告十分鐘"
+        ],
+        [
+          "conference-talk-mindset",
+          "研討會發表不是縮小版口試"
+        ],
+        [
+          "conference-talk-slide-craft",
+          "12 分鐘的研討會簡報怎麼做"
+        ],
+        [
+          "conference-talk-delivery",
+          "上臺發表的那 15 分鐘與之後"
+        ],
+        [
+          "slide-text-and-backup-slides",
+          "投影片的字愈塞愈多？"
+        ],
+        [
+          "thesis-defense-prep",
+          "論文口試準備"
+        ],
+        [
+          "paper-academic-poster-skill",
+          "研究者的學術海報救星"
+        ]
       ],
       "videos": [],
       "decks": [],
-      "handbooks": ["slides", "defense"],
+      "handbooks": [
+        "slides",
+        "defense"
+      ],
       "redline": "AI 可以扮演陌生讀者或口委來提問，但答案與講稿要你自己寫、自己講。",
       "selfCheck": [
         "每一頁投影片的標題都是一句結論。",
@@ -267,21 +572,54 @@
       "title": "投稿、揭露與審查回覆",
       "solves": "選對期刊、照實寫 AI 使用揭露，收到審查意見後有條理地修改與回覆，被拒時轉投。",
       "outcome": "有一份照實寫的 AI 使用揭露聲明，以及每則意見都對得到修訂處的回覆信。",
-      "resourceStages": ["投稿與口試"],
-      "symptoms": ["reviewer-comments", "ai-disclosure"],
-      "tools": ["ai-disclosure"],
+      "resourceStages": [
+        "投稿與口試"
+      ],
+      "symptoms": [
+        "reviewer-comments",
+        "ai-disclosure"
+      ],
+      "tools": [
+        "ai-disclosure"
+      ],
       "learn": [],
-      "courses": ["投得中", "分得清"],
+      "courses": [
+        "投得中",
+        "分得清"
+      ],
       "articles": [
-        ["first-submission-playbook", "給第一次投稿的研究生"],
-        ["journal-selection-strategy", "從選擇期刊到掌控學術命運"],
-        ["journal-rejection-resilience", "投稿被拒是常態"],
-        ["taiwan-journals-ai-policy", "26 本臺灣人文社會期刊 AI 規定一覽"],
-        ["ai-disclosure-ethics", "用了 AI 不可恥，藏起來才有風險"]
+        [
+          "first-submission-playbook",
+          "給第一次投稿的研究生"
+        ],
+        [
+          "journal-selection-strategy",
+          "從選擇期刊到掌控學術命運"
+        ],
+        [
+          "journal-rejection-resilience",
+          "投稿被拒是常態"
+        ],
+        [
+          "taiwan-journals-ai-policy",
+          "26 本臺灣人文社會期刊 AI 規定一覽"
+        ],
+        [
+          "ai-disclosure-ethics",
+          "用了 AI 不可恥，藏起來才有風險"
+        ]
       ],
       "videos": [],
-      "decks": [["first-submission-playbook", "給第一次投稿的研究生"]],
-      "handbooks": ["disclosure", "response"],
+      "decks": [
+        [
+          "first-submission-playbook",
+          "給第一次投稿的研究生"
+        ]
+      ],
+      "handbooks": [
+        "disclosure",
+        "response"
+      ],
       "redline": "揭露照實寫，不淡化、不換句話帶過。回覆審查意見時，立場由你決定，不寫沒做的修改。",
       "selfCheck": [
         "我讀過目標期刊對 AI 使用的規定原文。",
@@ -296,7 +634,15 @@
       "slug": "masters",
       "title": "碩士生",
       "who": "第一次寫學位論文，常卡在定題、讀不完的文獻和口試。",
-      "path": ["00", "01", "02", "03", "05", "07", "08"],
+      "path": [
+        "00",
+        "01",
+        "02",
+        "03",
+        "05",
+        "07",
+        "08"
+      ],
       "focus": "先把界線與研究問題弄清楚，文獻回顧和口試是最常卡關的兩站。",
       "start": "先上第一課〈分得清〉，再打開論文卡關地圖，找到你現在那一句話。"
     },
@@ -304,7 +650,15 @@
       "slug": "phd",
       "title": "博士生",
       "who": "論文要投期刊、要經得起審查，研究設計與方法要撐得住追問。",
-      "path": ["00", "01", "03", "04", "06", "07", "09"],
+      "path": [
+        "00",
+        "01",
+        "03",
+        "04",
+        "06",
+        "07",
+        "09"
+      ],
       "focus": "研究問題的價值、方法與資料的對齊、投稿與審查回覆。",
       "start": "先上第四課〈問得準〉，用三軸評分卡檢查題目，再進第 06 站。"
     },
@@ -312,21 +666,88 @@
       "slug": "faculty",
       "title": "大學教師與研究人員",
       "who": "自己要做研究、寫計畫、投稿，也要帶學生、決定課堂與實驗室的 AI 規範。",
-      "path": ["00", "02", "04", "06", "09"],
+      "path": [
+        "00",
+        "02",
+        "04",
+        "06",
+        "09"
+      ],
       "focus": "可交辦給 AI Agent 的研究工作、揭露規範、帶學生時的界線。",
-      "start": "先讀第 00 站，再看教學簡報庫裡的〈讓 AI Agent 當你的研究副駕駛〉。"
+      "start": "先讀第 00 站，再看教學簡報庫裡的〈[讓 AI Agent 當你的研究副駕駛](https://deck.researcher.tw/decks/research-copilot/)〉。"
     }
   ],
   "tasks": [
-    ["我還不確定研究裡哪些事可以用 AI", "00"],
-    ["老師說我的題目太大", "01"],
-    ["關鍵字搜出來不是幾萬篇就是零篇", "02"],
-    ["下載了一堆 PDF 不知道先讀哪篇", "03"],
-    ["參考文獻格式排到快瘋掉", "04"],
-    ["文獻回顧寫成一篇接一篇的摘要", "05"],
-    ["分析跑完了，說不出回答了哪個研究問題", "06"],
-    ["卡在第一段寫不出來", "07"],
-    ["下週要口試", "08"],
-    ["收到審查意見不知從何改起", "09"]
-  ]
+    [
+      "我還不確定研究裡哪些事可以用 AI",
+      "00"
+    ],
+    [
+      "老師說我的題目太大",
+      "01"
+    ],
+    [
+      "關鍵字搜出來不是幾萬篇就是零篇",
+      "02"
+    ],
+    [
+      "下載了一堆 PDF 不知道先讀哪篇",
+      "03"
+    ],
+    [
+      "參考文獻格式排到快瘋掉",
+      "04"
+    ],
+    [
+      "文獻回顧寫成一篇接一篇的摘要",
+      "05"
+    ],
+    [
+      "分析跑完了，說不出回答了哪個研究問題",
+      "06"
+    ],
+    [
+      "卡在第一段寫不出來",
+      "07"
+    ],
+    [
+      "下週要口試",
+      "08"
+    ],
+    [
+      "收到審查意見不知從何改起",
+      "09"
+    ]
+  ],
+  "overrides": {
+    "_note": "同步資料的措辭覆寫。研究者基地網站上仍是原句，日後網站改了同步回來，就可以刪掉對應的覆寫。",
+    "resources": {
+      "ai-disclosure": {
+        "tagline": "依你實際的 AI 用途起草揭露聲明",
+        "note": "依你實際使用 AI 的環節起草揭露文字，並附六道倫理警訊自檢清單。草稿要對照投稿單位的規定原文逐句修改後再送出。用了 AI 不可恥，藏起來才有風險。"
+      },
+      "stanford-agentic-reviewer": {
+        "useCase": "稿子投出去之前，想先知道審稿人可能在哪裡提出疑問",
+        "note": "史丹佛機器學習研究群推出的免費工具，上傳論文 PDF 並可指定目標會議或期刊，系統會回傳一份 AI 審稿意見與修改建議。目前限 10MB 以內、只分析前 15 頁，審完以電子郵件通知。上傳未發表的稿件前，先確認它的資料使用條款與共同作者的同意。"
+      },
+      "pubscholar": {
+        "note": "中國科學院建置的公益平臺，整合中文期刊、學位論文與預印本，免費開放檢索。與華藝、臺灣博碩士論文系統合起來，華文文獻的覆蓋才算完整。只用來檢索公開文獻，不要上傳未發表的研究資料；任職公部門或執行政府計畫者，先確認所屬機關對中國大陸網站的使用規範。"
+      },
+      "scispace": {
+        "note": "搜尋論文、做文獻回顧、起草、產圖表與簡報都在同一個介面完成，也能丟進單篇 PDF 逐段追問方法與數據。與 Gemini Notebook 的差別在於它連著論文資料庫，不是只處理你自己餵進去的檔案。它產出的初稿只能當整理素材的骨架，論點與詮釋要自己寫，書目要逐筆查證。",
+        "useCase": "想在一個地方從找文獻、讀文獻到整理素材，不想在好幾個工具之間搬資料"
+      }
+    },
+    "tools": {
+      "ai-disclosure": {
+        "tagline": "依你實際的用途起草揭露聲明",
+        "desc": "勾選你用 AI 做了什麼，產出中英文揭露聲明草稿，再走六道倫理警訊自檢。送出前要對照投稿單位的規定原文逐句修改。"
+      }
+    },
+    "courses": {
+      "投得中": {
+        "desc": "投稿不是寄出去然後等命運。選刊看適配而非影響因子、投稿前先自己退一次稿、回覆意見時先處理會影響結論的意見。"
+      }
+    }
+  }
 }

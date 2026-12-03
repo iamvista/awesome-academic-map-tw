@@ -6,7 +6,7 @@
 
 **重點**：可交辦給 AI Agent 的研究工作、揭露規範、帶學生時的界線。
 
-**從這裡開始**：先讀第 00 站，再看教學簡報庫裡的〈讓 AI Agent 當你的研究副駕駛〉。
+**從這裡開始**：先讀第 00 站，再看教學簡報庫裡的〈[讓 AI Agent 當你的研究副駕駛](https://deck.researcher.tw/decks/research-copilot/)〉。
 
 ## 建議順序
 
