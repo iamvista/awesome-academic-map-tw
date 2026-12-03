@@ -1,0 +1,12 @@
+name: 回報錯誤或過期資訊
+description: 失效連結、改名、改價、內容錯誤
+labels: ["更正"]
+body:
+  - type: input
+    id: where
+    attributes: { label: 在哪個檔案或哪一站 }
+    validations: { required: true }
+  - type: textarea
+    id: what
+    attributes: { label: 哪裡不對？正確的應該是？, description: 有出處請附上連結 }
+    validations: { required: true }

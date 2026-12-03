@@ -1,0 +1,1145 @@
+[
+  {
+    "id": "google-scholar",
+    "name": "Google Scholar",
+    "url": "https://scholar.google.com/",
+    "stage": "找文獻",
+    "tagline": "覆蓋最廣的學術搜尋起點",
+    "note": "涵蓋範圍最廣的免費學術搜尋，中英文期刊、學位論文、專書章節與研討會論文都收。缺點是收錄門檻寬鬆，掠奪性期刊也會出現在結果裡，要自己判斷來源。",
+    "useCase": "剛接觸一個新題目，想先知道有沒有人做過",
+    "pricing": "免費",
+    "tags": [
+      "中文文獻"
+    ],
+    "articles": [
+      "publish-or-perish-guide"
+    ]
+  },
+  {
+    "id": "gemini-notebook",
+    "name": "Gemini Notebook",
+    "url": "https://notebooklm.google.com/",
+    "stage": "讀文獻與筆記",
+    "tagline": "以自己的文獻為知識庫的 AI 助理",
+    "note": "只讀你上傳的來源，不亂查網路，因此每個回答都能點回原文段落。摘要、時間軸、簡報與語音導覽都能一鍵生成，是備考與精讀最常用的工具。原名 NotebookLM，2026 年 7 月更名。",
+    "useCase": "手上有二十篇論文要在一週內讀完並整理成筆記",
+    "pricing": "免費＋付費",
+    "tags": [
+      "AI 驅動",
+      "中文介面"
+    ],
+    "articles": [
+      "a-learning-tool-for-doctoral-and",
+      "notebooklm-evolution-guide-from-note-taking-tool-to",
+      "ai-academic-research-copilot-system",
+      "conference-talk-toolkit"
+    ]
+  },
+  {
+    "id": "zotero",
+    "name": "Zotero",
+    "url": "https://www.zotero.org/",
+    "stage": "管文獻與引用",
+    "tagline": "文獻管理的開源預設選擇",
+    "note": "瀏覽器一鍵擷取書目與全文附件，寫作時在 Word 或 Google Docs 直接插入引用並自動產生參考文獻。開源免費，資料可完整匯出，不會被單一廠商綁死。",
+    "useCase": "第一次建立自己的文獻庫，或想擺脫手動排參考文獻",
+    "pricing": "免費＋付費",
+    "tags": [
+      "開源",
+      "中文介面",
+      "可離線"
+    ],
+    "articles": [
+      "zotero-beginner-guide",
+      "zotero-mcp-guide",
+      "research-hq-dashboard-build",
+      "publish-or-perish-guide",
+      "apa-mla-citation-tools",
+      "thesis-citation-workflow"
+    ]
+  },
+  {
+    "id": "jamovi",
+    "name": "jamovi",
+    "url": "https://www.jamovi.org/",
+    "stage": "資料分析與方法",
+    "tagline": "免費開源的統計分析軟體",
+    "note": "介面近似 SPSS 但完全免費，底層跑的是 R，每個分析都能一鍵看到對應的 R 語法。研究所量化課程的自學首選。",
+    "useCase": "學校沒有 SPSS 授權，但課程作業要跑統計",
+    "pricing": "免費",
+    "tags": [
+      "開源",
+      "可離線"
+    ],
+    "articles": [
+      "jasp-statistics-guide"
+    ]
+  },
+  {
+    "id": "overleaf",
+    "name": "Overleaf",
+    "url": "https://www.overleaf.com/",
+    "stage": "寫作與潤稿",
+    "tagline": "雲端 LaTeX 協作編輯器",
+    "note": "免安裝的線上 LaTeX 環境，內建數千種期刊與學校的論文範本，可多人即時協作。理工與量化社科的投稿排版幾乎繞不開它。",
+    "useCase": "期刊只收 LaTeX 稿件，或要和共同作者同時改一份稿",
+    "pricing": "免費＋付費",
+    "tags": [],
+    "articles": []
+  },
+  {
+    "id": "scimago",
+    "name": "SCImago Journal Rank",
+    "url": "https://www.scimagojr.com/",
+    "stage": "投稿與口試",
+    "tagline": "免費查期刊分區與排名",
+    "note": "以 Scopus 資料計算的期刊排名，可查各學門的 Q1 至 Q4 分區與歷年趨勢，完全免費。學校沒訂 JCR 時，這裡是最實用的替代來源。",
+    "useCase": "想確認目標期刊在自己領域是第幾分區",
+    "pricing": "免費",
+    "tags": [],
+    "articles": [
+      "journal-selection-strategy"
+    ]
+  },
+  {
+    "id": "claude",
+    "name": "Claude",
+    "url": "https://claude.ai/",
+    "stage": "通用 AI 助理",
+    "tagline": "長文脈絡與論證推敲的強項",
+    "note": "上下文視窗大，適合一次餵入整章草稿做結構檢討與論證推敲。中文表達自然，也能扮演嚴格審稿人挑出論述漏洞。它不會查證文獻，書目一律要自己核對。",
+    "useCase": "初稿寫完了，需要有人幫你挑出邏輯斷裂的地方",
+    "pricing": "免費＋付費",
+    "tags": [
+      "AI 驅動",
+      "中文介面"
+    ],
+    "articles": [
+      "ai-academic-research-copilot-system",
+      "research-prompt-scaffold"
+    ]
+  },
+  {
+    "id": "biorender",
+    "name": "BioRender",
+    "url": "https://www.biorender.com/",
+    "stage": "製圖與數據公開",
+    "tagline": "出版級的科學示意圖",
+    "note": "以數萬個科學圖示組成的繪圖工具，專門畫機制圖、實驗流程圖與圖像摘要。免費層可用但輸出解析度有限，投稿用的高解析檔需要付費。",
+    "useCase": "要畫一張投稿用的機制示意圖或 Graphical Abstract",
+    "pricing": "免費＋付費",
+    "tags": [],
+    "articles": []
+  },
+  {
+    "id": "semantic-scholar",
+    "name": "Semantic Scholar",
+    "url": "https://www.semanticscholar.org/",
+    "stage": "找文獻",
+    "tagline": "看得見引文脈絡的搜尋引擎",
+    "note": "由 Allen Institute for AI 維運，除了搜尋還提供引文圖譜、影響力引用標記與 TLDR 摘要。開放 API 讓它成為許多學術 AI 工具背後的資料來源。",
+    "useCase": "想快速看出一個領域誰在引用誰、哪幾篇是關鍵節點",
+    "pricing": "免費",
+    "tags": [
+      "開放 API"
+    ],
+    "articles": [
+      "ai-agent-literature-search"
+    ]
+  },
+  {
+    "id": "updf",
+    "name": "UPDF",
+    "url": "https://updf.com/",
+    "stage": "讀文獻與筆記",
+    "tagline": "整合 AI 與 OCR 的 PDF 工作臺",
+    "note": "編輯、註釋、OCR、文件比對與心智圖整合在同一套工具裡，掃描版舊論文也能轉成可搜尋的文字。跨裝置同步，在桌機標註的重點手機上看得到。",
+    "useCase": "要比對論文修改前後的版本，或處理掃描版的舊文獻",
+    "pricing": "免費＋付費",
+    "tags": [
+      "中文介面"
+    ],
+    "articles": [
+      "a-powerful-tool-for-academic-writing",
+      "vista-no90"
+    ]
+  },
+  {
+    "id": "zotero-mcp",
+    "name": "Zotero MCP",
+    "url": "https://github.com/54yyyu/zotero-mcp",
+    "stage": "管文獻與引用",
+    "tagline": "讓 AI 助理直接讀你的文獻庫",
+    "note": "把 Zotero 接上支援 MCP 的 AI 助理，用自然語言就能查詢書目、讀全文與整理標註，不必再一篇篇複製貼上。安裝需要開啟 Zotero 的本機 API 開關。",
+    "useCase": "想讓 AI 針對自己的文獻庫回答問題，而不是去網路上亂查",
+    "pricing": "免費",
+    "tags": [
+      "開源",
+      "接 Zotero",
+      "AI 驅動"
+    ],
+    "articles": [
+      "zotero-mcp-guide"
+    ]
+  },
+  {
+    "id": "jasp",
+    "name": "JASP",
+    "url": "https://jasp-stats.org/",
+    "stage": "資料分析與方法",
+    "tagline": "同時支援貝氏統計的免費軟體",
+    "note": "由阿姆斯特丹大學團隊開發，同一份資料可同時跑古典與貝氏分析，輸出直接是 APA 格式表格。開源免費，可直接讀 SPSS 的 .sav 檔，論文表格也能直接複製使用。",
+    "useCase": "審稿人要求補做貝氏分析，或想省下重排表格的時間",
+    "pricing": "免費",
+    "tags": [
+      "開源",
+      "可離線"
+    ],
+    "articles": [
+      "jasp-statistics-guide"
+    ]
+  },
+  {
+    "id": "grammarly",
+    "name": "Grammarly",
+    "url": "https://www.grammarly.com/",
+    "stage": "寫作與潤稿",
+    "tagline": "英文寫作的即時校對",
+    "note": "文法、拼字與語氣的即時檢查，瀏覽器與 Word 都能整合。基礎校對免費就夠用，但它不理解學術語域，句構建議要自己判斷是否接受。",
+    "useCase": "英文投稿前的第一輪基本文法檢查",
+    "pricing": "免費＋付費",
+    "tags": [
+      "瀏覽器外掛"
+    ],
+    "articles": []
+  },
+  {
+    "id": "mjl",
+    "name": "Master Journal List",
+    "url": "https://mjl.clarivate.com/",
+    "stage": "投稿與口試",
+    "tagline": "查期刊是否被 SSCI 或 SCIE 收錄",
+    "note": "Clarivate 官方的收錄清單，是判斷一本期刊有沒有被 Web of Science 核心合輯收錄的權威來源。遇到自稱 SSCI 的可疑期刊，先來這裡查證。",
+    "useCase": "有人推薦一本期刊，你想確認它到底是不是真的 SSCI",
+    "pricing": "免費",
+    "tags": [],
+    "articles": [
+      "journal-selection-strategy"
+    ]
+  },
+  {
+    "id": "chatgpt",
+    "name": "ChatGPT",
+    "url": "https://chatgpt.com/",
+    "stage": "通用 AI 助理",
+    "tagline": "最泛用的 AI 對話助理",
+    "note": "改寫、翻譯、腦力激盪與程式輔助都能勝任，生態系與外掛也最完整。切記它不是文獻資料庫，請它列參考文獻極易生成不存在的書目。",
+    "useCase": "需要一個什麼都能聊的通用助手，從改標題到寫程式",
+    "pricing": "免費＋付費",
+    "tags": [
+      "AI 驅動",
+      "中文介面"
+    ],
+    "articles": [
+      "ai-agent-literature-search",
+      "research-prompt-scaffold"
+    ]
+  },
+  {
+    "id": "ggplot2",
+    "name": "ggplot2",
+    "url": "https://ggplot2.tidyverse.org/",
+    "stage": "製圖與數據公開",
+    "tagline": "可重現的統計圖語法",
+    "note": "R 生態的繪圖標準，以圖形文法把資料、幾何物件與座標軸拆開描述。同一段程式碼日後可以重跑，換主題或改期刊規格不必從頭做一張。",
+    "useCase": "審稿意見要你改圖，而原圖是三個月前用滑鼠拉出來的",
+    "pricing": "免費",
+    "tags": [
+      "開源",
+      "可離線",
+      "可重現"
+    ],
+    "articles": []
+  },
+  {
+    "id": "openalex",
+    "name": "OpenAlex",
+    "url": "https://openalex.org/",
+    "stage": "找文獻",
+    "tagline": "完全開放的學術知識圖譜",
+    "note": "收錄超過兩億筆學術著作的開放資料庫，作者、機構、期刊、主題全部建成關聯圖譜，免金鑰即可呼叫 API。社會科學與教育領域的覆蓋率特別值得一試。",
+    "useCase": "要做書目計量分析，或想用程式批次撈文獻資料",
+    "pricing": "免費",
+    "tags": [
+      "開源",
+      "開放 API"
+    ],
+    "articles": [
+      "publish-or-perish-guide"
+    ]
+  },
+  {
+    "id": "obsidian",
+    "name": "Obsidian",
+    "url": "https://obsidian.md/",
+    "stage": "讀文獻與筆記",
+    "tagline": "以雙向連結為核心的知識庫",
+    "note": "純 Markdown 檔案存在本機，資料完全屬於自己，不怕服務收攤。雙向連結與圖譜檢視讓概念之間的關係浮現出來，適合長期累積的研究筆記。",
+    "useCase": "想建立一套跨年度、能持續長大的個人研究知識庫",
+    "pricing": "免費＋付費",
+    "tags": [
+      "可離線",
+      "中文介面"
+    ],
+    "articles": [
+      "research-hq-dashboard-build"
+    ]
+  },
+  {
+    "id": "mendeley",
+    "name": "Mendeley",
+    "url": "https://www.mendeley.com/",
+    "stage": "管文獻與引用",
+    "tagline": "Elsevier 陣營的文獻管理器",
+    "note": "書目管理搭配雲端同步與 Word 引用外掛，與 Scopus 及 ScienceDirect 的整合最順。免費空間有限，實驗室共用群組是它的長處。",
+    "useCase": "實驗室或研究團隊需要共用一個文獻庫",
+    "pricing": "免費＋付費",
+    "tags": [],
+    "articles": []
+  },
+  {
+    "id": "gpower",
+    "name": "G*Power",
+    "url": "https://www.psychologie.hhu.de/arbeitsgruppen/allgemeine-psychologie-und-arbeitspsychologie/gpower",
+    "stage": "資料分析與方法",
+    "tagline": "統計檢定力與樣本數估算",
+    "note": "計算研究所需的最小樣本數，也能反過來做敏感度分析，回推目前這個設計能可靠偵測多大的效果，是量化論文方法章節的標準配備。免費、輕量，但介面停留在早年風格。",
+    "useCase": "口試委員問「你的樣本數怎麼來的」",
+    "pricing": "免費",
+    "tags": [
+      "可離線"
+    ],
+    "articles": [
+      "jasp-statistics-guide"
+    ]
+  },
+  {
+    "id": "deepl",
+    "name": "DeepL",
+    "url": "https://www.deepl.com/",
+    "stage": "寫作與潤稿",
+    "tagline": "翻譯品質最穩的機器翻譯",
+    "note": "中英互譯的語感明顯優於多數同類服務，Write 功能還能改寫英文句子的語氣與正式程度。用來確認自己的英文表達是否自然，比直接讓它整篇翻譯更合適。",
+    "useCase": "想確認某個英文句子的表達方式母語者聽起來自不自然",
+    "pricing": "免費＋付費",
+    "tags": [
+      "中文介面"
+    ],
+    "articles": []
+  },
+  {
+    "id": "doaj",
+    "name": "DOAJ",
+    "url": "https://doaj.org/",
+    "stage": "投稿與口試",
+    "tagline": "通過審核的開放取用期刊名錄",
+    "note": "收錄經過審核的正派開放取用期刊，是辨識掠奪性期刊的重要參照。要投開放取用期刊之前，先確認它在不在這份名錄裡。",
+    "useCase": "考慮投開放取用期刊，但不確定對方是不是掠奪性出版社",
+    "pricing": "免費",
+    "tags": [],
+    "articles": []
+  },
+  {
+    "id": "gemini",
+    "name": "Gemini",
+    "url": "https://gemini.google.com/",
+    "stage": "通用 AI 助理",
+    "tagline": "與 Google 生態整合的助理",
+    "note": "與 Google 文件、雲端硬碟和搜尋深度整合，處理長篇文件與多模態素材的能力強。Deep Research 模式可產出帶來源的調查報告。",
+    "useCase": "研究材料都放在 Google 雲端硬碟，想直接讓 AI 讀",
+    "pricing": "免費＋付費",
+    "tags": [
+      "AI 驅動",
+      "中文介面"
+    ],
+    "articles": []
+  },
+  {
+    "id": "graphpad-prism",
+    "name": "GraphPad Prism",
+    "url": "https://www.graphpad.com/features",
+    "stage": "製圖與數據公開",
+    "tagline": "生醫實驗室的製圖標配",
+    "note": "把統計檢定與繪圖綁在一起的商業軟體，劑量反應曲線、存活曲線與顯著性標記都是內建流程。臺灣許多生醫實驗室與醫院研究室有授權。",
+    "useCase": "實驗室慣用 Prism 出圖，你需要跟得上同組人的檔案格式",
+    "pricing": "付費",
+    "tags": [
+      "可離線"
+    ],
+    "articles": []
+  },
+  {
+    "id": "heptabase",
+    "name": "Heptabase",
+    "url": "https://heptabase.com/",
+    "stage": "讀文獻與筆記",
+    "tagline": "在白板上攤開整個研究脈絡",
+    "note": "把筆記卡片放上無限白板自由排列與連線，讓抽象的概念關係看得見。由臺灣團隊開發，PDF 標註可直接生成卡片。",
+    "useCase": "概念太多理不清，需要把它們攤開在桌面上重新排列",
+    "pricing": "付費",
+    "tags": [
+      "中文介面"
+    ],
+    "articles": []
+  },
+  {
+    "id": "endnote",
+    "name": "EndNote",
+    "url": "https://endnote.com/",
+    "stage": "管文獻與引用",
+    "tagline": "老牌商用書目管理軟體",
+    "note": "許多學校圖書館有機構授權，期刊投稿格式範本最齊全，部分出版社也只提供 EndNote 格式的樣式檔。介面較舊，但在特定學門仍是慣例。",
+    "useCase": "系上或指導教授要求用它，或投稿期刊只給 EndNote 樣式檔",
+    "pricing": "付費",
+    "tags": [
+      "中文介面"
+    ],
+    "articles": []
+  },
+  {
+    "id": "taguette",
+    "name": "Taguette",
+    "url": "https://www.taguette.org/",
+    "stage": "資料分析與方法",
+    "tagline": "開源的質性資料編碼工具",
+    "note": "訪談逐字稿的標記與編碼工具，開源免費，可自架也可用雲端版。功能不如商用軟體齊全，但小型質性研究完全夠用。",
+    "useCase": "做了十幾份訪談，需要編碼但買不起 NVivo",
+    "pricing": "免費",
+    "tags": [
+      "開源",
+      "可離線"
+    ],
+    "articles": []
+  },
+  {
+    "id": "writefull",
+    "name": "Writefull",
+    "url": "https://www.writefull.com/",
+    "stage": "寫作與潤稿",
+    "tagline": "以論文語料訓練的學術英文檢查",
+    "note": "建議來自數百萬篇實際論文的語料庫，能告訴你某個句型在學術寫作裡出現的頻率。與 Overleaf 和 Word 整合，還附標題與摘要的品質評分。",
+    "useCase": "不確定某個詞組在論文裡到底該怎麼寫才道地",
+    "pricing": "免費＋付費",
+    "tags": [],
+    "articles": []
+  },
+  {
+    "id": "think-check-submit",
+    "name": "Think. Check. Submit.",
+    "url": "https://thinkchecksubmit.org/",
+    "stage": "投稿與口試",
+    "tagline": "投稿前的可信度檢查清單",
+    "note": "由多個出版與圖書館組織共同維護的檢查清單，用一連串問題協助你判斷期刊或出版社是否可信。三分鐘就能跑完一輪。",
+    "useCase": "收到期刊邀稿信，想判斷它是機會還是陷阱",
+    "pricing": "免費",
+    "tags": [],
+    "articles": []
+  },
+  {
+    "id": "claude-code",
+    "name": "Claude Code",
+    "url": "https://claude.com/product/claude-code",
+    "stage": "通用 AI 助理",
+    "tagline": "會動手做事的終端機 AI 代理",
+    "note": "不只回答，還能實際讀寫檔案、跑程式與呼叫外部服務，把研究流程自動化成可重複執行的管線。學習曲線較陡，但天花板明顯高於對話式工具。",
+    "useCase": "重複性的資料整理或圖表產製，想寫成一鍵重跑的流程",
+    "pricing": "付費",
+    "tags": [
+      "AI 驅動"
+    ],
+    "articles": [
+      "paper-academic-poster-skill",
+      "research-hq-dashboard-build"
+    ]
+  },
+  {
+    "id": "publish-or-perish",
+    "name": "Publish or Perish",
+    "url": "https://harzing.com/resources/publish-or-perish",
+    "stage": "找文獻",
+    "tagline": "把引用資料抓回桌面自己算",
+    "note": "Anne-Wil Harzing 開發的免費桌面軟體，本身不存資料，而是把你的查詢送到 Google Scholar、Crossref、OpenAlex、Scopus 等九個來源，再把原始書目攤成可逐筆勾選的表格並即時算出 h 指數等引用指標。因為清單可以編輯，數字是你判斷出來的，報出去之前一定要先清洗。",
+    "useCase": "要查證題目做過沒有、比較候選期刊，或替某位學者算一份可交代的引用指標",
+    "pricing": "免費",
+    "tags": [],
+    "articles": [
+      "publish-or-perish-guide"
+    ]
+  },
+  {
+    "id": "zenodo",
+    "name": "Zenodo",
+    "url": "https://zenodo.org/",
+    "stage": "製圖與數據公開",
+    "tagline": "替資料與程式碼發 DOI",
+    "note": "歐洲核子研究組織與 OpenAIRE 營運的通用典藏庫，資料集、程式碼、海報與簡報都能上傳並取得永久 DOI。愈來愈多期刊的資料可得性聲明要求指向這類倉儲。",
+    "useCase": "投稿被要求提供 data availability statement，需要一個可長期引用的網址",
+    "pricing": "免費",
+    "tags": [
+      "開放 API",
+      "可重現"
+    ],
+    "articles": []
+  },
+  {
+    "id": "connected-papers",
+    "name": "Connected Papers",
+    "url": "https://www.connectedpapers.com/",
+    "stage": "找文獻",
+    "tagline": "一篇論文長出一張關聯圖",
+    "note": "輸入一篇種子論文，就用共被引與書目耦合關係畫出周邊四十篇的相似度圖譜。圖上節點大小代表被引次數，顏色深淺代表發表年份，一眼就看得出經典與新作。",
+    "useCase": "手上只有一篇論文，想順藤摸瓜找出整個研究群",
+    "pricing": "免費＋付費",
+    "tags": [],
+    "articles": []
+  },
+  {
+    "id": "hypothesis",
+    "name": "Hypothesis",
+    "url": "https://web.hypothes.is/",
+    "stage": "讀文獻與筆記",
+    "tagline": "在任何網頁上做公開標註",
+    "note": "開源的網頁標註層，可在任意網址或 PDF 上畫線寫註記，並選擇私人或公開。讀書會與課程共讀時，一群人可以在同一份文獻上對話。",
+    "useCase": "帶讀書會或研究小組共讀同一篇論文",
+    "pricing": "免費",
+    "tags": [
+      "開源",
+      "瀏覽器外掛"
+    ],
+    "articles": []
+  },
+  {
+    "id": "jabref",
+    "name": "JabRef",
+    "url": "https://www.jabref.org/",
+    "stage": "管文獻與引用",
+    "tagline": "純 BibTeX 的開源書目管理",
+    "note": "直接操作 BibTeX 檔案，與 LaTeX 寫作流程天生相容，資料格式透明可版控。開源、跨平臺、完全免費。",
+    "useCase": "用 LaTeX 寫論文，希望書目檔能進 Git 版控",
+    "pricing": "免費",
+    "tags": [
+      "開源",
+      "可離線"
+    ],
+    "articles": []
+  },
+  {
+    "id": "atlas-ti",
+    "name": "ATLAS.ti",
+    "url": "https://atlasti.com/",
+    "stage": "資料分析與方法",
+    "tagline": "商用質性分析的主流選擇",
+    "note": "支援文字、影音與圖像的多模態質性編碼，網絡檢視可呈現編碼之間的關係。近年加入 AI 輔助編碼，但編碼判斷仍應由研究者主導。",
+    "useCase": "博士論文的質性資料量大，需要嚴謹的編碼稽核軌跡",
+    "pricing": "付費",
+    "tags": [
+      "中文介面"
+    ],
+    "articles": []
+  },
+  {
+    "id": "trinka",
+    "name": "Trinka",
+    "url": "https://www.trinka.ai/",
+    "stage": "寫作與潤稿",
+    "tagline": "針對學術語域的英文編輯",
+    "note": "專為學術與技術寫作設計的英文校對，會檢查語域一致性、期刊格式規範與投稿前的技術合規項目。免費額度對單篇論文相當夠用。",
+    "useCase": "英文稿要送審前，想做一輪比文法檢查更深的學術編修",
+    "pricing": "免費＋付費",
+    "tags": [
+      "AI 驅動"
+    ],
+    "articles": []
+  },
+  {
+    "id": "journal-finder",
+    "name": "Elsevier JournalFinder",
+    "url": "https://journalfinder.elsevier.com/",
+    "stage": "投稿與口試",
+    "tagline": "用摘要配對合適的期刊",
+    "note": "貼上標題與摘要，系統會比對出主題相符的 Elsevier 期刊並附上審稿時程與接受率。範圍限於單一出版社，宜與其他工具交叉參考。",
+    "useCase": "稿子寫完了，還沒決定要投哪一本",
+    "pricing": "免費",
+    "tags": [],
+    "articles": [
+      "journal-selection-strategy"
+    ]
+  },
+  {
+    "id": "perplexity",
+    "name": "Perplexity",
+    "url": "https://www.perplexity.ai/",
+    "stage": "通用 AI 助理",
+    "tagline": "每句話都附來源的 AI 搜尋",
+    "note": "回答時同步標註引用網址，方便當場核對原始出處。適合背景知識的快速掃描，但正式文獻回顧仍要回到學術資料庫。",
+    "useCase": "要快速搞懂一個陌生概念，而且需要看得到出處",
+    "pricing": "免費＋付費",
+    "tags": [
+      "AI 驅動",
+      "中文介面"
+    ],
+    "articles": []
+  },
+  {
+    "id": "github",
+    "name": "GitHub",
+    "url": "https://github.com/",
+    "stage": "製圖與數據公開",
+    "tagline": "分析程式碼的版本控制",
+    "note": "程式碼託管與版本控制的公共標準，可記錄每一次分析腳本的修改並回溯。與 Zenodo 串接後，某個版本可以直接取得 DOI 供論文引用。",
+    "useCase": "分析腳本改到第八版，想知道當初送審的結果是哪一版跑出來的",
+    "pricing": "免費＋付費",
+    "tags": [
+      "可重現",
+      "開放 API"
+    ],
+    "articles": []
+  },
+  {
+    "id": "research-rabbit",
+    "name": "Research Rabbit",
+    "url": "https://www.researchrabbit.ai/",
+    "stage": "找文獻",
+    "tagline": "會持續替你追蹤的文獻雷達",
+    "note": "把文獻回顧從一次性任務變成訂閱制：建立收藏後，它會持續推送同作者與同主題的新論文。可從 Zotero 匯入，但目前只能單向手動同步，適合長期經營一條研究線。",
+    "useCase": "論文要寫一整年，需要持續掌握新出爐的相關研究",
+    "pricing": "免費＋付費",
+    "tags": [
+      "接 Zotero"
+    ],
+    "articles": [
+      "research-rabbit-guide"
+    ]
+  },
+  {
+    "id": "scite",
+    "name": "Scite",
+    "url": "https://scite.ai/",
+    "stage": "管文獻與引用",
+    "tagline": "看出引用是支持還是質疑",
+    "note": "不只算被引次數，還判讀每一筆引用是支持、反駁還是單純提及。引用一篇高被引論文之前，先看看那些引用裡有多少其實是在打臉它。",
+    "useCase": "想確認自己要引的那篇經典，後續有沒有被推翻",
+    "pricing": "付費",
+    "tags": [
+      "AI 驅動",
+      "瀏覽器外掛"
+    ],
+    "articles": []
+  },
+  {
+    "id": "posit",
+    "name": "Posit（RStudio）",
+    "url": "https://posit.co/",
+    "stage": "資料分析與方法",
+    "tagline": "R 語言的標準開發環境",
+    "note": "R 統計分析的主要工作環境，搭配 Quarto 可以讓分析、圖表與論文寫作在同一份文件裡完成，達到真正的可重現研究。桌面版免費。",
+    "useCase": "希望資料處理與論文表格能一鍵重跑，不必手動更新數字",
+    "pricing": "免費＋付費",
+    "tags": [
+      "開源",
+      "可離線"
+    ],
+    "articles": []
+  },
+  {
+    "id": "paperpal",
+    "name": "Paperpal",
+    "url": "https://paperpal.com/",
+    "stage": "寫作與潤稿",
+    "tagline": "投稿前的合規與語言檢查",
+    "note": "由學術編修服務商 Cactus 推出，除了語言潤飾還提供投稿前檢查清單，涵蓋倫理聲明、圖表與參考文獻格式。適合第一次投國際期刊的人。",
+    "useCase": "第一次投國際期刊，不確定有哪些形式要求會被退件",
+    "pricing": "免費＋付費",
+    "tags": [
+      "AI 驅動"
+    ],
+    "articles": []
+  },
+  {
+    "id": "turnitin",
+    "name": "Turnitin",
+    "url": "https://www.turnitin.com/",
+    "stage": "投稿與口試",
+    "tagline": "學位論文的相似度比對標準",
+    "note": "多數學校提供機構帳號，是學位論文送審前的相似度比對標準工具。相似度百分比只是參考，真正要看的是逐段比對報告。",
+    "useCase": "學位論文口試前，系上要求附上原創性比對報告",
+    "pricing": "機構授權",
+    "tags": [
+      "中文介面"
+    ],
+    "articles": []
+  },
+  {
+    "id": "scispace",
+    "name": "SciSpace",
+    "url": "https://scispace.com/",
+    "stage": "讀文獻與筆記",
+    "tagline": "一站式的 AI 研究工作臺",
+    "note": "搜尋論文、做文獻回顧、起草、產圖表與簡報都在同一個介面完成，也能丟進單篇 PDF 逐段追問方法與數據。與 Gemini Notebook 的差別在於它連著論文資料庫，不是只處理你自己餵進去的檔案。",
+    "useCase": "想在一個地方跑完從找文獻到寫初稿，不想在好幾個工具之間搬資料",
+    "pricing": "免費＋付費",
+    "tags": [
+      "AI 驅動"
+    ],
+    "articles": []
+  },
+  {
+    "id": "elicit",
+    "name": "Elicit",
+    "url": "https://elicit.com/",
+    "stage": "找文獻",
+    "tagline": "自動萃取論文欄位的研究助理",
+    "note": "輸入研究問題後，它會找出相關論文並自動抽出研究方法、樣本數、主要發現等欄位，整理成可比較的表格。系統性文獻回顧的前置整理能省下大量時間。",
+    "useCase": "要做系統性文獻回顧，需要把幾十篇論文的方法與結果攤成一張表",
+    "pricing": "免費＋付費",
+    "tags": [
+      "AI 驅動"
+    ],
+    "articles": []
+  },
+  {
+    "id": "retraction-watch",
+    "name": "Retraction Watch Database",
+    "url": "http://retractiondatabase.org/",
+    "stage": "管文獻與引用",
+    "tagline": "查一篇論文是否已被撤稿",
+    "note": "全球撤稿論文的公開資料庫，收錄撤稿原因與時間。引用清單送出前掃一次，可以避免引到已經被撤下的研究這種致命錯誤。",
+    "useCase": "投稿前最後一輪檢查參考文獻的可靠性",
+    "pricing": "免費",
+    "tags": [],
+    "articles": [
+      "grad-students-use-ai"
+    ]
+  },
+  {
+    "id": "colab",
+    "name": "Google Colab",
+    "url": "https://colab.research.google.com/",
+    "stage": "資料分析與方法",
+    "tagline": "免安裝的雲端 Python 環境",
+    "note": "瀏覽器就能跑 Python，免費層還附 GPU，適合文字探勘與機器學習分析。筆記本可直接分享，投稿時附上分析程式碼相當方便。",
+    "useCase": "要跑 Python 分析，但不想在自己電腦上折騰安裝環境",
+    "pricing": "免費＋付費",
+    "tags": [],
+    "articles": []
+  },
+  {
+    "id": "orcid",
+    "name": "ORCID",
+    "url": "https://orcid.org/",
+    "stage": "投稿與口試",
+    "tagline": "研究者的全球唯一識別碼",
+    "note": "免費申請的研究者識別碼，解決同名同姓與中文姓名轉寫不一致造成的著作歸屬混亂。愈來愈多期刊投稿系統直接把它列為必填。",
+    "useCase": "第一次投國際期刊，系統要求填 ORCID",
+    "pricing": "免費",
+    "tags": [],
+    "articles": []
+  },
+  {
+    "id": "quarto",
+    "name": "Quarto",
+    "url": "https://quarto.org/",
+    "stage": "寫作與潤稿",
+    "tagline": "把分析與論文寫在同一份檔案",
+    "note": "開源的科學出版系統，R、Python 與 Julia 的程式碼可以直接嵌在稿件裡，編譯時重跑並把結果填進正文。數字改了不必手動同步到文字。",
+    "useCase": "資料更新後要重出一份所有數字都跟著更新的稿件",
+    "pricing": "免費",
+    "tags": [
+      "開源",
+      "可離線",
+      "可重現"
+    ],
+    "articles": []
+  },
+  {
+    "id": "consensus",
+    "name": "Consensus",
+    "url": "https://consensus.app/",
+    "stage": "找文獻",
+    "tagline": "查一個論點有沒有實證支持",
+    "note": "針對是非題型的研究問題，從論文中萃取結論並統計支持與反對的比例。它回答的是「文獻怎麼說」，不是「AI 怎麼想」，每個結論都連得回原始論文。",
+    "useCase": "想確認某個常被引用的說法，實證證據到底站不站得住",
+    "pricing": "免費＋付費",
+    "tags": [
+      "AI 驅動"
+    ],
+    "articles": []
+  },
+  {
+    "id": "crossref",
+    "name": "Crossref",
+    "url": "https://www.crossref.org/",
+    "stage": "管文獻與引用",
+    "tagline": "DOI 的權威登錄機構",
+    "note": "期刊論文 DOI 的官方登錄與查詢來源，可用來逐筆驗證書目是否真實存在。用 AI 整理過的參考文獻，一定要拿這裡對過一遍。",
+    "useCase": "懷疑 AI 生成的參考文獻有假，需要逐筆查證",
+    "pricing": "免費",
+    "tags": [
+      "開放 API"
+    ],
+    "articles": [
+      "grad-students-use-ai",
+      "ai-agent-literature-search"
+    ]
+  },
+  {
+    "id": "osf",
+    "name": "Open Science Framework",
+    "url": "https://osf.io/",
+    "stage": "資料分析與方法",
+    "tagline": "研究預先註冊與資料開放平臺",
+    "note": "免費登錄研究計畫的預先註冊、存放資料與程式碼並取得 DOI。愈來愈多期刊把預先註冊視為加分項，甚至列為投稿要求。",
+    "useCase": "想提高研究可信度，或期刊要求提供開放資料連結",
+    "pricing": "免費",
+    "tags": [
+      "開源"
+    ],
+    "articles": [
+      "jasp-statistics-guide"
+    ]
+  },
+  {
+    "id": "ai-disclosure",
+    "name": "AI 使用揭露產生器",
+    "url": "https://researcher.tw/tools/ai-disclosure/",
+    "stage": "投稿與口試",
+    "tagline": "三分鐘產出投稿用的 AI 揭露聲明",
+    "note": "本站自建的免費小工具，依你實際使用 AI 的環節產生可直接貼進投稿系統的揭露文字，並附六道倫理警訊自檢清單。用了 AI 不可恥，藏起來才有風險。",
+    "useCase": "投稿系統跳出「請說明 AI 使用情形」欄位，不知道怎麼寫",
+    "pricing": "免費",
+    "tags": [
+      "自製工具",
+      "中文介面"
+    ],
+    "articles": [
+      "ai-disclosure-ethics"
+    ]
+  },
+  {
+    "id": "languagetool",
+    "name": "LanguageTool",
+    "url": "https://languagetool.org/",
+    "stage": "寫作與潤稿",
+    "tagline": "多語文法檢查，可自架",
+    "note": "開源的文法與風格檢查器，支援三十多種語言，中英夾雜的稿件也接得住。核心可以自行架設在本機，稿件不必送到別人的伺服器。",
+    "useCase": "稿件內容敏感或還沒發表，不想上傳到商業潤稿服務",
+    "pricing": "免費＋付費",
+    "tags": [
+      "開源",
+      "中文介面",
+      "瀏覽器外掛",
+      "可離線"
+    ],
+    "articles": []
+  },
+  {
+    "id": "undermind",
+    "name": "Undermind",
+    "url": "https://www.undermind.ai/",
+    "stage": "找文獻",
+    "tagline": "願意慢慢找的深度檢索代理",
+    "note": "不追求秒回，而是花數分鐘反覆迭代檢索策略，並回報搜尋的完整度估計。找冷門或跨領域題目時，命中率明顯高於一般關鍵字搜尋。",
+    "useCase": "關鍵字都試過了還是找不到對的文獻",
+    "pricing": "免費＋付費",
+    "tags": [
+      "AI 驅動"
+    ],
+    "articles": [
+      "ai-agent-literature-search"
+    ]
+  },
+  {
+    "id": "stanford-agentic-reviewer",
+    "name": "Stanford Agentic Reviewer",
+    "url": "https://paperreview.ai/",
+    "stage": "投稿與口試",
+    "tagline": "投稿前先讓 AI 審一次",
+    "note": "史丹佛機器學習研究群推出的免費工具，上傳論文 PDF 並可指定目標會議或期刊，系統會回傳一份 AI 審稿意見與修改建議。目前限 10MB 以內、只分析前 15 頁，審完以電子郵件通知。",
+    "useCase": "稿子投出去之前，想先知道審稿人可能會攻哪裡",
+    "pricing": "免費",
+    "tags": [
+      "AI 驅動"
+    ],
+    "articles": []
+  },
+  {
+    "id": "paperpile",
+    "name": "Paperpile",
+    "url": "https://paperpile.com/",
+    "stage": "管文獻與引用",
+    "tagline": "長在 Google 文件裡的書目管理",
+    "note": "以 Chrome 外掛與 Google 文件深度整合為主打的文獻管理工具，插入引用與更新書目都在文件內完成。適合整個實驗室都用 Google 文件協作的團隊。",
+    "useCase": "論文用 Google 文件多人共寫，不想在 Word 與書目軟體之間搬來搬去",
+    "pricing": "付費",
+    "tags": [
+      "瀏覽器外掛"
+    ],
+    "articles": []
+  },
+  {
+    "id": "rayyan",
+    "name": "Rayyan",
+    "url": "https://www.rayyan.ai/",
+    "stage": "資料分析與方法",
+    "tagline": "系統性回顧的篩選工作臺",
+    "note": "系統性文獻回顧的標題與摘要篩選平臺，支援多人盲選、衝突裁決與 PRISMA 流程數據。免費層足以支撐一篇學位論文規模的回顧。",
+    "useCase": "兩個人要各自獨立篩上千筆書目，再比對彼此的判斷差異",
+    "pricing": "免費＋付費",
+    "tags": [
+      "系統性回顧",
+      "AI 驅動"
+    ],
+    "articles": []
+  },
+  {
+    "id": "linggle",
+    "name": "Linggle",
+    "url": "https://linggle.com/",
+    "stage": "寫作與潤稿",
+    "tagline": "查英文搭配詞怎麼用",
+    "note": "清華大學團隊開發的語料庫查詢工具，輸入不確定的搭配就能看到真實語料裡的使用頻率與例句。介系詞、動名詞搭配這類母語者憑語感的地方，它給的是數據。",
+    "useCase": "不確定該寫 research on 還是 research about",
+    "pricing": "免費",
+    "tags": [
+      "中文介面"
+    ],
+    "articles": []
+  },
+  {
+    "id": "storm",
+    "name": "STORM",
+    "url": "https://storm.genie.stanford.edu/",
+    "stage": "找文獻",
+    "tagline": "產出帶引用的主題綜述",
+    "note": "史丹佛 OVAL 實驗室的開源系統，先從網路檢索並模擬多方角度提問，再產出一篇維基百科式的長文並附上引用來源。開發團隊自陳它產不出可直接發表的內容，定位就在寫作前的知識探索階段。",
+    "useCase": "完全陌生的主題，要先摸清它有哪些子題與可用來源",
+    "pricing": "免費",
+    "tags": [
+      "開源",
+      "AI 驅動"
+    ],
+    "articles": []
+  },
+  {
+    "id": "asreview",
+    "name": "ASReview",
+    "url": "https://asreview.nl/",
+    "stage": "資料分析與方法",
+    "tagline": "用主動學習排序待篩文獻",
+    "note": "烏特勒支大學開發的開源篩選工具，你標記少數幾篇之後，演算法會把最可能相關的排到前面。可以完全在本機跑，資料不出你的電腦。",
+    "useCase": "要篩的書目數量大到人工掃不完，又不想把資料上傳到雲端",
+    "pricing": "免費",
+    "tags": [
+      "開源",
+      "系統性回顧",
+      "可離線"
+    ],
+    "articles": []
+  },
+  {
+    "id": "open-policy-finder",
+    "name": "Open policy finder",
+    "url": "https://openpolicyfinder.jisc.ac.uk/",
+    "stage": "投稿與口試",
+    "tagline": "查期刊的開放取用政策",
+    "note": "英國 Jisc 維護的期刊版權與典藏政策資料庫，原名 Sherpa Romeo。查得到某本期刊允不允許你把預印本或接受稿放上機構典藏與個人網站。",
+    "useCase": "想把接受稿放上 arXiv 或機構典藏，但不確定會不會違約",
+    "pricing": "免費",
+    "tags": [],
+    "articles": []
+  },
+  {
+    "id": "arxiv",
+    "name": "arXiv",
+    "url": "https://arxiv.org/",
+    "stage": "找文獻",
+    "tagline": "理工與計算領域的預印本重鎮",
+    "note": "物理、數學、資訊科學與統計領域的預印本平臺，AI 相關研究幾乎都先在這裡發表。因為未經同儕審查，引用前要確認是否已正式刊出。",
+    "useCase": "追蹤 AI 或計算方法的最新進展，等不到期刊出版",
+    "pricing": "免費",
+    "tags": [
+      "預印本"
+    ],
+    "articles": []
+  },
+  {
+    "id": "covidence",
+    "name": "Covidence",
+    "url": "https://www.covidence.org/",
+    "stage": "資料分析與方法",
+    "tagline": "Cochrane 取向的回顧平臺",
+    "note": "考科藍協作組織推薦的系統性回顧工具，涵蓋去重、全文篩選、資料擷取到偏誤風險評估的完整流程。臺灣不少醫學院與護理系有機構授權，先問圖書館再說。",
+    "useCase": "要做符合 Cochrane 規範的系統性回顧或統合分析",
+    "pricing": "機構授權",
+    "tags": [
+      "系統性回顧"
+    ],
+    "articles": []
+  },
+  {
+    "id": "jane",
+    "name": "JANE",
+    "url": "https://jane.biosemantics.org/",
+    "stage": "投稿與口試",
+    "tagline": "用摘要找生醫期刊",
+    "note": "貼上標題或摘要，系統以 PubMed 相似文獻推薦適合的期刊與可能的審稿人。不綁單一出版社，正好補上 Elsevier JournalFinder 的範圍限制。",
+    "useCase": "生醫論文寫完了，想知道除了心目中那本還有哪些期刊適合",
+    "pricing": "免費",
+    "tags": [
+      "領域資料庫"
+    ],
+    "articles": []
+  },
+  {
+    "id": "ssrn",
+    "name": "SSRN",
+    "url": "https://www.ssrn.com/",
+    "stage": "找文獻",
+    "tagline": "社會科學的預印本平臺",
+    "note": "經濟、財金、法律、管理與傳播領域的工作論文與預印本聚集地。許多重要研究在正式刊出前一兩年就能在這裡讀到。",
+    "useCase": "做社科題目，想看看最前沿但還沒出版的研究",
+    "pricing": "免費",
+    "tags": [
+      "預印本"
+    ],
+    "articles": []
+  },
+  {
+    "id": "redcap",
+    "name": "REDCap",
+    "url": "https://projectredcap.org/",
+    "stage": "資料分析與方法",
+    "tagline": "臨床與研究用的資料收集",
+    "note": "范德堡大學開發的研究資料收集平臺，內建稽核軌跡與權限控管，符合多數 IRB 對資料保管的要求。加入的學術機構可免費使用。",
+    "useCase": "要收問卷或臨床資料，而 IRB 要求可稽核的資料流程",
+    "pricing": "機構授權",
+    "tags": [],
+    "articles": []
+  },
+  {
+    "id": "ndltd-ncl",
+    "name": "臺灣博碩士論文知識加值系統",
+    "url": "https://ndltd.ncl.edu.tw/",
+    "stage": "找文獻",
+    "tagline": "臺灣學位論文的官方入口",
+    "note": "國家圖書館維運，收錄全國各校的碩博士論文書目與部分全文。寫國內題目時，這裡能看出同題目已經有誰做過、從哪個角度切入。",
+    "useCase": "開題前確認自己的題目在臺灣是不是已經被做爛了",
+    "pricing": "免費",
+    "tags": [
+      "中文文獻"
+    ],
+    "articles": []
+  },
+  {
+    "id": "airiti",
+    "name": "華藝線上圖書館",
+    "url": "https://www.airitilibrary.com/",
+    "stage": "找文獻",
+    "tagline": "華文期刊論文的主要資料庫",
+    "note": "收錄臺灣與華文地區的學術期刊、會議論文與學位論文，是中文文獻回顧繞不開的一站。多數全文需透過學校圖書館的機構授權取得。",
+    "useCase": "文獻回顧要交代中文學界的既有研究",
+    "pricing": "機構授權",
+    "tags": [
+      "中文文獻"
+    ],
+    "articles": []
+  },
+  {
+    "id": "unpaywall",
+    "name": "Unpaywall",
+    "url": "https://unpaywall.org/",
+    "stage": "找文獻",
+    "tagline": "自動找出合法免費的全文",
+    "note": "瀏覽器擴充套件，在付費牆頁面上自動搜尋作者自存版或機構典藏的合法開放版本，找到就顯示綠色解鎖圖示。完全合法，不涉及盜版來源。",
+    "useCase": "沒有機構訂閱，又需要讀那篇被鎖住的論文",
+    "pricing": "免費",
+    "tags": [
+      "開源",
+      "瀏覽器外掛"
+    ],
+    "articles": []
+  },
+  {
+    "id": "pubmed",
+    "name": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/",
+    "stage": "找文獻",
+    "tagline": "生醫文獻的標準起點",
+    "note": "美國國家醫學圖書館維護的生醫書目資料庫，收錄超過三千萬筆文獻，以 MeSH 主題詞建立索引。搭配 PubMed Central 可直接取得大量全文，是醫護、公衛與生命科學繞不開的基礎設施。",
+    "useCase": "做生醫題目要建立第一份書目清單，或想用 MeSH 精準縮小檢索範圍",
+    "pricing": "免費",
+    "tags": [
+      "領域資料庫",
+      "開放 API"
+    ],
+    "articles": []
+  },
+  {
+    "id": "biorxiv-medrxiv",
+    "name": "bioRxiv 與 medRxiv",
+    "url": "https://www.biorxiv.org/",
+    "stage": "找文獻",
+    "tagline": "生命科學與醫學的預印本",
+    "note": "冷泉港實驗室營運的兩個預印本伺服器，bioRxiv 收生物學、medRxiv 收臨床與公衛。論文在同儕審查之前就公開，通常比正式出版早半年到一年。",
+    "useCase": "想追蹤某個題目最新的進展，而正式期刊還沒登出來",
+    "pricing": "免費",
+    "tags": [
+      "預印本",
+      "領域資料庫"
+    ],
+    "articles": []
+  },
+  {
+    "id": "core",
+    "name": "CORE",
+    "url": "https://core.ac.uk/",
+    "stage": "找文獻",
+    "tagline": "開放取用全文的聚合檢索",
+    "note": "匯集全球數千所大學與機構典藏庫的開放取用論文，一次檢索到處存放的全文。碰到商業資料庫鎖權限時，同一篇論文常常合法地躺在某個機構庫裡。",
+    "useCase": "查到一篇沒有訂閱權限的論文，想找有沒有合法的公開全文",
+    "pricing": "免費",
+    "tags": [
+      "開放 API"
+    ],
+    "articles": []
+  },
+  {
+    "id": "litmaps",
+    "name": "Litmaps",
+    "url": "https://www.litmaps.com/",
+    "stage": "找文獻",
+    "tagline": "會持續更新的文獻地圖",
+    "note": "以時間軸與引用關係畫出互動式文獻圖，並且會在背景監控新發表的關聯研究。Connected Papers 給的是單次快照，這個給的是會長大的地圖。",
+    "useCase": "題目已經定了，想在接下來幾個月自動接住新出現的相關文獻",
+    "pricing": "免費＋付費",
+    "tags": [
+      "接 Zotero"
+    ],
+    "articles": []
+  },
+  {
+    "id": "pubscholar",
+    "name": "PubScholar",
+    "url": "https://pubscholar.cn/",
+    "stage": "找文獻",
+    "tagline": "中國科學院的公益學術入口",
+    "note": "中國科學院建置的公益平臺，整合中文期刊、學位論文與預印本，免費開放檢索。與華藝、臺灣博碩士論文系統合起來，華文文獻的覆蓋才算完整。",
+    "useCase": "要做兩岸比較研究，或中文文獻回顧需要涵蓋對岸的期刊與學位論文",
+    "pricing": "免費",
+    "tags": [
+      "中文文獻",
+      "中文介面"
+    ],
+    "articles": []
+  }
+]

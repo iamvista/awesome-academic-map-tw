@@ -1,0 +1,28 @@
+name: 推薦工具
+description: 推薦一個能放進研究流程某一站的工具
+labels: ["推薦工具"]
+body:
+  - type: input
+    id: name
+    attributes: { label: 工具名稱與官方網址 }
+    validations: { required: true }
+  - type: dropdown
+    id: stage
+    attributes:
+      label: 屬於哪一站
+      options: [找文獻, 讀文獻與筆記, 管文獻與引用, 資料分析與方法, 製圖與數據公開, 寫作與潤稿, 投稿與口試, 通用 AI 助理, 不確定]
+    validations: { required: true }
+  - type: textarea
+    id: why
+    attributes: { label: 它解決什麼問題？你怎麼用過它？ }
+    validations: { required: true }
+  - type: textarea
+    id: limits
+    attributes: { label: 限制與要注意的地方, description: 價格、資料使用條款、常見誤用 }
+    validations: { required: true }
+  - type: checkboxes
+    id: coi
+    attributes:
+      label: 利益揭露
+      options:
+        - label: 這是我自己開發或任職公司的產品

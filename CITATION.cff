@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "如果這份資源地圖對你的研究或教學有幫助，歡迎依下列資訊引用。"
+title: "AI 賦能學術研究與寫作：研究生與研究者的資源地圖"
+type: dataset
+authors:
+  - family-names: Cheng
+    given-names: Vista
+    affiliation: "研究者基地 researcher.tw"
+license: CC-BY-4.0
+url: "https://researcher.tw/"
+repository-code: "https://github.com/iamvista/awesome-ai-academic-research-zh"
+date-released: 2026-12-03
+keywords:
+  - academic writing
+  - research methods
+  - AI ethics
+  - graduate students
+  - Taiwan
