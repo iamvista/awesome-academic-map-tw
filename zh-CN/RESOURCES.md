@@ -147,7 +147,7 @@
 | [Elsevier JournalFinder](https://journalfinder.elsevier.com/) | 用摘要配对合适的期刊 | 稿子写完了，还没决定要投哪一本 | 免费 |
 | [Turnitin](https://www.turnitin.com/) | 学位论文的相似度比对标准 | 学位论文口试前，系上要求附上原创性比对报告 | 机构授权 |
 | [ORCID](https://orcid.org/) | 研究者的全球唯一识别码 | 第一次投国际期刊，系统要求填 ORCID | 免费 |
-| 🏠 [AI 使用揭露产生器](https://researcher.tw/tools/ai-disclosure/)（作者自制） | 依你实际的 AI 用途起草揭露声明 | 投稿系统跳出「请说明 AI 使用情形」字段，不知道怎么写 | 免费 |
+| 🏠 [AI 使用揭露＋伦理自检](https://researcher.tw/tools/ai-disclosure/)（作者自制） | 依你实际的 AI 用途起草揭露声明 | 投稿系统跳出「请说明 AI 使用情形」字段，不知道怎么写 | 免费 |
 | [Stanford Agentic Reviewer](https://paperreview.ai/) | 投稿前先让 AI 审一次 | 稿子投出去之前，想先知道审稿人可能在哪里提出疑问 | 免费 |
 | [Open policy finder](https://openpolicyfinder.jisc.ac.uk/) | 查期刊的开放取用政策 | 想把接受稿放上 arXiv 或机构典藏，但不确定会不会违约 | 免费 |
 | [JANE](https://jane.biosemantics.org/) | 用摘要找生医期刊 | 生医论文写完了，想知道除了心目中那本还有哪些期刊适合 | 免费 |
