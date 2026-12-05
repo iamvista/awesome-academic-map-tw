@@ -35,6 +35,7 @@
 ## まず読む（すべて無料）
 
 - 📄 [教授に「まず何か書いてきなさい」と言われたら、何を書けばいいのか](https://researcher.tw/articles/how-to-start-your-thesis/)（中国語・繁体字）
+- 📄 [研究のひらめきはどこから来るのか：海外の研究者 6 人のテーマの見つけ方](https://researcher.tw/articles/finding-research-ideas/)（中国語・繁体字）
 - 📄 [テーマが決まっていなくても、論文は書き始められる](https://researcher.tw/articles/thesis-read-note-think-write/)（中国語・繁体字）
 - 📄 [AI に論文テーマを整理させるのはやめよう](https://researcher.tw/articles/research-prompt-scaffold/)（中国語・繁体字）
 - 📄 [教授に「テーマが大きすぎる」と言われた後に：6 つの無料ツール](https://researcher.tw/articles/tools-workflow-guide/)（中国語・繁体字）

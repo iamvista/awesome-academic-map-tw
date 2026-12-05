@@ -33,6 +33,7 @@
 ## 先讀（全部免費）
 
 - 📄 [教授叫你先寫點東西，到底要寫什麼](https://researcher.tw/articles/how-to-start-your-thesis/)
+- 📄 [研究靈感從哪裡來：六位國外學者找題目的方法](https://researcher.tw/articles/finding-research-ideas/)
 - 📄 [題目還沒定，就能開始寫論文](https://researcher.tw/articles/thesis-read-note-think-write/)
 - 📄 [別再叫 AI 幫你整理論文主題](https://researcher.tw/articles/research-prompt-scaffold/)
 - 📄 [教授說題目太大之後：六支免費工具](https://researcher.tw/articles/tools-workflow-guide/)

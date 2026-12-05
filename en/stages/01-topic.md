@@ -35,6 +35,7 @@ From the [Thesis Stuck-Point Map](https://researcher.tw/thesis-map/) (論文卡�
 ## Read first (all free)
 
 - 📄 [Your Professor Told You to "Write Something" First: What Exactly Should You Write?](https://researcher.tw/articles/how-to-start-your-thesis/) *(in Chinese)*
+- 📄 [Where Do Research Ideas Come From? How Six Scholars Find Their Research Problems](https://researcher.tw/articles/finding-research-ideas/) *(in Chinese)*
 - 📄 [You Can Start Writing Your Thesis Before the Topic Is Settled](https://researcher.tw/articles/thesis-read-note-think-write/) *(in Chinese)*
 - 📄 [Stop Asking AI to "Organize Your Thesis Topic"](https://researcher.tw/articles/research-prompt-scaffold/) *(in Chinese)*
 - 📄 [After Your Professor Says the Topic Is Too Broad: Six Free Tools](https://researcher.tw/articles/tools-workflow-guide/) *(in Chinese)*

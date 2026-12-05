@@ -35,6 +35,7 @@
 ## 先读（全部免费）
 
 - 📄 [教授叫你先写点东西，到底要写什么](https://researcher.tw/articles/how-to-start-your-thesis/)
+- 📄 [研究灵感从哪里来：六位国外学者找题目的方法](https://researcher.tw/articles/finding-research-ideas/)
 - 📄 [题目还没定，就能开始写论文](https://researcher.tw/articles/thesis-read-note-think-write/)
 - 📄 [别再叫 AI 帮你整理论文主题](https://researcher.tw/articles/research-prompt-scaffold/)
 - 📄 [教授说题目太大之后：六支免费工具](https://researcher.tw/articles/tools-workflow-guide/)
