@@ -15,6 +15,7 @@
 - 📄 [研究生该怎么用 AI 才不踩线](https://researcher.tw/articles/grad-students-use-ai/)
 - 📄 [博士的 P 不是 prompt](https://researcher.tw/articles/phd-not-prompt/)
 - 📄 [研究生用 AI 做研究前先过七道检查](https://researcher.tw/articles/ai-research-seven-checks/)
+- 📄 [AI Agent 不是更会聊天的 ChatGPT：交给它之前要懂的五件事](https://researcher.tw/articles/ai-agent-research-delegation/)
 - 📄 [论文脚注里的 Gemini 分享链接](https://researcher.tw/articles/dont-copy-ai-citations/)
 - 📄 [论文开头忘记删的 ChatGPT 开场白](https://researcher.tw/articles/chatgpt-intro-retracted-paper/)
 - 🧭 交互学习单元：[博士的 P 不是 prompt](https://researcher.tw/learn/phd-not-prompt/)：研究生不宜把思考外包给 AI，8 站，手机可用

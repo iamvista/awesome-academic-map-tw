@@ -15,6 +15,7 @@
 - 📄 [How Graduate Students Can Use AI Without Crossing the Line](https://researcher.tw/articles/grad-students-use-ai/) *(in Chinese)*
 - 📄 [The P in PhD Is Not for Prompt](https://researcher.tw/articles/phd-not-prompt/) *(in Chinese)*
 - 📄 [Seven Checks Before Graduate Students Use AI for Research](https://researcher.tw/articles/ai-research-seven-checks/) *(in Chinese)*
+- 📄 [AI Agents Are Not a Chattier ChatGPT: Five Things Researchers Should Know Before Delegating Work](https://researcher.tw/articles/ai-agent-research-delegation/) *(in Chinese)*
 - 📄 [The Gemini Share Link in a Thesis Footnote](https://researcher.tw/articles/dont-copy-ai-citations/) *(in Chinese)*
 - 📄 [The ChatGPT Opening Line Someone Forgot to Delete from a Paper](https://researcher.tw/articles/chatgpt-intro-retracted-paper/) *(in Chinese)*
 - 🧭 Interactive learning module: [The P in PhD Is Not for Prompt](https://researcher.tw/learn/phd-not-prompt/) *(in Chinese)*: graduate students should not outsource their thinking to AI; 8 stops, mobile-friendly

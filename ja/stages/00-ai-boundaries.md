@@ -15,6 +15,7 @@
 - 📄 [大学院生が AI を使うとき、一線を越えないために](https://researcher.tw/articles/grad-students-use-ai/)（中国語・繁体字）
 - 📄 [博士の「P」は prompt ではない](https://researcher.tw/articles/phd-not-prompt/)（中国語・繁体字）
 - 📄 [AI で研究を進める前に通したい 7 つのチェック](https://researcher.tw/articles/ai-research-seven-checks/)（中国語・繁体字）
+- 📄 [AI エージェントはおしゃべりな ChatGPT ではない：仕事を任せる前に知っておきたい 5 つのこと](https://researcher.tw/articles/ai-agent-research-delegation/)（中国語・繁体字）
 - 📄 [論文の脚注に残った Gemini の共有リンク](https://researcher.tw/articles/dont-copy-ai-citations/)（中国語・繁体字）
 - 📄 [論文の冒頭に消し忘れた ChatGPT の前置き](https://researcher.tw/articles/chatgpt-intro-retracted-paper/)（中国語・繁体字）
 - 🧭 インタラクティブ学習ユニット：[博士の「P」は prompt ではない](https://researcher.tw/learn/phd-not-prompt/)：大学院生は思考を AI に外注すべきではない、全 8 ステップ、スマートフォン対応（中国語・繁体字）
