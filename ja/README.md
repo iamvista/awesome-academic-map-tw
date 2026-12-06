@@ -99,6 +99,10 @@
 
 ---
 
+## 関連マップ
+
+- [台湾 AI 学習リソースマップ](https://github.com/iamvista/awesome-ai-learning-tw)（繁体字中国語）：会社員、教師、クリエイター、経営者向けの AI 学習ルート。プロンプト、日常業務、コンテンツ制作から Vibe Coding、AI エージェントまで。研究以外の AI 学習はこちら。
+
 ## コントリビューション
 
 ツールの追加、古くなった情報の訂正、リンク切れの報告を歓迎します。掲載基準と書式は [CONTRIBUTING.md](CONTRIBUTING.md) をご覧ください。

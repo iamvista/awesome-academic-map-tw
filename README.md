@@ -97,6 +97,10 @@
 
 ---
 
+## 相關地圖
+
+- [臺灣 AI 學習資源地圖](https://github.com/iamvista/awesome-ai-learning-tw)：給上班族、老師、創作者與老闆的 AI 學習路線，從提問、日常工作、內容創作到 Vibe Coding 與 AI Agent。研究以外的 AI 學習看這一份。
+
 ## 參與貢獻
 
 歡迎補充工具、更正過期資訊、回報失效連結。收錄標準與格式見 [CONTRIBUTING.md](CONTRIBUTING.md)。

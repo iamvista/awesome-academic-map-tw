@@ -93,6 +93,10 @@ Every stage has the same structure: **What this stage solves → You might be st
 
 ---
 
+## Related Map
+
+- [Taiwan AI Learning Resource Map](https://github.com/iamvista/awesome-ai-learning-tw) (Traditional Chinese): a learning route for office workers, teachers, creators and business owners, from prompting and everyday work to content creation, vibe coding and AI agents. Use it for AI learning beyond research.
+
 ## Contributing
 
 Additions of tools, corrections of outdated information and reports of broken links are all welcome. For inclusion criteria and format, see [CONTRIBUTING.md](CONTRIBUTING.md).

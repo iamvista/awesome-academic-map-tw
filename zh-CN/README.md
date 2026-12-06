@@ -99,6 +99,10 @@
 
 ---
 
+## 相关地图
+
+- [台湾 AI 学习资源地图](https://github.com/iamvista/awesome-ai-learning-tw)：给上班族、老师、创作者与老板的 AI 学习路线，从提问、日常工作、内容创作到 Vibe Coding 与 AI Agent。研究以外的 AI 学习看这一份。
+
 ## 参与贡献
 
 欢迎补充工具、更正过期信息、回报失效链接。收录标准与格式见 [CONTRIBUTING.md](CONTRIBUTING.md)。
