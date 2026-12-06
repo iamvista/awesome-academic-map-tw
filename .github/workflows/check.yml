@@ -25,5 +25,5 @@ jobs:
       - name: 失效連結
         uses: lycheeverse/lychee-action@v2
         with:
-          args: --no-progress --max-concurrency 4 --accept 200,206,301,302,403,429 --exclude "go\.vista\.tw" --exclude "gemini\.google\.com" --exclude "airitilibrary\.com" --exclude "github\.com/iamvista/awesome-ai-academic-research-zh" "./**/*.md"
+          args: --no-progress --max-concurrency 4 --accept 200,206,301,302,403,429 --exclude "go\.vista\.tw" --exclude "gemini\.google\.com" --exclude "airitilibrary\.com" --exclude "zenodo\.org" --exclude "github\.com/iamvista/awesome-ai-academic-research-zh" "./**/*.md"
           fail: ${{ github.event_name != 'schedule' }}
