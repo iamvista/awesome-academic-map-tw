@@ -97,10 +97,6 @@
 
 ---
 
-## 相關地圖
-
-- [臺灣 AI 學習資源地圖](https://github.com/iamvista/awesome-ai-learning-tw)：給上班族、老師、創作者與老闆的 AI 學習路線，從提問、日常工作、內容創作到 Vibe Coding 與 AI Agent。研究以外的 AI 學習看這一份。
-
 ## 參與貢獻
 
 歡迎補充工具、更正過期資訊、回報失效連結。收錄標準與格式見 [CONTRIBUTING.md](CONTRIBUTING.md)。
@@ -120,3 +116,10 @@
 - 文字內容以 [CC BY 4.0](LICENSE) 授權：可自由轉載、改作、用於教學，請標示出處並附上本 repo 或研究者基地的連結。
 - `scripts/` 內的程式碼以 MIT 授權。
 - 學術引用格式見 [CITATION.cff](CITATION.cff)，GitHub 右側的「Cite this repository」可直接複製 APA 或 BibTeX。
+
+## 姊妹地圖
+
+同一位維護者整理的另外兩張開源地圖：
+
+- [臺灣 AI 學習資源地圖](https://github.com/iamvista/awesome-ai-learning-tw)：給上班族、老師、創作者與老闆的 AI 學習路線，從提問、日常工作、內容創作到 Vibe Coding 與 AI Agent。
+- [臺灣好書閱讀地圖](https://github.com/iamvista/awesome-reading-map-tw)：讀書心得與推薦序依十座主題書架整理，照你現在卡住的事，找到下一本該讀的書。

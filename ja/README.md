@@ -99,10 +99,6 @@
 
 ---
 
-## 関連マップ
-
-- [台湾 AI 学習リソースマップ](https://github.com/iamvista/awesome-ai-learning-tw)（繁体字中国語）：会社員、教師、クリエイター、経営者向けの AI 学習ルート。プロンプト、日常業務、コンテンツ制作から Vibe Coding、AI エージェントまで。研究以外の AI 学習はこちら。
-
 ## コントリビューション
 
 ツールの追加、古くなった情報の訂正、リンク切れの報告を歓迎します。掲載基準と書式は [CONTRIBUTING.md](CONTRIBUTING.md) をご覧ください。
@@ -122,3 +118,10 @@
 - 文章は [CC BY 4.0](../LICENSE) で提供しています。転載・改変・授業での利用は自由です。出典を明記し、本リポジトリまたは研究者基地へのリンクを付けてください。
 - `scripts/` 内のコードは MIT ライセンスです。
 - 学術的な引用の形式は [CITATION.cff](../CITATION.cff) を参照してください。GitHub 右側の「Cite this repository」から、APA 形式または BibTeX をそのままコピーできます。
+
+## 姉妹マップ
+
+同じ管理者がまとめた、ほかの二つのオープンソースマップです。
+
+- [台湾 AI 学習リソースマップ](https://github.com/iamvista/awesome-ai-learning-tw)：会社員、教師、クリエイター、経営者向けの AI 学習ルート。プロンプト、日常業務、コンテンツ制作から Vibe Coding、AI エージェントまで。
+- [台湾良書リーディングマップ](https://github.com/iamvista/awesome-reading-map-tw)：読書感想と推薦文を十のテーマ別本棚に整理。いま困っていることから、次に読む一冊を見つけられます。

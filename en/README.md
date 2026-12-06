@@ -93,10 +93,6 @@ Every stage has the same structure: **What this stage solves → You might be st
 
 ---
 
-## Related Map
-
-- [Taiwan AI Learning Resource Map](https://github.com/iamvista/awesome-ai-learning-tw) (Traditional Chinese): a learning route for office workers, teachers, creators and business owners, from prompting and everyday work to content creation, vibe coding and AI agents. Use it for AI learning beyond research.
-
 ## Contributing
 
 Additions of tools, corrections of outdated information and reports of broken links are all welcome. For inclusion criteria and format, see [CONTRIBUTING.md](CONTRIBUTING.md).
@@ -116,3 +112,10 @@ Maintained by Vista Cheng, the site owner of Researcher Base ([researcher.tw](ht
 - The text is licensed under [CC BY 4.0](../LICENSE): you may freely repost, adapt and use it for teaching, provided you credit the source and link to this repo or to Researcher Base.
 - The code in `scripts/` is licensed under MIT.
 - For the citation format, see [CITATION.cff](../CITATION.cff); the "Cite this repository" link on the right side of GitHub gives you APA or BibTeX to copy.
+
+## Sister Maps
+
+Two more open-source maps from the same maintainer:
+
+- [Taiwan AI Learning Resource Map](https://github.com/iamvista/awesome-ai-learning-tw): a learning route for office workers, teachers, creators and business owners, from prompting and everyday work to content creation, vibe coding and AI agents.
+- [Taiwan Reading Map](https://github.com/iamvista/awesome-reading-map-tw): book reviews and forewords arranged on ten topic shelves, so you can find your next book by the problem you are facing.

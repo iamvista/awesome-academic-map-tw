@@ -99,10 +99,6 @@
 
 ---
 
-## 相关地图
-
-- [台湾 AI 学习资源地图](https://github.com/iamvista/awesome-ai-learning-tw)：给上班族、老师、创作者与老板的 AI 学习路线，从提问、日常工作、内容创作到 Vibe Coding 与 AI Agent。研究以外的 AI 学习看这一份。
-
 ## 参与贡献
 
 欢迎补充工具、更正过期信息、回报失效链接。收录标准与格式见 [CONTRIBUTING.md](CONTRIBUTING.md)。
@@ -122,3 +118,10 @@
 - 文字内容以 [CC BY 4.0](../LICENSE) 授权：可自由转载、改作、用于教学，请标示出处并附上本 repo 或研究者基地的链接。
 - `scripts/` 内的代码以 MIT 授权。
 - 学术引用格式见 [CITATION.cff](../CITATION.cff)，GitHub 右侧的「Cite this repository」可直接拷贝 APA 或 BibTeX。
+
+## 姊妹地图
+
+同一位维护者整理的另外两张开源地图：
+
+- [台湾 AI 学习资源地图](https://github.com/iamvista/awesome-ai-learning-tw)：给上班族、老师、创作者与老板的 AI 学习路线，从提问、日常工作、内容创作到 Vibe Coding 与 AI Agent。
+- [台湾好书阅读地图](https://github.com/iamvista/awesome-reading-map-tw)：读书心得与推荐序依十座主题书架整理，照你现在卡住的事，找到下一本该读的书。
