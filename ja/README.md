@@ -119,6 +119,10 @@
 - `scripts/` 内のコードは MIT ライセンスです。
 - 学術的な引用の形式は [CITATION.cff](../CITATION.cff) を参照してください。GitHub 右側の「Cite this repository」から、APA 形式または BibTeX をそのままコピーできます。
 
+## 管理者
+
+このマップは鄭緯筌（Vista Cheng）が管理しています。内容のご提案、講演のご依頼、協業のご相談は[管理者ページ](MAINTAINER.md)をご覧ください。
+
 ## 姉妹マップ
 
 同じ管理者がまとめた、ほかの二つのオープンソースマップです。

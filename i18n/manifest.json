@@ -1,6 +1,6 @@
 {
   "en": {
-    "README.md": "ff077f4d5af16f3a",
+    "README.md": "3c425a8e8277d29c",
     "ETHICS.md": "ebd0aa8c3b1a2a75",
     "CONTRIBUTING.md": "d2b393058d009478",
     "RESOURCES.md": "9b62f4f7e59ed2a6",
@@ -17,10 +17,11 @@
     "stages/09-submission.md": "d8bcbd1e0b6c1224",
     "roles/faculty.md": "9313a1c1813928b2",
     "roles/masters.md": "d16261977b8674b8",
-    "roles/phd.md": "dcb0b30f9da51a79"
+    "roles/phd.md": "dcb0b30f9da51a79",
+    "MAINTAINER.md": "cf3baee7130cfcd7"
   },
   "ja": {
-    "README.md": "ff077f4d5af16f3a",
+    "README.md": "3c425a8e8277d29c",
     "ETHICS.md": "ebd0aa8c3b1a2a75",
     "CONTRIBUTING.md": "d2b393058d009478",
     "RESOURCES.md": "9b62f4f7e59ed2a6",
@@ -37,6 +38,7 @@
     "stages/09-submission.md": "d8bcbd1e0b6c1224",
     "roles/faculty.md": "9313a1c1813928b2",
     "roles/masters.md": "d16261977b8674b8",
-    "roles/phd.md": "dcb0b30f9da51a79"
+    "roles/phd.md": "dcb0b30f9da51a79",
+    "MAINTAINER.md": "cf3baee7130cfcd7"
   }
 }

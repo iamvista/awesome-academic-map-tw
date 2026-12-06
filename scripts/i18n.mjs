@@ -23,7 +23,7 @@ const read = (p) => readFileSync(abs(p), "utf8");
 const sha = (s) => createHash("sha256").update(s).digest("hex").slice(0, 16);
 
 const SOURCES = [
-  "README.md", "ETHICS.md", "CONTRIBUTING.md", "RESOURCES.md", "HANDBOOKS.md",
+  "README.md", "ETHICS.md", "CONTRIBUTING.md", "RESOURCES.md", "HANDBOOKS.md", "MAINTAINER.md",
   ...readdirSync(abs("stages")).filter((f) => f.endsWith(".md")).sort().map((f) => `stages/${f}`),
   ...readdirSync(abs("roles")).filter((f) => f.endsWith(".md")).sort().map((f) => `roles/${f}`),
 ];

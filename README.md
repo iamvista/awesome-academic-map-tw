@@ -117,6 +117,10 @@
 - `scripts/` 內的程式碼以 MIT 授權。
 - 學術引用格式見 [CITATION.cff](CITATION.cff)，GitHub 右側的「Cite this repository」可直接複製 APA 或 BibTeX。
 
+## 維護者
+
+這份地圖由鄭緯筌（Vista Cheng）維護。想推薦內容、邀請演講或洽談合作，請看[維護者頁](MAINTAINER.md)。
+
 ## 姊妹地圖
 
 同一位維護者整理的另外兩張開源地圖：

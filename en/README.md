@@ -113,6 +113,10 @@ Maintained by Vista Cheng, the site owner of Researcher Base ([researcher.tw](ht
 - The code in `scripts/` is licensed under MIT.
 - For the citation format, see [CITATION.cff](../CITATION.cff); the "Cite this repository" link on the right side of GitHub gives you APA or BibTeX to copy.
 
+## Maintainer
+
+This map is maintained by Vista Cheng (鄭緯筌). To suggest content, invite a talk or discuss collaboration, see the [maintainer page](MAINTAINER.md).
+
 ## Sister Maps
 
 Two more open-source maps from the same maintainer:
