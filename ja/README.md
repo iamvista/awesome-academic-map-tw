@@ -1,6 +1,6 @@
 <!-- README.md（繁体字中国語）からの翻訳です。まず中国語の原文を修正し、この訳文を更新してから node scripts/i18n.mjs --stamp ja README.md を実行してください。 -->
 
-# AI で拓く学術研究と論文執筆：大学院生と研究者のためのリソースマップ
+# 台湾学術研究リソースマップ
 
 > 本ページは[繁体字中国語の原文](../README.md)の日本語訳です。このマップは台湾の大学院生と研究者向けに作られており、リンク先の記事・無料講座・ツール・ハンドブックの多くは繁体字中国語です。
 
@@ -103,7 +103,7 @@
 
 ツールの追加、古くなった情報の訂正、リンク切れの報告を歓迎します。掲載基準と書式は [CONTRIBUTING.md](CONTRIBUTING.md) をご覧ください。
 
-最も簡単な貢献方法は、[issue を立てて](https://github.com/iamvista/awesome-ai-academic-research-zh/issues/new/choose)、どこが間違っているか、何が足りないかをお知らせいただくことです。
+最も簡単な貢献方法は、[issue を立てて](https://github.com/iamvista/awesome-academic-map-tw/issues/new/choose)、どこが間違っているか、何が足りないかをお知らせいただくことです。
 
 ## このマップについて
 

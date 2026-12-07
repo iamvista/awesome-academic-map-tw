@@ -2,7 +2,7 @@
 
 謝謝你願意幫這份地圖變得更好。以下幾種貢獻，三十分鐘內都做得完：
 
-1. **回報失效連結或過期資訊**：工具改名、改價、停止服務，[開 issue](https://github.com/iamvista/awesome-ai-academic-research-zh/issues/new/choose) 告訴我們。
+1. **回報失效連結或過期資訊**：工具改名、改價、停止服務，[開 issue](https://github.com/iamvista/awesome-academic-map-tw/issues/new/choose) 告訴我們。
 2. **推薦一個工具**：用「推薦工具」issue 範本，說明它解決研究流程哪一站的什麼問題。
 3. **更正錯字或用語**：直接開 PR。
 4. **分享你所在領域的做法**：某個學門特有的資料庫、格式規範或期刊 AI 政策。

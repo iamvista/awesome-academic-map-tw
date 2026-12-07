@@ -1,4 +1,4 @@
-# AI 賦能學術研究與寫作：研究生與研究者的資源地圖
+# 臺灣學術研究資源地圖
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](LICENSE)
 [![語言：繁體中文](https://img.shields.io/badge/語言-繁體中文-blue.svg)](README.md)
@@ -101,7 +101,7 @@
 
 歡迎補充工具、更正過期資訊、回報失效連結。收錄標準與格式見 [CONTRIBUTING.md](CONTRIBUTING.md)。
 
-最簡單的貢獻方式：[開一個 issue](https://github.com/iamvista/awesome-ai-academic-research-zh/issues/new/choose)，告訴我們哪裡錯了、哪裡缺了。
+最簡單的貢獻方式：[開一個 issue](https://github.com/iamvista/awesome-academic-map-tw/issues/new/choose)，告訴我們哪裡錯了、哪裡缺了。
 
 ## 關於這份地圖
 

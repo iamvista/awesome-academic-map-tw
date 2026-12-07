@@ -15,7 +15,7 @@
 
 | 繁中 | English | 日本語 |
 |---|---|---|
-| AI 賦能學術研究與寫作：研究生與研究者的資源地圖 | AI for Academic Research and Writing: A Resource Map for Graduate Students and Researchers | AI で拓く学術研究と論文執筆：大学院生と研究者のためのリソースマップ |
+| 臺灣學術研究資源地圖 | Taiwan Academic Research Resource Map | 台湾学術研究リソースマップ |
 | 研究者基地 | Researcher Base (researcher.tw) | 研究者基地（researcher.tw） |
 | 教學簡報庫 | Teaching Slide Library | 授業スライド・ライブラリ |
 | 論文卡關地圖 | Thesis Stuck-Point Map | 論文つまずきマップ |

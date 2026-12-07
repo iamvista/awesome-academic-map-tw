@@ -6,7 +6,7 @@
 
 Thank you for helping make this map better. Each of the following kinds of contribution can be done in thirty minutes:
 
-1. **Report a broken link or outdated information**: if a tool has been renamed, repriced or discontinued, [open an issue](https://github.com/iamvista/awesome-ai-academic-research-zh/issues/new/choose) and tell us.
+1. **Report a broken link or outdated information**: if a tool has been renamed, repriced or discontinued, [open an issue](https://github.com/iamvista/awesome-academic-map-tw/issues/new/choose) and tell us.
 2. **Recommend a tool**: use the "recommend a tool" issue template and explain what problem it solves at which stage of the research workflow.
 3. **Correct a typo or wording**: open a PR directly.
 4. **Share how things are done in your field**: a discipline-specific database, formatting convention or journal AI policy.

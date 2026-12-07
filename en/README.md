@@ -1,6 +1,6 @@
 <!-- Translated from README.md (Traditional Chinese). Edit the Chinese source first, then update this file and run: node scripts/i18n.mjs --stamp en README.md -->
 
-# AI for Academic Research and Writing: A Resource Map for Graduate Students and Researchers
+# Taiwan Academic Research Resource Map
 
 > This is an English translation of the [Traditional Chinese original](../README.md). The map was written for graduate students and researchers in Taiwan; most linked articles, free courses, tools and handbooks are in Traditional Chinese.
 
@@ -97,7 +97,7 @@ Every stage has the same structure: **What this stage solves → You might be st
 
 Additions of tools, corrections of outdated information and reports of broken links are all welcome. For inclusion criteria and format, see [CONTRIBUTING.md](CONTRIBUTING.md).
 
-The easiest way to contribute: [open an issue](https://github.com/iamvista/awesome-ai-academic-research-zh/issues/new/choose) and tell us what is wrong or missing.
+The easiest way to contribute: [open an issue](https://github.com/iamvista/awesome-academic-map-tw/issues/new/choose) and tell us what is wrong or missing.
 
 ## About This Map
 

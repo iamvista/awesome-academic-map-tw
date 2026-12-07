@@ -1,4 +1,4 @@
-# AI 赋能学术研究与写作：研究生与研究者的资源地图
+# 台湾学术研究资源地图
 
 > 本页由[繁体中文原文](../README.md)以 OpenCC 自动转换，内容以繁体版为准。文中链接的研究者基地网站与手册为繁体中文。
 
@@ -103,7 +103,7 @@
 
 欢迎补充工具、更正过期信息、回报失效链接。收录标准与格式见 [CONTRIBUTING.md](CONTRIBUTING.md)。
 
-最简单的贡献方式：[开一个 issue](https://github.com/iamvista/awesome-ai-academic-research-zh/issues/new/choose)，告诉我们哪里错了、哪里缺了。
+最简单的贡献方式：[开一个 issue](https://github.com/iamvista/awesome-academic-map-tw/issues/new/choose)，告诉我们哪里错了、哪里缺了。
 
 ## 关于这份地图
 
