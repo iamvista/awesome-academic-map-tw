@@ -127,3 +127,4 @@
 
 - [臺灣 AI 學習資源地圖](https://github.com/iamvista/awesome-ai-learning-tw)：給上班族、老師、創作者與老闆的 AI 學習路線，從提問、日常工作、內容創作到 Vibe Coding 與 AI Agent。
 - [臺灣好書閱讀地圖](https://github.com/iamvista/awesome-reading-map-tw)：讀書心得與推薦序依十座主題書架整理，照你現在卡住的事，找到下一本該讀的書。
+- [臺灣寫作資源地圖](https://github.com/iamvista/awesome-writing-map-tw)：把寫作教學文章、書、課程與訪談影片排成十站路線，從開始寫、文案與標題，一路到出書與以寫作為業。

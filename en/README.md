@@ -123,3 +123,4 @@ Two more open-source maps from the same maintainer:
 
 - [Taiwan AI Learning Resource Map](https://github.com/iamvista/awesome-ai-learning-tw): a learning route for office workers, teachers, creators and business owners, from prompting and everyday work to content creation, vibe coding and AI agents.
 - [Taiwan Reading Map](https://github.com/iamvista/awesome-reading-map-tw): book reviews and forewords arranged on ten topic shelves, so you can find your next book by the problem you are facing.
+- [Taiwan Writing Resource Map](https://github.com/iamvista/awesome-writing-map-tw): writing lessons, books, courses and interview videos arranged into a ten-station route, from getting started and copywriting to publishing a book and writing for a living.

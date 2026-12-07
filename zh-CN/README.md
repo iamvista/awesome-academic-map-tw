@@ -129,3 +129,4 @@
 
 - [台湾 AI 学习资源地图](https://github.com/iamvista/awesome-ai-learning-tw)：给上班族、老师、创作者与老板的 AI 学习路线，从提问、日常工作、内容创作到 Vibe Coding 与 AI Agent。
 - [台湾好书阅读地图](https://github.com/iamvista/awesome-reading-map-tw)：读书心得与推荐序依十座主题书架整理，照你现在卡住的事，找到下一本该读的书。
+- [台湾写作资源地图](https://github.com/iamvista/awesome-writing-map-tw)：把写作教学文章、书、课程与访谈视频排成十站路线，从开始写、文案与标题，一路到出书与以写作为业。
