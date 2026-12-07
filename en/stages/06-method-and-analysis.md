@@ -113,7 +113,7 @@ Filterable online version (free, open-source, Chinese-language): [Researcher Bas
 
 - **What it does**: Apply for the raw data of social science surveys in Taiwan
 - **When to use it**: You want nationally representative survey data to answer your research question, and a questionnaire of your own could never reach that sample size or sampling quality
-- **Pricing**: Free (registration required) | Domain database, Chinese interface
+- **Pricing**: Free | Domain database, Chinese interface
 - **Caveats**: Academia Sinica archives the data and questionnaires of academic surveys in Taiwan. You can browse the catalog and apply to use datasets for secondary analysis, so you do not have to collect data from scratch. Each dataset has its own application conditions and terms of use, and some are restricted data: register and accept the terms first, and cite the data source in your paper as required.
 
 #### [Academia Sinica Human Research Ethics Governance (中央研究院人類研究倫理治理架構)](https://irb.sinica.edu.tw/)

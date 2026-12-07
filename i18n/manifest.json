@@ -1,9 +1,9 @@
 {
   "en": {
-    "README.md": "6197b15b98fa6520",
+    "README.md": "54108a3ab620c9fa",
     "ETHICS.md": "ebd0aa8c3b1a2a75",
     "CONTRIBUTING.md": "eeeb911ba9a6da43",
-    "RESOURCES.md": "1ae6a7d14a9ee35e",
+    "RESOURCES.md": "2e8592c3c7054d15",
     "HANDBOOKS.md": "5f464e1be166b127",
     "stages/00-ai-boundaries.md": "bd81fb3e597175e3",
     "stages/01-topic.md": "51d1cd58f347f67f",
@@ -11,7 +11,7 @@
     "stages/03-read-and-note.md": "a1721a6efaf397e2",
     "stages/04-manage-citations.md": "cdf4c874e2e321b5",
     "stages/05-literature-review.md": "8b05c66873c59480",
-    "stages/06-method-and-analysis.md": "554e811312b56e86",
+    "stages/06-method-and-analysis.md": "6f2adb53f5224330",
     "stages/07-writing.md": "9e711ce8ab4bf51f",
     "stages/08-present-and-defense.md": "a6da793e7bfecd50",
     "stages/09-submission.md": "63647dc8acebf862",
@@ -21,10 +21,10 @@
     "MAINTAINER.md": "dcc01d78defe6e9b"
   },
   "ja": {
-    "README.md": "6197b15b98fa6520",
+    "README.md": "54108a3ab620c9fa",
     "ETHICS.md": "ebd0aa8c3b1a2a75",
     "CONTRIBUTING.md": "eeeb911ba9a6da43",
-    "RESOURCES.md": "1ae6a7d14a9ee35e",
+    "RESOURCES.md": "2e8592c3c7054d15",
     "HANDBOOKS.md": "5f464e1be166b127",
     "stages/00-ai-boundaries.md": "bd81fb3e597175e3",
     "stages/01-topic.md": "51d1cd58f347f67f",
@@ -32,7 +32,7 @@
     "stages/03-read-and-note.md": "a1721a6efaf397e2",
     "stages/04-manage-citations.md": "cdf4c874e2e321b5",
     "stages/05-literature-review.md": "8b05c66873c59480",
-    "stages/06-method-and-analysis.md": "554e811312b56e86",
+    "stages/06-method-and-analysis.md": "6f2adb53f5224330",
     "stages/07-writing.md": "9e711ce8ab4bf51f",
     "stages/08-present-and-defense.md": "a6da793e7bfecd50",
     "stages/09-submission.md": "63647dc8acebf862",

@@ -32,11 +32,8 @@
 | [Elicit](https://elicit.com/) | 自動萃取論文欄位的研究助理 | 要做系統性文獻回顧，需要把幾十篇論文的方法與結果攤成一張表 | 免費＋付費 |
 | [Consensus](https://consensus.app/) | 查一個論點有沒有實證支持 | 想確認某個常被引用的說法，實證證據到底站不站得住 | 免費＋付費 |
 | [Undermind](https://www.undermind.ai/) | 願意慢慢找的深度檢索代理 | 關鍵字都試過了還是找不到對的文獻 | 免費＋付費 |
-| [Rayyan](https://www.rayyan.ai/) | 系統性回顧的篩選工作臺 | 兩個人要各自獨立篩上千筆書目，再比對彼此的判斷差異 | 免費＋付費 |
 | [STORM](https://storm.genie.stanford.edu/) | 產出帶引用的主題綜述 | 完全陌生的主題，要先摸清它有哪些子題與可用來源 | 免費 |
-| [ASReview](https://asreview.nl/) | 用主動學習排序待篩文獻 | 要篩的書目數量大到人工掃不完，又不想把資料上傳到雲端 | 免費 |
 | [arXiv](https://arxiv.org/) | 理工與計算領域的預印本重鎮 | 追蹤 AI 或計算方法的最新進展，等不到期刊出版 | 免費 |
-| [Covidence](https://www.covidence.org/) | Cochrane 取向的回顧平臺 | 要做符合 Cochrane 規範的系統性回顧或統合分析 | 機構授權 |
 | [SSRN](https://www.ssrn.com/) | 社會科學的預印本平臺 | 做社科題目，想看看最前沿但還沒出版的研究 | 免費 |
 | [臺灣博碩士論文知識加值系統](https://ndltd.ncl.edu.tw/) | 臺灣學位論文的官方入口 | 開題前確認自己的題目在臺灣是不是已經被做爛了 | 免費 |
 | [華藝線上圖書館](https://www.airitilibrary.com/) | 華文期刊論文的主要資料庫 | 文獻回顧要交代中文學界的既有研究 | 機構授權 |
@@ -46,6 +43,9 @@
 | [CORE](https://core.ac.uk/) | 開放取用全文的聚合檢索 | 查到一篇沒有訂閱權限的論文，想找有沒有合法的公開全文 | 免費 |
 | [Litmaps](https://www.litmaps.com/) | 會持續更新的文獻地圖 | 題目已經定了，想在接下來幾個月自動接住新出現的相關文獻 | 免費＋付費 |
 | [PubScholar](https://pubscholar.cn/) | 中國科學院的公益學術入口 | 要做兩岸比較研究，或中文文獻回顧需要涵蓋對岸的期刊與學位論文 | 免費 |
+| [Rayyan](https://www.rayyan.ai/) | 系統性回顧的篩選工作臺 | 兩個人要各自獨立篩上千筆書目，再比對彼此的判斷差異 | 免費＋付費 |
+| [ASReview](https://asreview.nl/) | 用主動學習排序待篩文獻 | 要篩的書目數量大到人工掃不完，又不想把資料上傳到雲端 | 免費 |
+| [Covidence](https://www.covidence.org/) | Cochrane 取向的回顧平臺 | 要做符合 Cochrane 規範的系統性回顧或統合分析 | 機構授權 |
 | [國家圖書館期刊文獻資訊網](https://tpl.ncl.edu.tw/NclService/) | 查臺灣期刊論文的索引與摘要 | 題目和臺灣本土現象有關，Google Scholar 與國際資料庫找不到足夠的中文期刊論文 | 免費 |
 
 每項的限制與提醒見[研究者基地資源庫](https://researcher.tw/resources/#stage-find-literature)。
@@ -98,7 +98,7 @@
 | [Google Colab](https://colab.research.google.com/) | 免安裝的雲端 Python 環境 | 要跑 Python 分析，但不想在自己電腦上折騰安裝環境 | 免費＋付費 |
 | [Open Science Framework](https://osf.io/) | 研究預先註冊與資料開放平臺 | 想提高研究可信度，或期刊要求提供開放資料連結 | 免費 |
 | [REDCap](https://projectredcap.org/) | 臨床與研究用的資料收集 | 要收問卷或臨床資料，而 IRB 要求可稽核的資料流程 | 機構授權 |
-| [學術調查研究資料庫 SRDA](https://srda.sinica.edu.tw/) | 申請臺灣社會科學調查的原始資料 | 想用具全國代表性的調查資料回答研究問題，但自己發問卷的樣本數與抽樣都做不到 | 免費（需註冊） |
+| [學術調查研究資料庫 SRDA](https://srda.sinica.edu.tw/) | 申請臺灣社會科學調查的原始資料 | 想用具全國代表性的調查資料回答研究問題，但自己發問卷的樣本數與抽樣都做不到 | 免費 |
 | [中央研究院人類研究倫理治理架構](https://irb.sinica.edu.tw/) | 看懂什麼樣的研究要送倫理審查 | 訪談或問卷開始前，不確定自己的研究要不要送倫理審查、該準備哪些文件 | 免費 |
 
 每項的限制與提醒見[研究者基地資源庫](https://researcher.tw/resources/#stage-analysis-and-methods)。

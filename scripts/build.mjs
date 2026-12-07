@@ -22,9 +22,6 @@ const tools = read("data/tools.json");
 const learn = read("data/learn.json");
 const map = read("data/thesis-map.json");
 
-// 臺灣在地資源：研究者基地的同步資料沒有，由 curated.json 的 addResources 手寫補上（同步時不會被蓋掉）
-resources.push(...(curated.addResources ?? []));
-
 // 同步資料的措辭覆寫（見 curated.json 的 overrides）
 const ov = curated.overrides ?? {};
 const applyOv = (list, key, table) => list.forEach((x) => Object.assign(x, table?.[x[key]] ?? {}));

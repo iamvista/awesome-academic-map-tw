@@ -18,7 +18,7 @@
   {
     "id": "gemini-notebook",
     "name": "Gemini Notebook",
-    "url": "https://notebooklm.google.com/",
+    "url": "https://notebook.google.com/",
     "stage": "讀文獻與筆記",
     "tagline": "以自己的文獻為知識庫的 AI 助理",
     "note": "只讀你上傳的來源，不亂查網路，因此每個回答都能點回原文段落。摘要、時間軸、簡報與語音導覽都能一鍵生成，是備考與精讀最常用的工具。原名 NotebookLM，2026 年 7 月更名。",
@@ -319,9 +319,7 @@
     "tags": [
       "可離線"
     ],
-    "articles": [
-      "jasp-statistics-guide"
-    ]
+    "articles": []
   },
   {
     "id": "deepl",
@@ -710,10 +708,10 @@
   {
     "id": "retraction-watch",
     "name": "Retraction Watch Database",
-    "url": "http://retractiondatabase.org/",
+    "url": "https://retractiondatabase.org/",
     "stage": "管文獻與引用",
     "tagline": "查一篇論文是否已被撤稿",
-    "note": "全球撤稿論文的公開資料庫，收錄撤稿原因與時間。引用清單送出前掃一次，可以避免引到已經被撤下的研究這種致命錯誤。",
+    "note": "全球撤稿論文的公開資料庫，收錄撤稿原因與時間。引用清單送出前掃一次，可以避免引到已經被撤下的研究這種致命錯誤。這份資料也由 Crossref 以 REST API 與 CSV 公開提供，可批次比對整份參考文獻的 DOI。",
     "useCase": "投稿前最後一輪檢查參考文獻的可靠性",
     "pricing": "免費",
     "tags": [],
@@ -727,7 +725,7 @@
     "url": "https://colab.research.google.com/",
     "stage": "資料分析與方法",
     "tagline": "免安裝的雲端 Python 環境",
-    "note": "瀏覽器就能跑 Python，免費層還附 GPU，適合文字探勘與機器學習分析。筆記本可直接分享，投稿時附上分析程式碼相當方便。",
+    "note": "瀏覽器就能跑 Python，免費層還附 GPU，適合文字探勘與機器學習分析。筆記本可直接分享，投稿時附上分析程式碼相當方便。資料在 Google 的雲端上執行，只放已去識別化的資料，可識別個人的訪談或問卷資料不要上傳。",
     "useCase": "要跑 Python 分析，但不想在自己電腦上折騰安裝環境",
     "pricing": "免費＋付費",
     "tags": [],
@@ -804,9 +802,7 @@
     "tags": [
       "開源"
     ],
-    "articles": [
-      "jasp-statistics-guide"
-    ]
+    "articles": []
   },
   {
     "id": "ai-disclosure",
@@ -887,21 +883,6 @@
     "articles": []
   },
   {
-    "id": "rayyan",
-    "name": "Rayyan",
-    "url": "https://www.rayyan.ai/",
-    "stage": "資料分析與方法",
-    "tagline": "系統性回顧的篩選工作臺",
-    "note": "系統性文獻回顧的標題與摘要篩選平臺，支援多人盲選、衝突裁決與 PRISMA 流程數據。免費層足以支撐一篇學位論文規模的回顧。",
-    "useCase": "兩個人要各自獨立篩上千筆書目，再比對彼此的判斷差異",
-    "pricing": "免費＋付費",
-    "tags": [
-      "系統性回顧",
-      "AI 驅動"
-    ],
-    "articles": []
-  },
-  {
     "id": "linggle",
     "name": "Linggle",
     "url": "https://linggle.com/",
@@ -931,22 +912,6 @@
     "articles": []
   },
   {
-    "id": "asreview",
-    "name": "ASReview",
-    "url": "https://asreview.nl/",
-    "stage": "資料分析與方法",
-    "tagline": "用主動學習排序待篩文獻",
-    "note": "烏特勒支大學開發的開源篩選工具，你標記少數幾篇之後，演算法會把最可能相關的排到前面。可以完全在本機跑，資料不出你的電腦。",
-    "useCase": "要篩的書目數量大到人工掃不完，又不想把資料上傳到雲端",
-    "pricing": "免費",
-    "tags": [
-      "開源",
-      "系統性回顧",
-      "可離線"
-    ],
-    "articles": []
-  },
-  {
     "id": "open-policy-finder",
     "name": "Open policy finder",
     "url": "https://openpolicyfinder.jisc.ac.uk/",
@@ -969,20 +934,6 @@
     "pricing": "免費",
     "tags": [
       "預印本"
-    ],
-    "articles": []
-  },
-  {
-    "id": "covidence",
-    "name": "Covidence",
-    "url": "https://www.covidence.org/",
-    "stage": "資料分析與方法",
-    "tagline": "Cochrane 取向的回顧平臺",
-    "note": "考科藍協作組織推薦的系統性回顧工具，涵蓋去重、全文篩選、資料擷取到偏誤風險評估的完整流程。臺灣不少醫學院與護理系有機構授權，先問圖書館再說。",
-    "useCase": "要做符合 Cochrane 規範的系統性回顧或統合分析",
-    "pricing": "機構授權",
-    "tags": [
-      "系統性回顧"
     ],
     "articles": []
   },
@@ -1027,6 +978,20 @@
     "articles": []
   },
   {
+    "id": "tssci-thci",
+    "name": "TSSCI／THCI 核心期刊名單",
+    "url": "https://www.hss.ntu.edu.tw/zh-tw/thcitssci",
+    "stage": "投稿與口試",
+    "tagline": "查臺灣人文社會科學核心期刊收錄結果",
+    "note": "國科會人文社會科學研究中心公布的期刊評比與核心期刊收錄結果，人文學領域為 THCI，社會科學領域為 TSSCI，依學門與評比年度分別公告。名單每隔幾年重新評比，投稿前要確認該刊在你關心的年度仍在名單內，也要確認自己系所與學校對畢業門檻的認定規則。",
+    "useCase": "選投稿期刊時，要確認它是不是系所畢業門檻或升等規定認可的臺灣核心期刊",
+    "pricing": "免費",
+    "tags": [
+      "中文介面"
+    ],
+    "articles": []
+  },
+  {
     "id": "ndltd-ncl",
     "name": "臺灣博碩士論文知識加值系統",
     "url": "https://ndltd.ncl.edu.tw/",
@@ -1041,6 +1006,21 @@
     "articles": []
   },
   {
+    "id": "srda",
+    "name": "學術調查研究資料庫 SRDA",
+    "url": "https://srda.sinica.edu.tw/",
+    "stage": "資料分析與方法",
+    "tagline": "申請臺灣社會科學調查的原始資料",
+    "note": "由中央研究院典藏臺灣學術調查研究的資料與問卷，可查詢目錄並申請做二手資料分析，不必自己從零收集資料。每個資料集有各自的申請條件與使用規範，部分屬限制性資料，要先註冊並同意使用規定，論文裡也要照規定引註資料來源。",
+    "useCase": "想用具全國代表性的調查資料回答研究問題，但自己發問卷的樣本數與抽樣都做不到",
+    "pricing": "免費",
+    "tags": [
+      "中文介面",
+      "領域資料庫"
+    ],
+    "articles": []
+  },
+  {
     "id": "airiti",
     "name": "華藝線上圖書館",
     "url": "https://www.airitilibrary.com/",
@@ -1051,6 +1031,20 @@
     "pricing": "機構授權",
     "tags": [
       "中文文獻"
+    ],
+    "articles": []
+  },
+  {
+    "id": "sinica-irb-faq",
+    "name": "中央研究院人類研究倫理治理架構",
+    "url": "https://irb.sinica.edu.tw/",
+    "stage": "資料分析與方法",
+    "tagline": "看懂什麼樣的研究要送倫理審查",
+    "note": "中央研究院公開的研究倫理審查說明與常見問答，講解哪些以人為對象的研究要送審、哪些可以申請免審。這是中研院內部的規定，你的研究要送哪個審查會、用什麼表格，一律以所屬學校或機構的研究倫理中心為準。",
+    "useCase": "訪談或問卷開始前，不確定自己的研究要不要送倫理審查、該準備哪些文件",
+    "pricing": "免費",
+    "tags": [
+      "中文介面"
     ],
     "articles": []
   },
@@ -1135,6 +1129,66 @@
     "tagline": "中國科學院的公益學術入口",
     "note": "中國科學院建置的公益平臺，整合中文期刊、學位論文與預印本，免費開放檢索。與華藝、臺灣博碩士論文系統合起來，華文文獻的覆蓋才算完整。只用來檢索公開文獻，不要上傳未發表的研究資料；任職公部門或執行政府計畫者，先確認所屬機關對中國大陸網站的使用規範。",
     "useCase": "要做兩岸比較研究，或中文文獻回顧需要涵蓋對岸的期刊與學位論文",
+    "pricing": "免費",
+    "tags": [
+      "中文文獻",
+      "中文介面"
+    ],
+    "articles": []
+  },
+  {
+    "id": "rayyan",
+    "name": "Rayyan",
+    "url": "https://www.rayyan.ai/",
+    "stage": "找文獻",
+    "tagline": "系統性回顧的篩選工作臺",
+    "note": "系統性文獻回顧的標題與摘要篩選平臺，支援多人盲選、衝突裁決與 PRISMA 流程數據。免費層足以支撐一篇學位論文規模的回顧。",
+    "useCase": "兩個人要各自獨立篩上千筆書目，再比對彼此的判斷差異",
+    "pricing": "免費＋付費",
+    "tags": [
+      "系統性回顧",
+      "AI 驅動"
+    ],
+    "articles": []
+  },
+  {
+    "id": "asreview",
+    "name": "ASReview",
+    "url": "https://asreview.nl/",
+    "stage": "找文獻",
+    "tagline": "用主動學習排序待篩文獻",
+    "note": "烏特勒支大學開發的開源篩選工具，你標記少數幾篇之後，演算法會把最可能相關的排到前面。可以完全在本機跑，資料不出你的電腦。",
+    "useCase": "要篩的書目數量大到人工掃不完，又不想把資料上傳到雲端",
+    "pricing": "免費",
+    "tags": [
+      "開源",
+      "系統性回顧",
+      "可離線"
+    ],
+    "articles": []
+  },
+  {
+    "id": "covidence",
+    "name": "Covidence",
+    "url": "https://www.covidence.org/",
+    "stage": "找文獻",
+    "tagline": "Cochrane 取向的回顧平臺",
+    "note": "考科藍協作組織推薦的系統性回顧工具，涵蓋去重、全文篩選、資料擷取到偏誤風險評估的完整流程。臺灣不少醫學院與護理系有機構授權，先問圖書館再說。",
+    "useCase": "要做符合 Cochrane 規範的系統性回顧或統合分析",
+    "pricing": "機構授權",
+    "tags": [
+      "系統性回顧"
+    ],
+    "articles": []
+  },
+  {
+    "id": "ncl-periodical-index",
+    "name": "國家圖書館期刊文獻資訊網",
+    "url": "https://tpl.ncl.edu.tw/NclService/",
+    "stage": "找文獻",
+    "tagline": "查臺灣期刊論文的索引與摘要",
+    "note": "收錄臺灣出版期刊的論文索引，臺灣本土議題常見的學報、專刊與機構期刊，在國際資料庫裡常漏掉，這裡查得到。能不能直接讀全文，取決於出版者與館藏授權，查到後要再到期刊或學校圖書館取得。",
+    "useCase": "題目和臺灣本土現象有關，Google Scholar 與國際資料庫找不到足夠的中文期刊論文",
     "pricing": "免費",
     "tags": [
       "中文文獻",

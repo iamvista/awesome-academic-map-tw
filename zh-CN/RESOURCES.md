@@ -34,11 +34,8 @@
 | [Elicit](https://elicit.com/) | 自动萃取论文字段的研究助理 | 要做系统性文献回顾，需要把几十篇论文的方法与结果摊成一张表 | 免费＋付费 |
 | [Consensus](https://consensus.app/) | 查一个论点有没有实证支持 | 想确认某个常被引用的说法，实证证据到底站不站得住 | 免费＋付费 |
 | [Undermind](https://www.undermind.ai/) | 愿意慢慢找的深度检索代理 | 关键字都试过了还是找不到对的文献 | 免费＋付费 |
-| [Rayyan](https://www.rayyan.ai/) | 系统性回顾的筛选工作台 | 两个人要各自独立筛上千笔书目，再比对彼此的判断差异 | 免费＋付费 |
 | [STORM](https://storm.genie.stanford.edu/) | 产出带引用的主题综述 | 完全陌生的主题，要先摸清它有哪些子题与可用来源 | 免费 |
-| [ASReview](https://asreview.nl/) | 用主动学习排序待筛文献 | 要筛的书目数量大到人工扫不完，又不想把数据上传到云端 | 免费 |
 | [arXiv](https://arxiv.org/) | 理工与计算领域的预印本重镇 | 追踪 AI 或计算方法的最新进展，等不到期刊出版 | 免费 |
-| [Covidence](https://www.covidence.org/) | Cochrane 取向的回顾平台 | 要做符合 Cochrane 规范的系统性回顾或统合分析 | 机构授权 |
 | [SSRN](https://www.ssrn.com/) | 社会科学的预印本平台 | 做社科题目，想看看最前沿但还没出版的研究 | 免费 |
 | [台湾博硕士论文知识加值系统](https://ndltd.ncl.edu.tw/) | 台湾学位论文的官方入口 | 开题前确认自己的题目在台湾是不是已经被做烂了 | 免费 |
 | [华艺在线图书馆](https://www.airitilibrary.com/) | 华文期刊论文的主要数据库 | 文献回顾要交代中文学界的既有研究 | 机构授权 |
@@ -48,6 +45,9 @@
 | [CORE](https://core.ac.uk/) | 开放取用全文的聚合检索 | 查到一篇没有订阅权限的论文，想找有没有合法的公开全文 | 免费 |
 | [Litmaps](https://www.litmaps.com/) | 会持续更新的文献地图 | 题目已经定了，想在接下来几个月自动接住新出现的相关文献 | 免费＋付费 |
 | [PubScholar](https://pubscholar.cn/) | 中国科学院的公益学术入口 | 要做两岸比较研究，或中文文献回顾需要涵盖对岸的期刊与学位论文 | 免费 |
+| [Rayyan](https://www.rayyan.ai/) | 系统性回顾的筛选工作台 | 两个人要各自独立筛上千笔书目，再比对彼此的判断差异 | 免费＋付费 |
+| [ASReview](https://asreview.nl/) | 用主动学习排序待筛文献 | 要筛的书目数量大到人工扫不完，又不想把数据上传到云端 | 免费 |
+| [Covidence](https://www.covidence.org/) | Cochrane 取向的回顾平台 | 要做符合 Cochrane 规范的系统性回顾或统合分析 | 机构授权 |
 | [国家图书馆期刊文献信息网](https://tpl.ncl.edu.tw/NclService/) | 查台湾期刊论文的索引与摘要 | 题目和台湾本土现象有关，Google Scholar 与国际数据库找不到足够的中文期刊论文 | 免费 |
 
 每项的限制与提醒见[研究者基地资源库](https://researcher.tw/resources/#stage-find-literature)。
@@ -100,7 +100,7 @@
 | [Google Colab](https://colab.research.google.com/) | 免安装的云端 Python 环境 | 要跑 Python 分析，但不想在自己电脑上折腾安装环境 | 免费＋付费 |
 | [Open Science Framework](https://osf.io/) | 研究预先注册与数据开放平台 | 想提高研究可信度，或期刊要求提供开放数据链接 | 免费 |
 | [REDCap](https://projectredcap.org/) | 临床与研究用的数据收集 | 要收问卷或临床数据，而 IRB 要求可审核的数据流程 | 机构授权 |
-| [学术调查研究数据库 SRDA](https://srda.sinica.edu.tw/) | 申请台湾社会科学调查的原始数据 | 想用具全国代表性的调查数据回答研究问题，但自己发问卷的样本数与抽样都做不到 | 免费（需注册） |
+| [学术调查研究数据库 SRDA](https://srda.sinica.edu.tw/) | 申请台湾社会科学调查的原始数据 | 想用具全国代表性的调查数据回答研究问题，但自己发问卷的样本数与抽样都做不到 | 免费 |
 | [中央研究院人类研究伦理治理架构](https://irb.sinica.edu.tw/) | 看懂什么样的研究要送伦理审查 | 访谈或问卷开始前，不确定自己的研究要不要送伦理审查、该准备哪些文档 | 免费 |
 
 每项的限制与提醒见[研究者基地资源库](https://researcher.tw/resources/#stage-analysis-and-methods)。
