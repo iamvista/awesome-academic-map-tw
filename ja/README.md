@@ -127,7 +127,9 @@
 
 同じ管理者がまとめた、ほかの四つのオープンソースマップです。
 
-- [台湾 AI 学習リソースマップ](https://github.com/iamvista/awesome-ai-learning-tw)：会社員、教師、クリエイター、経営者向けの AI 学習ルート。プロンプト、日常業務、コンテンツ制作から Vibe Coding、AI エージェントまで。
-- [台湾良書リーディングマップ](https://github.com/iamvista/awesome-reading-map-tw)：読書感想と推薦文を十のテーマ別本棚に整理。いま困っていることから、次に読む一冊を見つけられます。
-- [台湾ライティング・リソースマップ](https://github.com/iamvista/awesome-writing-map-tw)：文章術の記事、本、講座、インタビュー動画を十のステップに整理。書き始めとコピーライティングから、出版、書く仕事まで。
-- [台湾起業リソースマップ](https://github.com/iamvista/awesome-startup-map-tw/blob/main/ja/README.md)：ひとり会社、フリーランス、専門知識の収益化、中小企業のための十ステップの起業ルート。
+- [台湾 AI 学習リソースマップ](https://github.com/iamvista/awesome-ai-learning-tw/blob/main/ja/README.md)：会社員、教師、クリエイター、経営者向けの AI 学習ルート。プロンプト、日常業務、コンテンツ制作から Vibe Coding、AI エージェントまで。
+- [台湾ライティング・リソースマップ](https://github.com/iamvista/awesome-writing-map-tw/blob/main/ja/README.md)：文章術の記事、本、講座、インタビュー動画を十のステップに整理。書き始めとコピーライティングから、出版、書く仕事まで。
+- [台湾良書リーディングマップ](https://github.com/iamvista/awesome-reading-map-tw/blob/main/ja/README.md)：読書感想と推薦文を十のテーマ別本棚に整理。いま困っていることから、次に読む一冊を見つけられます。
+- [台湾起業リソースマップ](https://github.com/iamvista/awesome-startup-map-tw/blob/main/ja/README.md)：ひとり会社、フリーランス、専門知識の収益化、中小企業のための十ステップの起業ルート。始める前の整理から長期経営まで。
+
+5 つのマップの一覧：[vista.tw/ja/maps](https://www.vista.tw/ja/maps)。

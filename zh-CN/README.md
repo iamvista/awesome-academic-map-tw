@@ -128,6 +128,8 @@
 同一位维护者整理的另外四张开源地图：
 
 - [台湾 AI 学习资源地图](https://github.com/iamvista/awesome-ai-learning-tw)：给上班族、老师、创作者与老板的 AI 学习路线，从提问、日常工作、内容创作到 Vibe Coding 与 AI Agent。
-- [台湾好书阅读地图](https://github.com/iamvista/awesome-reading-map-tw)：读书心得与推荐序依十座主题书架整理，照你现在卡住的事，找到下一本该读的书。
 - [台湾写作资源地图](https://github.com/iamvista/awesome-writing-map-tw)：把写作教学文章、书、课程与访谈视频排成十站路线，从开始写、文案与标题，一路到出书与以写作为业。
+- [台湾好书阅读地图](https://github.com/iamvista/awesome-reading-map-tw)：读书心得与推荐序依十座主题书架整理，照你现在卡住的事，找到下一本该读的书。
 - [台湾创业资源地图](https://github.com/iamvista/awesome-startup-map-tw)：一人公司、自由工作者、知识变现与中小企业的十站创业路线，从想清楚再出发到长期经营。
+
+五张地图的网页版总览在 [vista.tw/maps](https://www.vista.tw/maps)。
