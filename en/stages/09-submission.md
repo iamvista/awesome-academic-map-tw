@@ -45,7 +45,7 @@ They run in your browser; no sign-up needed. (by the maintainer)
 
 - 🏠 [AI Use Disclosure + Ethics Self-Check](https://researcher.tw/tools/ai-disclosure/) (AI 使用揭露＋倫理自檢): Drafts a disclosure statement based on what you actually used AI for. Tick what you did with AI and it produces a draft disclosure statement in both Chinese and English, and then you work through a self-check of six ethics warning signs. Before you submit, revise it sentence by sentence against the original text of the receiving venue's policy. *(in Chinese)*
 
-### External tools: Submission and defense (11 items)
+### External tools: Submission and defense (12 items)
 
 Choosing the right journal, avoiding traps, and meeting every formal requirement. When papers are rejected at this stage, the reason is usually unfinished homework, not weak research.
 
@@ -131,6 +131,13 @@ Filterable online version (free, open-source, Chinese-language): [Researcher Bas
 - **When to use it**: Your biomedical paper is written and you want to know which journals besides your first choice would suit it
 - **Pricing**: Free | Subject-specific database
 - **Caveats**: Paste in a title or abstract and the system recommends suitable journals and possible reviewers based on similar articles in PubMed. It is not tied to a single publisher, which makes up for the scope limit of Elsevier JournalFinder.
+
+#### [TSSCI／THCI Core Journal Lists (TSSCI／THCI 核心期刊名單)](https://www.hss.ntu.edu.tw/zh-tw/thcitssci)
+
+- **What it does**: Check the results of core-journal indexing for Taiwanese humanities and social science journals
+- **When to use it**: When choosing a journal, you need to confirm that it counts as a Taiwanese core journal under your department's graduation requirement or promotion rules
+- **Pricing**: Free | Chinese interface
+- **Caveats**: Journal evaluation and core-journal indexing results published by the National Science and Technology Council's Research Center for Humanities and Social Sciences. Humanities journals are indexed as THCI and social science journals as TSSCI, announced separately by discipline and evaluation year. The lists are re-evaluated every few years, so confirm that the journal was on the list for the year you care about, and check how your department and school apply it to graduation requirements.
 
 ## AI red lines
 

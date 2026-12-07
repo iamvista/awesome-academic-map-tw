@@ -34,7 +34,7 @@ From the [Thesis Stuck-Point Map](https://researcher.tw/thesis-map/) (論文卡�
 
 ## Tools you can use
 
-### External tools: Finding literature (20 items)
+### External tools: Finding literature (21 items)
 
 From a vague hunch to a defensible bibliography. A keyword search is only the starting point; the citation network is what shows you who the key nodes are.
 
@@ -185,6 +185,13 @@ Filterable online version (free, open-source, Chinese-language): [Researcher Bas
 - **When to use it**: You are doing cross-strait comparative research, or your Chinese-language literature review needs to cover journals and theses from mainland China
 - **Pricing**: Free | Chinese-language literature, Chinese interface
 - **Caveats**: A public-interest platform built by the Chinese Academy of Sciences that integrates Chinese journals, theses and preprints, with free search. Together with Airiti and the Taiwan theses system, it completes your coverage of Chinese-language literature. Use it only to search public literature; do not upload unpublished research data. If you work in the public sector or on a government-funded project, first check your agency's rules on using mainland China websites.
+
+#### [National Central Library Periodical Literature Index (國家圖書館期刊文獻資訊網)](https://tpl.ncl.edu.tw/NclService/)
+
+- **What it does**: Look up the index and abstracts of journal articles published in Taiwan
+- **When to use it**: Your topic concerns a Taiwanese phenomenon, and Google Scholar and the international databases do not turn up enough Chinese-language journal articles
+- **Pricing**: Free | Chinese-language literature, Chinese interface
+- **Caveats**: Indexes articles from journals published in Taiwan. The university bulletins, special issues and institutional journals that often come up in local topics are frequently missing from international databases but can be found here. Whether you can read the full text depends on the publisher and on library licenses, so after finding an article, get it from the journal or your school library.
 
 ## AI red lines
 

@@ -22,6 +22,9 @@ const tools = read("data/tools.json");
 const learn = read("data/learn.json");
 const map = read("data/thesis-map.json");
 
+// 臺灣在地資源：研究者基地的同步資料沒有，由 curated.json 的 addResources 手寫補上（同步時不會被蓋掉）
+resources.push(...(curated.addResources ?? []));
+
 // 同步資料的措辭覆寫（見 curated.json 的 overrides）
 const ov = curated.overrides ?? {};
 const applyOv = (list, key, table) => list.forEach((x) => Object.assign(x, table?.[x[key]] ?? {}));
@@ -141,8 +144,10 @@ STAGES.forEach((s, i) => {
   L.push("");
 
   const ownTools = s.tools.map((t) => must(TOOLS, t, `${s.no} tools`));
-  const ext = s.resourceStages.flatMap((name) => resources.filter((r) => r.stage === name));
-  if (ownTools.length || ext.length) L.push("## 用得上的工具", "");
+  const skip = new Set(s.excludeResources ?? []);
+  const ext = s.resourceStages.flatMap((name) => resources.filter((r) => r.stage === name && !skip.has(r.id)));
+  const groups = (s.extraGroups ?? []).map((g) => ({ ...g, list: g.ids.map((id) => must(byKey(resources, "id"), id, `${s.no} extraGroups`)) }));
+  if (ownTools.length || ext.length || groups.length) L.push("## 用得上的工具", "");
   if (ownTools.length) {
     L.push("### 研究者基地自製的免費小工具", "", "在瀏覽器裡執行，不用註冊。（作者自製）", "");
     for (const t of ownTools) L.push(`- 🏠 [${t.name}](${url.tool(t.slug)})：${t.tagline}。${t.desc}`);
@@ -150,9 +155,13 @@ STAGES.forEach((s, i) => {
   }
   for (const name of s.resourceStages) {
     const meta = must(STAGE_META, name, `${s.no} resourceStages`);
-    const list = resources.filter((r) => r.stage === name);
+    const list = resources.filter((r) => r.stage === name && !skip.has(r.id));
     L.push(`### 外部工具：${name}（${list.length} 項）`, "", meta.intro, "", `可篩選免費、開源、中文的線上版：[研究者基地資源庫](${url.resStage(meta.slug)})`, "");
     for (const r of list) L.push(resourceEntry(r));
+  }
+  for (const g of groups) {
+    L.push(`### 外部工具：${g.title}（${g.list.length} 項）`, "", g.intro, "");
+    for (const r of g.list) L.push(resourceEntry(r));
   }
 
   L.push("## AI 紅線", "", `🚫 ${s.redline}`, "", "完整說明見 [ETHICS.md](../ETHICS.md)。", "");

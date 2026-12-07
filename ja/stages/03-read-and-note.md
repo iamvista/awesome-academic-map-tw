@@ -59,7 +59,7 @@
 
 無料・オープンソース・中国語対応で絞り込めるオンライン版：[研究者基地リソースライブラリ](https://researcher.tw/resources/#stage-read-and-note)（中国語・繁体字）
 
-#### [Gemini Notebook](https://notebooklm.google.com/)
+#### [Gemini Notebook](https://notebook.google.com/)
 
 - **できること**：自分の文献をナレッジベースにする AI アシスタント
 - **使いどころ**：手元に 20 本の論文があり、1 週間で読み切ってメモにまとめたいとき

@@ -14,7 +14,7 @@
 
 An open-source resource map for graduate students, postdocs and university faculty in Taiwan. It follows the order in which research actually unfolds, one stage at a time, and sets out **what to read, which tools you can use, and where the limits of AI lie**.
 
-10-stage route | 76 external tools | 8 free tools | 6 free courses | 21 stuck-point scenarios
+10-stage route | 80 external tools | 8 free tools | 6 free courses | 21 stuck-point scenarios
 
 ---
 

@@ -78,12 +78,12 @@
 - **價格**：付費｜AI 驅動、瀏覽器外掛
 - **提醒**：不只算被引次數，還判讀每一筆引用是支持、反駁還是單純提及。引用一篇高被引論文之前，先看看那些引用裡有多少其實是在打臉它。
 
-#### [Retraction Watch Database](http://retractiondatabase.org/)
+#### [Retraction Watch Database](https://retractiondatabase.org/)
 
 - **做什麼**：查一篇論文是否已被撤稿
 - **什麼時候用**：投稿前最後一輪檢查參考文獻的可靠性
 - **價格**：免費
-- **提醒**：全球撤稿論文的公開資料庫，收錄撤稿原因與時間。引用清單送出前掃一次，可以避免引到已經被撤下的研究這種致命錯誤。
+- **提醒**：全球撤稿論文的公開資料庫，收錄撤稿原因與時間。引用清單送出前掃一次，可以避免引到已經被撤下的研究這種致命錯誤。這份資料也由 Crossref 以 REST API 與 CSV 公開提供，可批次比對整份參考文獻的 DOI。
 - **研究者基地相關文章**：[延伸閱讀](https://researcher.tw/articles/grad-students-use-ai/)
 
 #### [Crossref](https://www.crossref.org/)

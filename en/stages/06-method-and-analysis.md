@@ -36,7 +36,7 @@ From the [Thesis Stuck-Point Map](https://researcher.tw/thesis-map/) (論文卡�
 
 ## Tools you can use
 
-### External tools: Data analysis and methods (12 items)
+### External tools: Data analysis and methods (11 items)
 
 Quantitative and qualitative analysis tools, plus the infrastructure that makes research reproducible and able to withstand scrutiny.
 
@@ -92,7 +92,7 @@ Filterable online version (free, open-source, Chinese-language): [Researcher Bas
 - **What it does**: A cloud Python environment with nothing to install
 - **When to use it**: You need to run Python analyses but do not want to wrestle with setting up an environment on your own computer
 - **Pricing**: Free + paid
-- **Caveats**: Runs Python in the browser, and the free tier even includes a GPU, which suits text mining and machine-learning analyses. Notebooks can be shared directly, which makes attaching your analysis code to a submission convenient.
+- **Caveats**: Runs Python in the browser, and the free tier even includes a GPU, which suits text mining and machine-learning analyses. Notebooks can be shared directly, which makes attaching your analysis code to a submission convenient. It runs in Google's cloud, so put only de-identified data there and never upload interview or survey data that can identify individuals.
 
 #### [Open Science Framework](https://osf.io/)
 
@@ -102,33 +102,26 @@ Filterable online version (free, open-source, Chinese-language): [Researcher Bas
 - **Caveats**: Lets you preregister your study for free, store data and code, and obtain a DOI. More and more journals treat preregistration as a plus, and some even make it a submission requirement.
 - **Related Researcher Base article**: [Further reading](https://researcher.tw/articles/jasp-statistics-guide/) *(in Chinese)*
 
-#### [Rayyan](https://www.rayyan.ai/)
-
-- **What it does**: A screening workbench for systematic reviews
-- **When to use it**: Two people need to screen thousands of records independently and then compare their decisions
-- **Pricing**: Free + paid | Systematic review, AI-powered
-- **Caveats**: A platform for title and abstract screening in systematic reviews, with support for blinded screening by multiple reviewers, conflict resolution and PRISMA flow data. The free tier is enough for a review at the scale of a degree thesis.
-
-#### [ASReview](https://asreview.nl/)
-
-- **What it does**: Uses active learning to prioritize records for screening
-- **When to use it**: The number of records to screen is too large to scan by hand, and you do not want to upload your data to the cloud
-- **Pricing**: Free | Open source, systematic review, works offline
-- **Caveats**: An open-source screening tool developed at Utrecht University. After you label a few records, the algorithm moves the ones most likely to be relevant to the front. It can run entirely on your own machine, so your data never leaves your computer.
-
-#### [Covidence](https://www.covidence.org/)
-
-- **What it does**: A review platform in the Cochrane tradition
-- **When to use it**: You are conducting a systematic review or meta-analysis that must follow Cochrane standards
-- **Pricing**: Institutional license | Systematic review
-- **Caveats**: A systematic review tool recommended by Cochrane, covering the whole workflow from deduplication and full-text screening to data extraction and risk-of-bias assessment. Many medical schools and nursing departments in Taiwan have institutional licenses, so ask your library first.
-
 #### [REDCap](https://projectredcap.org/)
 
 - **What it does**: Data collection for clinical and research use
 - **When to use it**: You are collecting survey or clinical data and your IRB requires an auditable data workflow
 - **Pricing**: Institutional license
 - **Caveats**: A research data collection platform developed at Vanderbilt University, with a built-in audit trail and access controls that meet most IRB requirements for data custody. Member academic institutions can use it free of charge.
+
+#### [Survey Research Data Archive, SRDA (學術調查研究資料庫)](https://srda.sinica.edu.tw/)
+
+- **What it does**: Apply for the raw data of social science surveys in Taiwan
+- **When to use it**: You want nationally representative survey data to answer your research question, and a questionnaire of your own could never reach that sample size or sampling quality
+- **Pricing**: Free (registration required) | Domain database, Chinese interface
+- **Caveats**: Academia Sinica archives the data and questionnaires of academic surveys in Taiwan. You can browse the catalog and apply to use datasets for secondary analysis, so you do not have to collect data from scratch. Each dataset has its own application conditions and terms of use, and some are restricted data: register and accept the terms first, and cite the data source in your paper as required.
+
+#### [Academia Sinica Human Research Ethics Governance (中央研究院人類研究倫理治理架構)](https://irb.sinica.edu.tw/)
+
+- **What it does**: Understand which studies need ethics review
+- **When to use it**: Before interviews or surveys begin, you are not sure whether your study needs ethics review or which documents to prepare
+- **Pricing**: Free | Chinese interface
+- **Caveats**: Academia Sinica's public explanations and FAQ on research ethics review, covering which studies involving human participants must be submitted and which may apply for exemption. These are Academia Sinica's own rules. Which review committee your study goes to and which forms it uses are always determined by the research ethics office of your own university or institution.
 
 ### External tools: Figures and Data Sharing (5 items)
 
@@ -173,7 +166,7 @@ Filterable online version (free, open-source, Chinese-language): [Researcher Bas
 
 ## AI red lines
 
-🚫 AI must not produce any of your numbers. Run the statistics in your own software on your own machine, never upload raw data that can identify individuals to a cloud AI, and name and interpret qualitative themes yourself.
+🚫 AI must not produce any of your numbers. Never upload data that can identify individuals to a cloud AI or into a cloud execution environment. Run the analysis yourself and check every output, and name and interpret qualitative themes yourself.
 
 For the full explanation, see [ETHICS.md](../ETHICS.md).
 

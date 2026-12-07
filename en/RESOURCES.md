@@ -4,19 +4,19 @@
 
 > This is an English translation of the [Traditional Chinese original](../RESOURCES.md). The map was written for graduate students and researchers in Taiwan; most linked articles, free courses, tools and handbooks are in Traditional Chinese.
 
-77 tools organized by the 8 stages of the research workflow: 76 external tools and 1 free tool made by this repo's maintainer, marked 🏠. For inclusion criteria and update principles, see the Researcher Base [content methodology](https://researcher.tw/methodology/) *(in Chinese)*. The online version can be filtered by free, open source and Chinese-language: the [Researcher Base Resource Library](https://researcher.tw/resources/) *(in Chinese)*.
+81 tools organized by the 8 stages of the research workflow: 80 external tools and 1 free tool made by this repo's maintainer, marked 🏠. For inclusion criteria and update principles, see the Researcher Base [content methodology](https://researcher.tw/methodology/) *(in Chinese)*. The online version can be filtered by free, open source and Chinese-language: the [Researcher Base Resource Library](https://researcher.tw/resources/) *(in Chinese)*.
 
 > Being listed here does not mean you should use them all. One or two comfortable tools per stage are enough. None of the AI tools is a literature database; always verify bibliographic entries yourself.
 
 ## Contents
 
-- [Finding Literature](#finding-literature) (20 tools)
+- [Finding Literature](#finding-literature) (24 tools)
 - [Reading and Note-Taking](#reading-and-note-taking) (6 tools)
 - [Managing References and Citations](#managing-references-and-citations) (9 tools)
-- [Data Analysis and Methods](#data-analysis-and-methods) (12 tools)
+- [Data Analysis and Methods](#data-analysis-and-methods) (11 tools)
 - [Figures and Data Sharing](#figures-and-data-sharing) (5 tools)
 - [Writing and Editing](#writing-and-editing) (9 tools)
-- [Submission and Defense](#submission-and-defense) (11 tools)
+- [Submission and Defense](#submission-and-defense) (12 tools)
 - [General-Purpose AI Assistants](#general-purpose-ai-assistants) (5 tools)
 
 ## Finding Literature
@@ -34,8 +34,11 @@ From a vague hunch to a defensible list of references. Keyword search is only th
 | [Elicit](https://elicit.com/) | A research assistant that automatically extracts fields from papers | You are doing a systematic review and need the methods and results of dozens of papers laid out in one table | Free + paid |
 | [Consensus](https://consensus.app/) | Checks whether a claim has empirical support | You want to confirm whether the evidence behind a frequently cited claim actually holds up | Free + paid |
 | [Undermind](https://www.undermind.ai/) | A deep search agent that is willing to take its time | You have tried all the keywords and still cannot find the right literature | Free + paid |
+| [Rayyan](https://www.rayyan.ai/) | A screening workbench for systematic reviews | Two people each need to independently screen thousands of records and then compare their differences in judgment | Free + paid |
 | [STORM](https://storm.genie.stanford.edu/) | Produces a topic overview with citations | You are in a topic that is completely unfamiliar and first need to map its subtopics and usable sources | Free |
+| [ASReview](https://asreview.nl/) | Uses active learning to rank the records waiting to be screened | You have so many records to screen that manual scanning cannot finish, and you don't want to upload the data to the cloud | Free |
 | [arXiv](https://arxiv.org/) | The main preprint server for science, engineering and computing | You are tracking the latest developments in AI or computational methods and cannot wait for journal publication | Free |
+| [Covidence](https://www.covidence.org/) | A review platform in the Cochrane tradition | You need a systematic review or meta-analysis that follows Cochrane standards | Institutional license |
 | [SSRN](https://www.ssrn.com/) | A preprint platform for the social sciences | You work on a social science topic and want to see cutting-edge research that is not yet published | Free |
 | [臺灣博碩士論文知識加值系統](https://ndltd.ncl.edu.tw/) (National Digital Library of Theses and Dissertations in Taiwan) | The official portal for Taiwanese degree theses | Before proposing, you want to confirm whether your topic has already been done to death in Taiwan | Free |
 | [Airiti Library (華藝線上圖書館)](https://www.airitilibrary.com/) | The main database of Chinese-language journal articles | Your literature review needs to account for existing research in the Chinese-language academic community | Institutional license |
@@ -45,6 +48,7 @@ From a vague hunch to a defensible list of references. Keyword search is only th
 | [CORE](https://core.ac.uk/) | An aggregated search of open-access full texts | You found a paper you cannot access and want to know whether a legal open full text exists | Free |
 | [Litmaps](https://www.litmaps.com/) | A literature map that keeps updating | Your topic is set and you want newly appearing related literature caught automatically over the coming months | Free + paid |
 | [PubScholar](https://pubscholar.cn/) | A public-interest academic portal run by the Chinese Academy of Sciences | You are doing a cross-strait comparative study, or your Chinese-language literature review needs to cover journals and theses from mainland China | Free |
+| [National Central Library Periodical Literature Index (國家圖書館期刊文獻資訊網)](https://tpl.ncl.edu.tw/NclService/) | Look up the index and abstracts of journal articles published in Taiwan | Your topic concerns a Taiwanese phenomenon, and Google Scholar and the international databases do not turn up enough Chinese-language journal articles | Free |
 
 Limitations and cautions for each tool are in the [Researcher Base Resource Library](https://researcher.tw/resources/#stage-find-literature) *(in Chinese)*.
 
@@ -54,7 +58,7 @@ Having downloaded a paper does not mean you have read it. This section is about 
 
 | Tool | What it does | When to use it | Pricing |
 |---|---|---|---|
-| [Gemini Notebook](https://notebooklm.google.com/) | An AI assistant that uses your own literature as its knowledge base | You have twenty papers to read and turn into notes within a week | Free + paid |
+| [Gemini Notebook](https://notebook.google.com/) | An AI assistant that uses your own literature as its knowledge base | You have twenty papers to read and turn into notes within a week | Free + paid |
 | [UPDF](https://updf.com/) | A PDF workbench with integrated AI and OCR | You need to compare versions of a paper before and after revision, or handle scanned older literature | Free + paid |
 | [Obsidian](https://obsidian.md/) | A knowledge base built on bidirectional links | You want to build a personal research knowledge base that lasts for years and keeps growing | Free + paid |
 | [Heptabase](https://heptabase.com/) | Lays out your whole research context on a whiteboard | You have too many concepts to sort out and need to spread them on the table and rearrange them | Paid |
@@ -75,7 +79,7 @@ Reference management decides whether you stay up all night formatting references
 | [EndNote](https://endnote.com/) | A long-established commercial reference manager | Your department or advisor requires it, or the target journal only provides an EndNote style file | Paid |
 | [JabRef](https://www.jabref.org/) | Open-source reference management that is purely BibTeX | You write your thesis in LaTeX and want the bibliography file under Git version control | Free |
 | [Scite](https://scite.ai/) | Shows whether citing papers support or dispute a study | You want to confirm whether the classic paper you plan to cite has since been overturned | Paid |
-| [Retraction Watch Database](http://retractiondatabase.org/) | Checks whether a paper has been retracted | You are doing a last pass over the reliability of your references before submission | Free |
+| [Retraction Watch Database](https://retractiondatabase.org/) | Checks whether a paper has been retracted | You are doing a last pass over the reliability of your references before submission | Free |
 | [Crossref](https://www.crossref.org/) | The authoritative registration agency for DOIs | You suspect that AI-generated references are fake and need to verify them one by one | Free |
 | [Paperpile](https://paperpile.com/) | Reference management that lives inside Google Docs | Your thesis is co-written in Google Docs and you don't want to shuttle between Word and reference software | Paid |
 
@@ -95,10 +99,9 @@ Analysis tools for quantitative and qualitative work, and the infrastructure tha
 | [Posit (RStudio)](https://posit.co/) | The standard development environment for the R language | You want data processing and thesis tables to rerun in one click, without updating numbers by hand | Free + paid |
 | [Google Colab](https://colab.research.google.com/) | A cloud Python environment with no installation | You need to run Python analysis but don't want to wrestle with setting up an environment on your own computer | Free + paid |
 | [Open Science Framework](https://osf.io/) | A platform for research preregistration and open data | You want to raise the credibility of your research, or a journal requires a link to open data | Free |
-| [Rayyan](https://www.rayyan.ai/) | A screening workbench for systematic reviews | Two people each need to independently screen thousands of records and then compare their differences in judgment | Free + paid |
-| [ASReview](https://asreview.nl/) | Uses active learning to rank the records waiting to be screened | You have so many records to screen that manual scanning cannot finish, and you don't want to upload the data to the cloud | Free |
-| [Covidence](https://www.covidence.org/) | A review platform in the Cochrane tradition | You need a systematic review or meta-analysis that follows Cochrane standards | Institutional license |
 | [REDCap](https://projectredcap.org/) | Data collection for clinical and research use | You need to collect survey or clinical data, and your IRB requires an auditable data flow | Institutional license |
+| [Survey Research Data Archive, SRDA (學術調查研究資料庫)](https://srda.sinica.edu.tw/) | Apply for the raw data of social science surveys in Taiwan | You want nationally representative survey data to answer your research question, and a questionnaire of your own could never reach that sample size or sampling quality | Free (registration required) |
+| [Academia Sinica Human Research Ethics Governance (中央研究院人類研究倫理治理架構)](https://irb.sinica.edu.tw/) | Understand which studies need ethics review | Before interviews or surveys begin, you are not sure whether your study needs ethics review or which documents to prepare | Free |
 
 Limitations and cautions for each tool are in the [Researcher Base Resource Library](https://researcher.tw/resources/#stage-analysis-and-methods) *(in Chinese)*.
 
@@ -151,6 +154,7 @@ Choose the right journal, avoid the traps, and meet the formal requirements in f
 | [Stanford Agentic Reviewer](https://paperreview.ai/) | Lets AI review your manuscript once before you submit | Before the manuscript goes out, you want to know where reviewers might raise questions | Free |
 | [Open policy finder](https://openpolicyfinder.jisc.ac.uk/) | Looks up a journal's open access policy | You want to put the accepted manuscript on arXiv or an institutional repository, but are unsure whether it would breach the agreement | Free |
 | [JANE](https://jane.biosemantics.org/) | Finds biomedical journals from an abstract | Your biomedical paper is written and you want to know which journals besides the one you have in mind would be suitable | Free |
+| [TSSCI／THCI Core Journal Lists (TSSCI／THCI 核心期刊名單)](https://www.hss.ntu.edu.tw/zh-tw/thcitssci) | Check the results of core-journal indexing for Taiwanese humanities and social science journals | When choosing a journal, you need to confirm that it counts as a Taiwanese core journal under your department's graduation requirement or promotion rules | Free |
 
 Limitations and cautions for each tool are in the [Researcher Base Resource Library](https://researcher.tw/resources/#stage-submission-and-defense) *(in Chinese)*.
 

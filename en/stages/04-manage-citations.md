@@ -80,12 +80,12 @@ Filterable online version (free, open-source, Chinese-language): [Researcher Bas
 - **Pricing**: Paid | AI-powered, browser extension
 - **Caveats**: Goes beyond counting citations and classifies each one as supporting, contrasting or merely mentioning. Before you cite a highly cited paper, check how many of those citations are actually pushing back against it.
 
-#### [Retraction Watch Database](http://retractiondatabase.org/)
+#### [Retraction Watch Database](https://retractiondatabase.org/)
 
 - **What it does**: Checks whether a paper has been retracted
 - **When to use it**: A final reliability check of your references before submission
 - **Pricing**: Free
-- **Caveats**: A public database of retracted papers worldwide, with the reasons and dates of retraction. Scan your reference list once before you send it out, to avoid the serious mistake of citing research that has already been withdrawn.
+- **Caveats**: A public database of retracted papers worldwide, with the reasons and dates of retraction. Scan your reference list once before you send it out, to avoid the serious mistake of citing research that has already been withdrawn. The data are also openly available from Crossref through a REST API and a CSV file, so you can match the DOIs of a whole reference list in one batch.
 - **Related Researcher Base articles**: [Further reading](https://researcher.tw/articles/grad-students-use-ai/) *(in Chinese)*
 
 #### [Crossref](https://www.crossref.org/)

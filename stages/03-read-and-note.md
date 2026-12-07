@@ -57,7 +57,7 @@
 
 可篩選免費、開源、中文的線上版：[研究者基地資源庫](https://researcher.tw/resources/#stage-read-and-note)
 
-#### [Gemini Notebook](https://notebooklm.google.com/)
+#### [Gemini Notebook](https://notebook.google.com/)
 
 - **做什麼**：以自己的文獻為知識庫的 AI 助理
 - **什麼時候用**：手上有二十篇論文要在一週內讀完並整理成筆記

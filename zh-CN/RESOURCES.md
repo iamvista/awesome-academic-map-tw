@@ -4,19 +4,19 @@
 
 > 本页由[繁体中文原文](../RESOURCES.md)以 OpenCC 自动转换，内容以繁体版为准。文中链接的研究者基地网站与手册为繁体中文。
 
-依研究流程的 8 个阶段整理 77 项工具，其中 76 项外部工具、1 项标示 🏠 的是本 repo 维护者自制的免费工具。收录标准与更新原则见研究者基地的[内容方法](https://researcher.tw/methodology/)；在线版可以筛选免费、开源、中文：[研究者基地资源库](https://researcher.tw/resources/)。
+依研究流程的 8 个阶段整理 81 项工具，其中 80 项外部工具、1 项标示 🏠 的是本 repo 维护者自制的免费工具。收录标准与更新原则见研究者基地的[内容方法](https://researcher.tw/methodology/)；在线版可以筛选免费、开源、中文：[研究者基地资源库](https://researcher.tw/resources/)。
 
 > 列在这里不代表推荐你全部用。每个阶段挑一两个顺手的就够了。所有 AI 工具都不是文献数据库，书目一律要自己查证。
 
 ## 目录
 
-- [找文献](#找文献)（20 项）
+- [找文献](#找文献)（24 项）
 - [读文献与笔记](#读文献与笔记)（6 项）
 - [管文献与引用](#管文献与引用)（9 项）
-- [数据分析与方法](#数据分析与方法)（12 项）
+- [数据分析与方法](#数据分析与方法)（11 项）
 - [制图与数据公开](#制图与数据公开)（5 项）
 - [写作与润稿](#写作与润稿)（9 项）
-- [投稿与口试](#投稿与口试)（11 项）
+- [投稿与口试](#投稿与口试)（12 项）
 - [通用 AI 助理](#通用-ai-助理)（5 项）
 
 ## 找文献
@@ -34,8 +34,11 @@
 | [Elicit](https://elicit.com/) | 自动萃取论文字段的研究助理 | 要做系统性文献回顾，需要把几十篇论文的方法与结果摊成一张表 | 免费＋付费 |
 | [Consensus](https://consensus.app/) | 查一个论点有没有实证支持 | 想确认某个常被引用的说法，实证证据到底站不站得住 | 免费＋付费 |
 | [Undermind](https://www.undermind.ai/) | 愿意慢慢找的深度检索代理 | 关键字都试过了还是找不到对的文献 | 免费＋付费 |
+| [Rayyan](https://www.rayyan.ai/) | 系统性回顾的筛选工作台 | 两个人要各自独立筛上千笔书目，再比对彼此的判断差异 | 免费＋付费 |
 | [STORM](https://storm.genie.stanford.edu/) | 产出带引用的主题综述 | 完全陌生的主题，要先摸清它有哪些子题与可用来源 | 免费 |
+| [ASReview](https://asreview.nl/) | 用主动学习排序待筛文献 | 要筛的书目数量大到人工扫不完，又不想把数据上传到云端 | 免费 |
 | [arXiv](https://arxiv.org/) | 理工与计算领域的预印本重镇 | 追踪 AI 或计算方法的最新进展，等不到期刊出版 | 免费 |
+| [Covidence](https://www.covidence.org/) | Cochrane 取向的回顾平台 | 要做符合 Cochrane 规范的系统性回顾或统合分析 | 机构授权 |
 | [SSRN](https://www.ssrn.com/) | 社会科学的预印本平台 | 做社科题目，想看看最前沿但还没出版的研究 | 免费 |
 | [台湾博硕士论文知识加值系统](https://ndltd.ncl.edu.tw/) | 台湾学位论文的官方入口 | 开题前确认自己的题目在台湾是不是已经被做烂了 | 免费 |
 | [华艺在线图书馆](https://www.airitilibrary.com/) | 华文期刊论文的主要数据库 | 文献回顾要交代中文学界的既有研究 | 机构授权 |
@@ -45,6 +48,7 @@
 | [CORE](https://core.ac.uk/) | 开放取用全文的聚合检索 | 查到一篇没有订阅权限的论文，想找有没有合法的公开全文 | 免费 |
 | [Litmaps](https://www.litmaps.com/) | 会持续更新的文献地图 | 题目已经定了，想在接下来几个月自动接住新出现的相关文献 | 免费＋付费 |
 | [PubScholar](https://pubscholar.cn/) | 中国科学院的公益学术入口 | 要做两岸比较研究，或中文文献回顾需要涵盖对岸的期刊与学位论文 | 免费 |
+| [国家图书馆期刊文献信息网](https://tpl.ncl.edu.tw/NclService/) | 查台湾期刊论文的索引与摘要 | 题目和台湾本土现象有关，Google Scholar 与国际数据库找不到足够的中文期刊论文 | 免费 |
 
 每项的限制与提醒见[研究者基地资源库](https://researcher.tw/resources/#stage-find-literature)。
 
@@ -54,7 +58,7 @@
 
 | 工具 | 做什么 | 什么时候用 | 价格 |
 |---|---|---|---|
-| [Gemini Notebook](https://notebooklm.google.com/) | 以自己的文献为知识库的 AI 助理 | 手上有二十篇论文要在一周内读完并整理成笔记 | 免费＋付费 |
+| [Gemini Notebook](https://notebook.google.com/) | 以自己的文献为知识库的 AI 助理 | 手上有二十篇论文要在一周内读完并整理成笔记 | 免费＋付费 |
 | [UPDF](https://updf.com/) | 集成 AI 与 OCR 的 PDF 工作台 | 要比对论文修改前后的版本，或处理扫描版的旧文献 | 免费＋付费 |
 | [Obsidian](https://obsidian.md/) | 以双向链接为内核的知识库 | 想创建一套跨年度、能持续长大的个人研究知识库 | 免费＋付费 |
 | [Heptabase](https://heptabase.com/) | 在白板上摊开整个研究脉络 | 概念太多理不清，需要把它们摊开在桌面上重新排列 | 付费 |
@@ -75,7 +79,7 @@
 | [EndNote](https://endnote.com/) | 老牌商用书目管理软件 | 系上或指导教授要求用它，或投稿期刊只给 EndNote 样式档 | 付费 |
 | [JabRef](https://www.jabref.org/) | 纯 BibTeX 的开源书目管理 | 用 LaTeX 写论文，希望书目档能进 Git 版控 | 免费 |
 | [Scite](https://scite.ai/) | 看出引用是支持还是质疑 | 想确认自己要引的那篇经典，后续有没有被推翻 | 付费 |
-| [Retraction Watch Database](http://retractiondatabase.org/) | 查一篇论文是否已被撤稿 | 投稿前最后一轮检查参考文献的可靠性 | 免费 |
+| [Retraction Watch Database](https://retractiondatabase.org/) | 查一篇论文是否已被撤稿 | 投稿前最后一轮检查参考文献的可靠性 | 免费 |
 | [Crossref](https://www.crossref.org/) | DOI 的权威登录机构 | 怀疑 AI 生成的参考文献有假，需要逐笔查证 | 免费 |
 | [Paperpile](https://paperpile.com/) | 长在 Google 文档里的书目管理 | 论文用 Google 文档多人共写，不想在 Word 与书目软件之间搬来搬去 | 付费 |
 
@@ -95,10 +99,9 @@
 | [Posit（RStudio）](https://posit.co/) | R 语言的标准开发环境 | 希望数据处理与论文表格能一键重跑，不必手动更新数字 | 免费＋付费 |
 | [Google Colab](https://colab.research.google.com/) | 免安装的云端 Python 环境 | 要跑 Python 分析，但不想在自己电脑上折腾安装环境 | 免费＋付费 |
 | [Open Science Framework](https://osf.io/) | 研究预先注册与数据开放平台 | 想提高研究可信度，或期刊要求提供开放数据链接 | 免费 |
-| [Rayyan](https://www.rayyan.ai/) | 系统性回顾的筛选工作台 | 两个人要各自独立筛上千笔书目，再比对彼此的判断差异 | 免费＋付费 |
-| [ASReview](https://asreview.nl/) | 用主动学习排序待筛文献 | 要筛的书目数量大到人工扫不完，又不想把数据上传到云端 | 免费 |
-| [Covidence](https://www.covidence.org/) | Cochrane 取向的回顾平台 | 要做符合 Cochrane 规范的系统性回顾或统合分析 | 机构授权 |
 | [REDCap](https://projectredcap.org/) | 临床与研究用的数据收集 | 要收问卷或临床数据，而 IRB 要求可审核的数据流程 | 机构授权 |
+| [学术调查研究数据库 SRDA](https://srda.sinica.edu.tw/) | 申请台湾社会科学调查的原始数据 | 想用具全国代表性的调查数据回答研究问题，但自己发问卷的样本数与抽样都做不到 | 免费（需注册） |
+| [中央研究院人类研究伦理治理架构](https://irb.sinica.edu.tw/) | 看懂什么样的研究要送伦理审查 | 访谈或问卷开始前，不确定自己的研究要不要送伦理审查、该准备哪些文档 | 免费 |
 
 每项的限制与提醒见[研究者基地资源库](https://researcher.tw/resources/#stage-analysis-and-methods)。
 
@@ -151,6 +154,7 @@
 | [Stanford Agentic Reviewer](https://paperreview.ai/) | 投稿前先让 AI 审一次 | 稿子投出去之前，想先知道审稿人可能在哪里提出疑问 | 免费 |
 | [Open policy finder](https://openpolicyfinder.jisc.ac.uk/) | 查期刊的开放取用政策 | 想把接受稿放上 arXiv 或机构典藏，但不确定会不会违约 | 免费 |
 | [JANE](https://jane.biosemantics.org/) | 用摘要找生医期刊 | 生医论文写完了，想知道除了心目中那本还有哪些期刊适合 | 免费 |
+| [TSSCI／THCI 内核期刊名单](https://www.hss.ntu.edu.tw/zh-tw/thcitssci) | 查台湾人文社会科学内核期刊收录结果 | 选投稿期刊时，要确认它是不是系所毕业门槛或升等规定认可的台湾内核期刊 | 免费 |
 
 每项的限制与提醒见[研究者基地资源库](https://researcher.tw/resources/#stage-submission-and-defense)。
 

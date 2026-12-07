@@ -59,7 +59,7 @@
 
 可筛选免费、开源、中文的在线版：[研究者基地资源库](https://researcher.tw/resources/#stage-read-and-note)
 
-#### [Gemini Notebook](https://notebooklm.google.com/)
+#### [Gemini Notebook](https://notebook.google.com/)
 
 - **做什么**：以自己的文献为知识库的 AI 助理
 - **什么时候用**：手上有二十篇论文要在一周内读完并整理成笔记

@@ -59,7 +59,7 @@ Having downloaded a paper does not mean you have read it. This section is about 
 
 Filterable online version (free, open-source, Chinese-language): [Researcher Base Resource Library](https://researcher.tw/resources/#stage-read-and-note) *(in Chinese)*
 
-#### [Gemini Notebook](https://notebooklm.google.com/)
+#### [Gemini Notebook](https://notebook.google.com/)
 
 - **What it does**: An AI assistant that uses your own literature as its knowledge base
 - **When to use it**: You have twenty papers to read and turn into notes within a week

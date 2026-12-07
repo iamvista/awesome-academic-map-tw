@@ -2,19 +2,19 @@
 
 # 學術研究工具總表
 
-依研究流程的 8 個階段整理 77 項工具，其中 76 項外部工具、1 項標示 🏠 的是本 repo 維護者自製的免費工具。收錄標準與更新原則見研究者基地的[內容方法](https://researcher.tw/methodology/)；線上版可以篩選免費、開源、中文：[研究者基地資源庫](https://researcher.tw/resources/)。
+依研究流程的 8 個階段整理 81 項工具，其中 80 項外部工具、1 項標示 🏠 的是本 repo 維護者自製的免費工具。收錄標準與更新原則見研究者基地的[內容方法](https://researcher.tw/methodology/)；線上版可以篩選免費、開源、中文：[研究者基地資源庫](https://researcher.tw/resources/)。
 
 > 列在這裡不代表推薦你全部用。每個階段挑一兩個順手的就夠了。所有 AI 工具都不是文獻資料庫，書目一律要自己查證。
 
 ## 目錄
 
-- [找文獻](#找文獻)（20 項）
+- [找文獻](#找文獻)（24 項）
 - [讀文獻與筆記](#讀文獻與筆記)（6 項）
 - [管文獻與引用](#管文獻與引用)（9 項）
-- [資料分析與方法](#資料分析與方法)（12 項）
+- [資料分析與方法](#資料分析與方法)（11 項）
 - [製圖與數據公開](#製圖與數據公開)（5 項）
 - [寫作與潤稿](#寫作與潤稿)（9 項）
-- [投稿與口試](#投稿與口試)（11 項）
+- [投稿與口試](#投稿與口試)（12 項）
 - [通用 AI 助理](#通用-ai-助理)（5 項）
 
 ## 找文獻
@@ -32,8 +32,11 @@
 | [Elicit](https://elicit.com/) | 自動萃取論文欄位的研究助理 | 要做系統性文獻回顧，需要把幾十篇論文的方法與結果攤成一張表 | 免費＋付費 |
 | [Consensus](https://consensus.app/) | 查一個論點有沒有實證支持 | 想確認某個常被引用的說法，實證證據到底站不站得住 | 免費＋付費 |
 | [Undermind](https://www.undermind.ai/) | 願意慢慢找的深度檢索代理 | 關鍵字都試過了還是找不到對的文獻 | 免費＋付費 |
+| [Rayyan](https://www.rayyan.ai/) | 系統性回顧的篩選工作臺 | 兩個人要各自獨立篩上千筆書目，再比對彼此的判斷差異 | 免費＋付費 |
 | [STORM](https://storm.genie.stanford.edu/) | 產出帶引用的主題綜述 | 完全陌生的主題，要先摸清它有哪些子題與可用來源 | 免費 |
+| [ASReview](https://asreview.nl/) | 用主動學習排序待篩文獻 | 要篩的書目數量大到人工掃不完，又不想把資料上傳到雲端 | 免費 |
 | [arXiv](https://arxiv.org/) | 理工與計算領域的預印本重鎮 | 追蹤 AI 或計算方法的最新進展，等不到期刊出版 | 免費 |
+| [Covidence](https://www.covidence.org/) | Cochrane 取向的回顧平臺 | 要做符合 Cochrane 規範的系統性回顧或統合分析 | 機構授權 |
 | [SSRN](https://www.ssrn.com/) | 社會科學的預印本平臺 | 做社科題目，想看看最前沿但還沒出版的研究 | 免費 |
 | [臺灣博碩士論文知識加值系統](https://ndltd.ncl.edu.tw/) | 臺灣學位論文的官方入口 | 開題前確認自己的題目在臺灣是不是已經被做爛了 | 免費 |
 | [華藝線上圖書館](https://www.airitilibrary.com/) | 華文期刊論文的主要資料庫 | 文獻回顧要交代中文學界的既有研究 | 機構授權 |
@@ -43,6 +46,7 @@
 | [CORE](https://core.ac.uk/) | 開放取用全文的聚合檢索 | 查到一篇沒有訂閱權限的論文，想找有沒有合法的公開全文 | 免費 |
 | [Litmaps](https://www.litmaps.com/) | 會持續更新的文獻地圖 | 題目已經定了，想在接下來幾個月自動接住新出現的相關文獻 | 免費＋付費 |
 | [PubScholar](https://pubscholar.cn/) | 中國科學院的公益學術入口 | 要做兩岸比較研究，或中文文獻回顧需要涵蓋對岸的期刊與學位論文 | 免費 |
+| [國家圖書館期刊文獻資訊網](https://tpl.ncl.edu.tw/NclService/) | 查臺灣期刊論文的索引與摘要 | 題目和臺灣本土現象有關，Google Scholar 與國際資料庫找不到足夠的中文期刊論文 | 免費 |
 
 每項的限制與提醒見[研究者基地資源庫](https://researcher.tw/resources/#stage-find-literature)。
 
@@ -52,7 +56,7 @@
 
 | 工具 | 做什麼 | 什麼時候用 | 價格 |
 |---|---|---|---|
-| [Gemini Notebook](https://notebooklm.google.com/) | 以自己的文獻為知識庫的 AI 助理 | 手上有二十篇論文要在一週內讀完並整理成筆記 | 免費＋付費 |
+| [Gemini Notebook](https://notebook.google.com/) | 以自己的文獻為知識庫的 AI 助理 | 手上有二十篇論文要在一週內讀完並整理成筆記 | 免費＋付費 |
 | [UPDF](https://updf.com/) | 整合 AI 與 OCR 的 PDF 工作臺 | 要比對論文修改前後的版本，或處理掃描版的舊文獻 | 免費＋付費 |
 | [Obsidian](https://obsidian.md/) | 以雙向連結為核心的知識庫 | 想建立一套跨年度、能持續長大的個人研究知識庫 | 免費＋付費 |
 | [Heptabase](https://heptabase.com/) | 在白板上攤開整個研究脈絡 | 概念太多理不清，需要把它們攤開在桌面上重新排列 | 付費 |
@@ -73,7 +77,7 @@
 | [EndNote](https://endnote.com/) | 老牌商用書目管理軟體 | 系上或指導教授要求用它，或投稿期刊只給 EndNote 樣式檔 | 付費 |
 | [JabRef](https://www.jabref.org/) | 純 BibTeX 的開源書目管理 | 用 LaTeX 寫論文，希望書目檔能進 Git 版控 | 免費 |
 | [Scite](https://scite.ai/) | 看出引用是支持還是質疑 | 想確認自己要引的那篇經典，後續有沒有被推翻 | 付費 |
-| [Retraction Watch Database](http://retractiondatabase.org/) | 查一篇論文是否已被撤稿 | 投稿前最後一輪檢查參考文獻的可靠性 | 免費 |
+| [Retraction Watch Database](https://retractiondatabase.org/) | 查一篇論文是否已被撤稿 | 投稿前最後一輪檢查參考文獻的可靠性 | 免費 |
 | [Crossref](https://www.crossref.org/) | DOI 的權威登錄機構 | 懷疑 AI 生成的參考文獻有假，需要逐筆查證 | 免費 |
 | [Paperpile](https://paperpile.com/) | 長在 Google 文件裡的書目管理 | 論文用 Google 文件多人共寫，不想在 Word 與書目軟體之間搬來搬去 | 付費 |
 
@@ -93,10 +97,9 @@
 | [Posit（RStudio）](https://posit.co/) | R 語言的標準開發環境 | 希望資料處理與論文表格能一鍵重跑，不必手動更新數字 | 免費＋付費 |
 | [Google Colab](https://colab.research.google.com/) | 免安裝的雲端 Python 環境 | 要跑 Python 分析，但不想在自己電腦上折騰安裝環境 | 免費＋付費 |
 | [Open Science Framework](https://osf.io/) | 研究預先註冊與資料開放平臺 | 想提高研究可信度，或期刊要求提供開放資料連結 | 免費 |
-| [Rayyan](https://www.rayyan.ai/) | 系統性回顧的篩選工作臺 | 兩個人要各自獨立篩上千筆書目，再比對彼此的判斷差異 | 免費＋付費 |
-| [ASReview](https://asreview.nl/) | 用主動學習排序待篩文獻 | 要篩的書目數量大到人工掃不完，又不想把資料上傳到雲端 | 免費 |
-| [Covidence](https://www.covidence.org/) | Cochrane 取向的回顧平臺 | 要做符合 Cochrane 規範的系統性回顧或統合分析 | 機構授權 |
 | [REDCap](https://projectredcap.org/) | 臨床與研究用的資料收集 | 要收問卷或臨床資料，而 IRB 要求可稽核的資料流程 | 機構授權 |
+| [學術調查研究資料庫 SRDA](https://srda.sinica.edu.tw/) | 申請臺灣社會科學調查的原始資料 | 想用具全國代表性的調查資料回答研究問題，但自己發問卷的樣本數與抽樣都做不到 | 免費（需註冊） |
+| [中央研究院人類研究倫理治理架構](https://irb.sinica.edu.tw/) | 看懂什麼樣的研究要送倫理審查 | 訪談或問卷開始前，不確定自己的研究要不要送倫理審查、該準備哪些文件 | 免費 |
 
 每項的限制與提醒見[研究者基地資源庫](https://researcher.tw/resources/#stage-analysis-and-methods)。
 
@@ -149,6 +152,7 @@
 | [Stanford Agentic Reviewer](https://paperreview.ai/) | 投稿前先讓 AI 審一次 | 稿子投出去之前，想先知道審稿人可能在哪裡提出疑問 | 免費 |
 | [Open policy finder](https://openpolicyfinder.jisc.ac.uk/) | 查期刊的開放取用政策 | 想把接受稿放上 arXiv 或機構典藏，但不確定會不會違約 | 免費 |
 | [JANE](https://jane.biosemantics.org/) | 用摘要找生醫期刊 | 生醫論文寫完了，想知道除了心目中那本還有哪些期刊適合 | 免費 |
+| [TSSCI／THCI 核心期刊名單](https://www.hss.ntu.edu.tw/zh-tw/thcitssci) | 查臺灣人文社會科學核心期刊收錄結果 | 選投稿期刊時，要確認它是不是系所畢業門檻或升等規定認可的臺灣核心期刊 | 免費 |
 
 每項的限制與提醒見[研究者基地資源庫](https://researcher.tw/resources/#stage-submission-and-defense)。
 

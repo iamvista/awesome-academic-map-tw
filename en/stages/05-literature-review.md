@@ -43,6 +43,31 @@ They run in your browser; no sign-up needed. (by the maintainer)
 
 - 🏠 [Summary-Chain Detector](https://researcher.tw/tools/summary-chain/) (摘要串燒偵測): Finds paragraphs that are one summary after another so you can turn them into a literature review that compares sources. Paste in a passage of your literature review and it marks, sentence by sentence, which sentences merely paraphrase a single study and which compare or synthesize. It flags "A said, B said, C said" chains and paragraphs with no topic sentence, and suggests a direction for rewriting each paragraph. *(in Chinese)*
 
+### External tools: Systematic reviews and screening (3 items)
+
+You need these screening and collaboration platforms only when your literature is large enough that you must account for inclusion and exclusion by a formal procedure (systematic reviews, scoping reviews). A typical thesis literature review can do without them.
+
+#### [Rayyan](https://www.rayyan.ai/)
+
+- **What it does**: A screening workbench for systematic reviews
+- **When to use it**: Two people need to screen thousands of records independently and then compare their decisions
+- **Pricing**: Free + paid | Systematic review, AI-powered
+- **Caveats**: A platform for title and abstract screening in systematic reviews, with support for blinded screening by multiple reviewers, conflict resolution and PRISMA flow data. The free tier is enough for a review at the scale of a degree thesis.
+
+#### [ASReview](https://asreview.nl/)
+
+- **What it does**: Uses active learning to prioritize records for screening
+- **When to use it**: The number of records to screen is too large to scan by hand, and you do not want to upload your data to the cloud
+- **Pricing**: Free | Open source, systematic review, works offline
+- **Caveats**: An open-source screening tool developed at Utrecht University. After you label a few records, the algorithm moves the ones most likely to be relevant to the front. It can run entirely on your own machine, so your data never leaves your computer.
+
+#### [Covidence](https://www.covidence.org/)
+
+- **What it does**: A review platform in the Cochrane tradition
+- **When to use it**: You are conducting a systematic review or meta-analysis that must follow Cochrane standards
+- **Pricing**: Institutional license | Systematic review
+- **Caveats**: A systematic review tool recommended by Cochrane, covering the whole workflow from deduplication and full-text screening to data extraction and risk-of-bias assessment. Many medical schools and nursing departments in Taiwan have institutional licenses, so ask your library first.
+
 ## AI red lines
 
 🚫 Comparison and interpretation are your contribution. AI can point out which paragraph is a chain of summaries, but what these studies add up to is yours to write.
