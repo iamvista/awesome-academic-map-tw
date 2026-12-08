@@ -40,6 +40,7 @@ From the [Thesis Stuck-Point Map](https://researcher.tw/thesis-map/) (論文卡�
 - 📄 [Stop Asking AI to "Organize Your Thesis Topic"](https://researcher.tw/articles/research-prompt-scaffold/) *(in Chinese)*
 - 📄 [After Your Professor Says the Topic Is Too Broad: Six Free Tools](https://researcher.tw/articles/tools-workflow-guide/) *(in Chinese)*
 - 📄 [Can't Follow Your Professors, Can't Find a Direction](https://researcher.tw/articles/grad-school-first-month-decoder/) *(in Chinese)*
+- 📄 [How Grad Students Should Email Their Advisor: Three Principles](https://researcher.tw/articles/email-to-advisor/) *(in Chinese)*
 - 🎓 Free online course *Ask Precisely* (問得準) (3 chapters, 8 units): [Start the course](https://share.minicoursegenerator.com/-42501575) *(in Chinese)*. When reviewer comments say the contribution is unclear, the root cause is usually not the writing but the topic itself. Use a three-axis scorecard (Gap, Importance, Audience) to find your weakest axis, and check whether your method is a good match for your question.
 - 🎬 Video: [The Four-Step Cycle of Reading, Noting, Thinking and Writing](https://www.youtube.com/watch?v=VIih6kkd8_4) *(in Chinese)*
 - 🖥️ Teaching slides: [Can't Follow Your Professors, Can't Find a Direction](https://deck.researcher.tw/decks/grad-school-first-month-decoder/) *(in Chinese)*

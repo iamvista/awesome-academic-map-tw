@@ -16,6 +16,7 @@
 - 📄 [論文摘要到底要寫什麼？](https://researcher.tw/articles/abstract-writing-guide/)
 - 📄 [論文卡在開機那一刻](https://researcher.tw/articles/thesis-daily-five-habits/)
 - 📄 [論文寫作拖延症療癒手冊](https://researcher.tw/articles/thesis-procrastination-treatment/)
+- 📄 [英文不好的研究生，怎麼把外語能力追上來](https://researcher.tw/articles/academic-english-for-grad-students/)
 - 🎓 免費線上課〈寫得住〉（4 章 11 單元）：[開始上課](https://share.minicoursegenerator.com/-25215910)。卡在第一段的真正原因、讓 AI 改稿而不是換一篇的三個層級，以及用審稿人的三個問題在投稿前先退自己一次稿。
 - 🎬 影片：[論文卡在開機那一刻](https://www.youtube.com/watch?v=tlhpwe9_YI0)
 - 🖥️ 教學簡報：[論文摘要到底要寫什麼？](https://deck.researcher.tw/decks/abstract-writing-guide/)

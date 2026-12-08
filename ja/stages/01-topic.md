@@ -40,6 +40,7 @@
 - 📄 [AI に論文テーマを整理させるのはやめよう](https://researcher.tw/articles/research-prompt-scaffold/)（中国語・繁体字）
 - 📄 [教授に「テーマが大きすぎる」と言われた後に：6 つの無料ツール](https://researcher.tw/articles/tools-workflow-guide/)（中国語・繁体字）
 - 📄 [教授の話が分からない、方向が見つからない](https://researcher.tw/articles/grad-school-first-month-decoder/)（中国語・繁体字）
+- 📄 [大学院生は指導教員にどうメールを書くか：押さえたい三つの原則](https://researcher.tw/articles/email-to-advisor/)（中国語・繁体字）
 - 🎓 無料オンライン講座〈的確に問う〉（問得準）（全 3 章・8 ユニット）：[受講する](https://share.minicoursegenerator.com/-42501575)。査読コメントで「貢献が不明確」と言われるとき、原因は多くの場合、文章ではなくテーマ自体にあります。Gap（空白）、Importance（重要性）、Audience（読者）の 3 軸スコアカードで最も弱い軸を見つけ、方法が問いに見合っているかも確認します。（中国語・繁体字）
 - 🎬 動画：[読む・記す・考える・書くの 4 ステップ循環](https://www.youtube.com/watch?v=VIih6kkd8_4)（中国語・繁体字）
 - 🖥️ 授業スライド：[教授の話が分からない、方向が見つからない](https://deck.researcher.tw/decks/grad-school-first-month-decoder/)（中国語・繁体字）

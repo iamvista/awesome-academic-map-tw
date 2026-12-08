@@ -40,6 +40,7 @@
 - 📄 [别再叫 AI 帮你整理论文主题](https://researcher.tw/articles/research-prompt-scaffold/)
 - 📄 [教授说题目太大之后：六支免费工具](https://researcher.tw/articles/tools-workflow-guide/)
 - 📄 [听不懂教授、找不到方向](https://researcher.tw/articles/grad-school-first-month-decoder/)
+- 📄 [研究生要如何写信给指导教授：请把握三个原则](https://researcher.tw/articles/email-to-advisor/)
 - 🎓 免费在线课〈问得准〉（3 章 8 单元）：[开始上课](https://share.minicoursegenerator.com/-42501575)。审稿意见说贡献不清楚，根通常不在写作，在题目本身。用 Gap、Importance、Audience 三轴评分卡找出最弱的一轴，并检查方法配不配得上问题。
 - 🎬 视频：[读、记、想、写的四步循环](https://www.youtube.com/watch?v=VIih6kkd8_4)
 - 🖥️ 教学演示文稿：[听不懂教授、找不到方向](https://deck.researcher.tw/decks/grad-school-first-month-decoder/)

@@ -38,6 +38,7 @@
 - 📄 [別再叫 AI 幫你整理論文主題](https://researcher.tw/articles/research-prompt-scaffold/)
 - 📄 [教授說題目太大之後：六支免費工具](https://researcher.tw/articles/tools-workflow-guide/)
 - 📄 [聽不懂教授、找不到方向](https://researcher.tw/articles/grad-school-first-month-decoder/)
+- 📄 [研究生要如何寫信給指導教授：請把握三個原則](https://researcher.tw/articles/email-to-advisor/)
 - 🎓 免費線上課〈問得準〉（3 章 8 單元）：[開始上課](https://share.minicoursegenerator.com/-42501575)。審稿意見說貢獻不清楚，根通常不在寫作，在題目本身。用 Gap、Importance、Audience 三軸評分卡找出最弱的一軸，並檢查方法配不配得上問題。
 - 🎬 影片：[讀、記、想、寫的四步循環](https://www.youtube.com/watch?v=VIih6kkd8_4)
 - 🖥️ 教學簡報：[聽不懂教授、找不到方向](https://deck.researcher.tw/decks/grad-school-first-month-decoder/)
