@@ -19,6 +19,7 @@
 - 📄 [论文卡在开机那一刻](https://researcher.tw/articles/thesis-daily-five-habits/)
 - 📄 [论文写作拖延症疗愈手册](https://researcher.tw/articles/thesis-procrastination-treatment/)
 - 📄 [英文不好的研究生，怎么把外语能力追上来](https://researcher.tw/articles/academic-english-for-grad-students/)
+- 📄 [研究生的期末盘点怎么做：动画《你的右栏有谁》里的十个方法](https://researcher.tw/articles/grad-term-end-review/)
 - 🎓 免费在线课〈写得住〉（4 章 11 单元）：[开始上课](https://share.minicoursegenerator.com/-25215910)。卡在第一段的真正原因、让 AI 改稿而不是换一篇的三个层级，以及用审稿人的三个问题在投稿前先退自己一次稿。
 - 🎬 视频：[论文卡在开机那一刻](https://www.youtube.com/watch?v=tlhpwe9_YI0)
 - 🖥️ 教学演示文稿：[论文摘要到底要写什么？](https://deck.researcher.tw/decks/abstract-writing-guide/)

@@ -19,6 +19,7 @@
 - 📄 [論文が「起動」の瞬間で止まってしまう](https://researcher.tw/articles/thesis-daily-five-habits/)（中国語・繁体字）
 - 📄 [論文執筆の先延ばし症のためのセルフケアガイド](https://researcher.tw/articles/thesis-procrastination-treatment/)（中国語・繁体字）
 - 📄 [英語が苦手な大学院生が外国語力を追いつかせるには](https://researcher.tw/articles/academic-english-for-grad-students/)（中国語・繁体字）
+- 📄 [大学院生の学期末の棚卸し：アニメ〈あなたの右の欄には誰がいる〉の十の方法](https://researcher.tw/articles/grad-term-end-review/)（中国語・繁体字）
 - 🎓 無料オンライン講座〈書き抜く〉（寫得住）（全 4 章・11 ユニット）：[受講する](https://share.minicoursegenerator.com/-25215910)。最初の一段落で止まってしまう本当の理由、AI に原稿を「直させる」ための 3 つのレベル（別の原稿に入れ替えさせない）、そして査読者の 3 つの問いを使い、投稿前に自分で一度不採択の判定を下してみる方法を扱います。（中国語・繁体字）
 - 🎬 動画：[論文が「起動」の瞬間で止まってしまう](https://www.youtube.com/watch?v=tlhpwe9_YI0)（中国語・繁体字）
 - 🖥️ 授業スライド：[論文の要旨には結局何を書くのか](https://deck.researcher.tw/decks/abstract-writing-guide/)（中国語・繁体字）

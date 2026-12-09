@@ -19,6 +19,7 @@
 - 📄 [When Your Thesis Stalls Before You Even Begin](https://researcher.tw/articles/thesis-daily-five-habits/) *(in Chinese)*
 - 📄 [A Recovery Guide for Thesis Procrastination](https://researcher.tw/articles/thesis-procrastination-treatment/) *(in Chinese)*
 - 📄 [Weak English as a Grad Student? How to Catch Up](https://researcher.tw/articles/academic-english-for-grad-students/) *(in Chinese)*
+- 📄 [How Grad Students Can Take Stock at Term's End: Ten Methods from the Animation *Who Is in Your Right Column*](https://researcher.tw/articles/grad-term-end-review/) *(in Chinese)*
 - 🎓 Free online course *Hold Your Ground in Writing* (寫得住) (4 chapters, 11 units): [Start the course](https://share.minicoursegenerator.com/-25215910). The real reason you are stuck on the first paragraph; three levels for having AI revise your draft instead of replacing it; and using a reviewer's three questions to reject your own manuscript once before you submit. *(in Chinese)*
 - 🎬 Video: [When Your Thesis Stalls Before You Even Begin](https://www.youtube.com/watch?v=tlhpwe9_YI0) *(in Chinese)*
 - 🖥️ Teaching slides: [What Should a Thesis Abstract Actually Say?](https://deck.researcher.tw/decks/abstract-writing-guide/) *(in Chinese)*
