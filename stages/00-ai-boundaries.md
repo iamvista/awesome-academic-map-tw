@@ -16,6 +16,7 @@
 - 📄 [AI Agent 不是更會聊天的 ChatGPT：交給它之前要懂的五件事](https://researcher.tw/articles/ai-agent-research-delegation/)
 - 📄 [論文腳註裡的 Gemini 分享連結](https://researcher.tw/articles/dont-copy-ai-citations/)
 - 📄 [論文開頭忘記刪的 ChatGPT 開場白](https://researcher.tw/articles/chatgpt-intro-retracted-paper/)
+- 📄 [給 2027 年博碩士生的 AI 研究作業系統](https://researcher.tw/articles/ai-research-os/)
 - 🧭 互動學習單元：[博士的 P 不是 prompt](https://researcher.tw/learn/phd-not-prompt/)：研究生不宜把思考外包給 AI，8 站，手機可用
 - 🎓 免費線上課〈分得清〉（3 章 12 單元）：[開始上課](https://share.minicoursegenerator.com/ai-38378725)。副駕駛與代寫的分界線畫在哪、學術界的三條紅線、AI 使用揭露該怎麼寫。含六題情境判斷互動，作答後立刻看到判斷理由。
 - 🎬 影片：[研究生用 AI 之前，先過這七道檢查](https://www.youtube.com/watch?v=f8Fxn4p7Foc)
