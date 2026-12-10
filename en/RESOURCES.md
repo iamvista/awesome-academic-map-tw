@@ -4,14 +4,14 @@
 
 > This is an English translation of the [Traditional Chinese original](../RESOURCES.md). The map was written for graduate students and researchers in Taiwan; most linked articles, free courses, tools and handbooks are in Traditional Chinese.
 
-81 tools organized by the 8 stages of the research workflow: 80 external tools and 1 free tool made by this repo's maintainer, marked 🏠. For inclusion criteria and update principles, see the Researcher Base [content methodology](https://researcher.tw/methodology/) *(in Chinese)*. The online version can be filtered by free, open source and Chinese-language: the [Researcher Base Resource Library](https://researcher.tw/resources/) *(in Chinese)*.
+82 tools organized by the 8 stages of the research workflow: 81 external tools and 1 free tool made by this repo's maintainer, marked 🏠. For inclusion criteria and update principles, see the Researcher Base [content methodology](https://researcher.tw/methodology/) *(in Chinese)*. The online version can be filtered by free, open source and Chinese-language: the [Researcher Base Resource Library](https://researcher.tw/resources/) *(in Chinese)*.
 
 > Being listed here does not mean you should use them all. One or two comfortable tools per stage are enough. None of the AI tools is a literature database; always verify bibliographic entries yourself.
 
 ## Contents
 
 - [Finding Literature](#finding-literature) (24 tools)
-- [Reading and Note-Taking](#reading-and-note-taking) (6 tools)
+- [Reading and Note-Taking](#reading-and-note-taking) (7 tools)
 - [Managing References and Citations](#managing-references-and-citations) (9 tools)
 - [Data Analysis and Methods](#data-analysis-and-methods) (11 tools)
 - [Figures and Data Sharing](#figures-and-data-sharing) (5 tools)
@@ -64,6 +64,7 @@ Having downloaded a paper does not mean you have read it. This section is about 
 | [Heptabase](https://heptabase.com/) | Lays out your whole research context on a whiteboard | You have too many concepts to sort out and need to spread them on the table and rearrange them | Paid |
 | [Hypothesis](https://web.hypothes.is/) | Public annotation on any web page | You are leading a reading group or research team in reading the same paper together | Free |
 | [SciSpace](https://scispace.com/) | An all-in-one AI research workbench | You want to go from finding to reading to organizing material in one place, without moving data between several tools | Free + paid |
+| [ReadIN](https://readin.cc/) | A side-by-side reader for English papers that keeps the original layout | An English paper takes you days to get through, and you want to grasp its structure in Chinese first, then go back to the original for the key passages | Free + paid |
 
 Limitations and cautions for each tool are in the [Researcher Base Resource Library](https://researcher.tw/resources/#stage-read-and-note) *(in Chinese)*.
 

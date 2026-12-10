@@ -53,7 +53,7 @@ They run in your browser; no sign-up needed. (by the maintainer)
 - 🏠 [Literature Review Matrix](https://researcher.tw/tools/litmatrix/) (文獻回顧矩陣) *(in Chinese)*: Lays out dozens of papers in one comparable table. Break each paper down into author and year, research question, method and sample, main findings, and limitations and gaps; the tool arranges them into a "papers × dimensions" matrix and tallies the number of supporting, opposing and neutral papers on the fly.
 - 🏠 [Output Note Builder](https://researcher.tw/tools/output-note/) (輸出筆記器) *(in Chinese)*: Gives you a usable note as soon as you finish reading. Write down your reading purpose and the key takeaways of the book, attach a concrete action to each takeaway, and watch your output conversion rate as you fill it in. Especially useful for theory books and methodology textbooks.
 
-### External tools: Reading and note-taking (6 items)
+### External tools: Reading and note-taking (7 items)
 
 Having downloaded a paper does not mean you have read it. This section is about how to read faster, remember more, and find things again later.
 
@@ -103,6 +103,14 @@ Filterable online version (free, open-source, Chinese-language): [Researcher Bas
 - **When to use it**: You want to go from finding to reading to organizing material in one place, without moving data among several tools
 - **Pricing**: Free + paid | AI-powered
 - **Caveats**: Searching papers, doing literature reviews, drafting, and producing charts and slides all happen in one interface, and you can drop in a single PDF and ask follow-up questions section by section about its methods and data. Unlike Gemini Notebook, it is connected to a paper database rather than handling only the files you feed it. Its drafts can serve only as a skeleton for organizing material: write the arguments and interpretation yourself, and verify the bibliography entry by entry.
+
+#### [ReadIN](https://readin.cc/)
+
+- **What it does**: A side-by-side reader for English papers that keeps the original layout
+- **When to use it**: An English paper takes you days to get through, and you want to grasp its structure in Chinese first, then go back to the original for the key passages
+- **Pricing**: Free + paid | AI-powered, connects to Zotero, browser extension, Chinese interface
+- **Caveats**: It translates a whole paper into Chinese with figures and equations kept in place, aligned sentence by sentence with the original; answers from its AI carry page numbers that jump back to the source. Select several papers and it builds a "matrix" of research question, method, sample and conclusion, with every cell linking back to the original sentence. A Zotero plugin saves highlights and notes back to your library. It is currently a beta run by an individual developer, and pricing is not final. When you use its AI features, the paper's content is sent to an AI provider (Anthropic for the international version), so think twice before uploading unpublished manuscripts or thesis defense drafts.
+- **Related Researcher Base articles**: [Further reading](https://researcher.tw/articles/academic-english-for-grad-students/) *(in Chinese)*
 
 ## AI red lines
 

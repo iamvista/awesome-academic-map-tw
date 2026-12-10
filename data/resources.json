@@ -744,6 +744,25 @@
     "articles": []
   },
   {
+    "id": "readin",
+    "name": "ReadIN",
+    "url": "https://readin.cc/",
+    "stage": "讀文獻與筆記",
+    "tagline": "保留原版面的英文論文對照閱讀器",
+    "note": "整篇論文譯成中文，圖表與公式留在原位，左右一句對一句；問 AI 的回答附頁碼，點一下回到原文。勾選幾篇論文可排成研究問題、方法、樣本、結論的「矩陣」，每格都能點回原句核對。Zotero 外掛會把標記與筆記存回文獻庫。目前為個人開發的內測版，價格尚未定案；使用 AI 功能時，論文內容會傳給 AI 服務商（國際版為 Anthropic），未發表的手稿與口試本要先想清楚再上傳。",
+    "useCase": "英文論文一篇要讀好幾天，想先對照中文抓懂結構，再回原文精讀關鍵段落",
+    "pricing": "免費＋付費",
+    "tags": [
+      "AI 驅動",
+      "接 Zotero",
+      "瀏覽器外掛",
+      "中文介面"
+    ],
+    "articles": [
+      "academic-english-for-grad-students"
+    ]
+  },
+  {
     "id": "quarto",
     "name": "Quarto",
     "url": "https://quarto.org/",
