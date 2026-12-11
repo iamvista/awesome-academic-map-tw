@@ -19,6 +19,7 @@
 - 📄 [論文の脚注に残った Gemini の共有リンク](https://researcher.tw/articles/dont-copy-ai-citations/)（中国語・繁体字）
 - 📄 [論文の冒頭に消し忘れた ChatGPT の前置き](https://researcher.tw/articles/chatgpt-intro-retracted-paper/)（中国語・繁体字）
 - 📄 [2027 年の大学院生のための AI 研究オペレーティングシステム](https://researcher.tw/articles/ai-research-os/)（中国語・繁体字）
+- 📄 [大学院生のための 3 人の AI 研究アシスタント：Claude Duet、Muse、ChatGPT Dots で論文を読み、研究を進める](https://researcher.tw/articles/duet-muse-dots-research-assistants/)（中国語・繁体字）
 - 🧭 インタラクティブ学習ユニット：[博士の「P」は prompt ではない](https://researcher.tw/learn/phd-not-prompt/)：大学院生は思考を AI に外注すべきではない、全 8 ステップ、スマートフォン対応（中国語・繁体字）
 - 🎓 無料オンライン講座〈見分ける〉（分得清）（全 3 章・12 ユニット）：[受講する](https://share.minicoursegenerator.com/ai-38378725)。副操縦士と代筆の境界線をどこに引くか、学術界の三つのレッドライン、AI 利用の開示の書き方を扱います。6 問の状況判断インタラクティブ付きで、回答するとすぐに判断理由を確認できます。（中国語・繁体字）
 - 🎬 動画：[大学院生が AI を使う前に通したい 7 つのチェック](https://www.youtube.com/watch?v=f8Fxn4p7Foc)（中国語・繁体字）

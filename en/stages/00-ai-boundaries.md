@@ -19,6 +19,7 @@
 - 📄 [The Gemini Share Link in a Thesis Footnote](https://researcher.tw/articles/dont-copy-ai-citations/) *(in Chinese)*
 - 📄 [The ChatGPT Opening Line Someone Forgot to Delete from a Paper](https://researcher.tw/articles/chatgpt-intro-retracted-paper/) *(in Chinese)*
 - 📄 [An AI Research Operating System for Graduate Students in 2027](https://researcher.tw/articles/ai-research-os/) *(in Chinese)*
+- 📄 [Three AI Research Assistants for Graduate Students: Reading Papers and Doing Research with Claude Duet, Muse and ChatGPT Dots](https://researcher.tw/articles/duet-muse-dots-research-assistants/) *(in Chinese)*
 - 🧭 Interactive learning module: [The P in PhD Is Not for Prompt](https://researcher.tw/learn/phd-not-prompt/) *(in Chinese)*: graduate students should not outsource their thinking to AI; 8 stops, mobile-friendly
 - 🎓 Free online course *Draw the Line* (分得清) (3 chapters, 12 units): [Start the course](https://share.minicoursegenerator.com/ai-38378725) *(in Chinese)*. Where the line falls between a copilot and a ghostwriter, the three red lines of academia, and how to write an AI use disclosure. Includes six scenario-based judgment exercises, with the reasoning shown right after you answer.
 - 🎬 Video: [Before You Use AI in Your Studies, Run These Seven Checks](https://www.youtube.com/watch?v=f8Fxn4p7Foc) *(in Chinese)*
