@@ -28,6 +28,7 @@
 - 📄 [Research Rabbit の使い方](https://researcher.tw/articles/research-rabbit-guide/)（中国語・繁体字）
 - 📄 [Publish or Perish の使い方](https://researcher.tw/articles/publish-or-perish-guide/)（中国語・繁体字）
 - 📄 [大学院生の本は、買うべきか借りるべきか](https://researcher.tw/articles/buy-or-borrow-academic-books/)（中国語・繁体字）
+- 📄 [Muse に毎日学術論文を集めてもらい、Obsidian に保存する方法](https://researcher.tw/articles/daily-academic-papers-obsidian/)（中国語・繁体字）
 - 🎬 動画：[AI で文献を探すとき「10 本ください」と頼むのはやめよう](https://www.youtube.com/watch?v=IC7ZZ9wDJu4)（中国語・繁体字）
 - 🖥️ 授業スライド：[文献とは何か](https://deck.researcher.tw/decks/what-is-literature/)（中国語・繁体字）
 - 🖥️ 授業スライド：[ゼロから作る文献検索スキル](https://deck.researcher.tw/decks/lit-search-skill/)（中国語・繁体字）

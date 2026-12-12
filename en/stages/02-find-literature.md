@@ -28,6 +28,7 @@ From the [Thesis Stuck-Point Map](https://researcher.tw/thesis-map/) (論文卡�
 - 📄 [How to Use Research Rabbit](https://researcher.tw/articles/research-rabbit-guide/) *(in Chinese)*
 - 📄 [How to Use Publish or Perish](https://researcher.tw/articles/publish-or-perish-guide/) *(in Chinese)*
 - 📄 [Should Graduate Students Buy or Borrow Academic Books?](https://researcher.tw/articles/buy-or-borrow-academic-books/) *(in Chinese)*
+- 📄 [How I Let Muse Collect Journal Articles Every Day and File Them in Obsidian](https://researcher.tw/articles/daily-academic-papers-obsidian/) *(in Chinese)*
 - 🎬 Video: [Finding Literature with AI: Stop Asking It for "Ten Papers"](https://www.youtube.com/watch?v=IC7ZZ9wDJu4) *(in Chinese)*
 - 🖥️ Teaching slides: [What Is "Literature"?](https://deck.researcher.tw/decks/what-is-literature/) *(in Chinese)*
 - 🖥️ Teaching slides: [Building a Literature Search Skill from Scratch](https://deck.researcher.tw/decks/lit-search-skill/) *(in Chinese)*

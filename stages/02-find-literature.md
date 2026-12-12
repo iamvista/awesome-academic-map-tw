@@ -26,6 +26,7 @@
 - 📄 [Research Rabbit 怎麼用](https://researcher.tw/articles/research-rabbit-guide/)
 - 📄 [Publish or Perish 怎麼用](https://researcher.tw/articles/publish-or-perish-guide/)
 - 📄 [研究生的書該買還是該借](https://researcher.tw/articles/buy-or-borrow-academic-books/)
+- 📄 [我如何讓 Muse 每天幫我搜集期刊文獻，並收進 Obsidian](https://researcher.tw/articles/daily-academic-papers-obsidian/)
 - 🎬 影片：[用 AI 找文獻別再叫它「給我十篇」](https://www.youtube.com/watch?v=IC7ZZ9wDJu4)
 - 🖥️ 教學簡報：[文獻是什麼？](https://deck.researcher.tw/decks/what-is-literature/)
 - 🖥️ 教學簡報：[從零開發文獻搜尋 Skill](https://deck.researcher.tw/decks/lit-search-skill/)
