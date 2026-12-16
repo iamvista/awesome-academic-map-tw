@@ -30,6 +30,7 @@
 
 - 📄 [给第一次投稿的研究生](https://researcher.tw/articles/first-submission-playbook/)
 - 📄 [从选择期刊到掌控学术命运](https://researcher.tw/articles/journal-selection-strategy/)
+- 📄 [博硕士生如何练习投稿学术期刊：先求有、再求稳、最后求顶](https://researcher.tw/articles/journal-submission-practice/)
 - 📄 [投稿被拒是常态](https://researcher.tw/articles/journal-rejection-resilience/)
 - 📄 [26 本台湾人文社会期刊 AI 规定一览](https://researcher.tw/articles/taiwan-journals-ai-policy/)
 - 📄 [用了 AI 不可耻，藏起来才有风险](https://researcher.tw/articles/ai-disclosure-ethics/)
