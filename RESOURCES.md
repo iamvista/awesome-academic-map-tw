@@ -2,7 +2,7 @@
 
 # 學術研究工具總表
 
-依研究流程的 8 個階段整理 82 項工具，其中 81 項外部工具、1 項標示 🏠 的是本 repo 維護者自製的免費工具。收錄標準與更新原則見研究者基地的[內容方法](https://researcher.tw/methodology/)；線上版可以篩選免費、開源、中文：[研究者基地資源庫](https://researcher.tw/resources/)。
+依研究流程的 8 個階段整理 83 項工具，其中 82 項外部工具、1 項標示 🏠 的是本 repo 維護者自製的免費工具。收錄標準與更新原則見研究者基地的[內容方法](https://researcher.tw/methodology/)；線上版可以篩選免費、開源、中文：[研究者基地資源庫](https://researcher.tw/resources/)。
 
 > 列在這裡不代表推薦你全部用。每個階段挑一兩個順手的就夠了。所有 AI 工具都不是文獻資料庫，書目一律要自己查證。
 
@@ -14,7 +14,7 @@
 - [資料分析與方法](#資料分析與方法)（11 項）
 - [製圖與數據公開](#製圖與數據公開)（5 項）
 - [寫作與潤稿](#寫作與潤稿)（9 項）
-- [投稿與口試](#投稿與口試)（12 項）
+- [投稿與口試](#投稿與口試)（13 項）
 - [通用 AI 助理](#通用-ai-助理)（5 項）
 
 ## 找文獻
@@ -154,6 +154,7 @@
 | [Open policy finder](https://openpolicyfinder.jisc.ac.uk/) | 查期刊的開放取用政策 | 想把接受稿放上 arXiv 或機構典藏，但不確定會不會違約 | 免費 |
 | [JANE](https://jane.biosemantics.org/) | 用摘要找生醫期刊 | 生醫論文寫完了，想知道除了心目中那本還有哪些期刊適合 | 免費 |
 | [TSSCI／THCI 核心期刊名單](https://www.hss.ntu.edu.tw/zh-tw/thcitssci) | 查臺灣人文社會科學核心期刊收錄結果 | 選投稿期刊時，要確認它是不是系所畢業門檻或升等規定認可的臺灣核心期刊 | 免費 |
+| [投稿實務工作坊教學簡報](https://deck.researcher.tw/decks/journal-submission-practice/) | 三階段練習投稿的 100 頁圖解 | 要帶學弟妹練習投稿，或在課堂上講投稿實務，需要一份現成的教材 | 免費 |
 
 每項的限制與提醒見[研究者基地資源庫](https://researcher.tw/resources/#stage-submission-and-defense)。
 

@@ -1040,6 +1040,22 @@
     "articles": []
   },
   {
+    "id": "journal-submission-practice-deck",
+    "name": "投稿實務工作坊教學簡報",
+    "url": "https://deck.researcher.tw/decks/journal-submission-practice/",
+    "stage": "投稿與口試",
+    "tagline": "三階段練習投稿的 100 頁圖解",
+    "note": "研究者基地自製的 100 頁教學簡報，把「先求有、再求穩、最後求頂」三階段投稿策略畫成一張張圖，從選期刊、寫投稿信到退稿後的下一步都有，公開瀏覽不需密碼。適合老師與學長姊在工作坊或課堂上直接投影，也可以搭配原文自學。",
+    "useCase": "要帶學弟妹練習投稿，或在課堂上講投稿實務，需要一份現成的教材",
+    "pricing": "免費",
+    "tags": [
+      "中文介面"
+    ],
+    "articles": [
+      "journal-submission-practice"
+    ]
+  },
+  {
     "id": "airiti",
     "name": "華藝線上圖書館",
     "url": "https://www.airitilibrary.com/",
