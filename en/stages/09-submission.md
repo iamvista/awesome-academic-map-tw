@@ -46,7 +46,7 @@ They run in your browser; no sign-up needed. (by the maintainer)
 
 - 🏠 [AI Use Disclosure + Ethics Self-Check](https://researcher.tw/tools/ai-disclosure/) (AI 使用揭露＋倫理自檢): Drafts a disclosure statement based on what you actually used AI for. Tick what you did with AI and it produces a draft disclosure statement in both Chinese and English, and then you work through a self-check of six ethics warning signs. Before you submit, revise it sentence by sentence against the original text of the receiving venue's policy. *(in Chinese)*
 
-### External tools: Submission and defense (12 items)
+### External tools: Submission and defense (13 items)
 
 Choosing the right journal, avoiding traps, and meeting every formal requirement. When papers are rejected at this stage, the reason is usually unfinished homework, not weak research.
 
@@ -139,6 +139,14 @@ Filterable online version (free, open-source, Chinese-language): [Researcher Bas
 - **When to use it**: When choosing a journal, you need to confirm that it counts as a Taiwanese core journal under your department's graduation requirement or promotion rules
 - **Pricing**: Free | Chinese interface
 - **Caveats**: Journal evaluation and core-journal indexing results published by the National Science and Technology Council's Research Center for Humanities and Social Sciences. Humanities journals are indexed as THCI and social science journals as TSSCI, announced separately by discipline and evaluation year. The lists are re-evaluated every few years, so confirm that the journal was on the list for the year you care about, and check how your department and school apply it to graduation requirements.
+
+#### [Journal Submission Practice Workshop Slides (投稿實務工作坊教學簡報)](https://deck.researcher.tw/decks/journal-submission-practice/)
+
+- **What it does**: A 100-slide illustrated guide to practicing journal submission in three stages
+- **When to use it**: When you are guiding junior students through practice submissions, or teaching submission practice in class, and need ready-made teaching material
+- **Pricing**: Free | Chinese interface
+- **Caveats**: A 100-slide teaching deck made by Researcher Base that turns the three-stage submission strategy of "first get published, then publish steadily, then aim for the top" into illustrations, covering everything from choosing a journal and writing the cover letter to what to do after a rejection. It is publicly viewable with no password. Advisors and senior students can project it directly in a workshop or class, and it also works for self-study alongside the original article.
+- **Related Researcher Base articles**: [Further reading](https://researcher.tw/articles/journal-submission-practice/) *(in Chinese)*
 
 ## AI red lines
 

@@ -4,7 +4,7 @@
 
 > This is an English translation of the [Traditional Chinese original](../RESOURCES.md). The map was written for graduate students and researchers in Taiwan; most linked articles, free courses, tools and handbooks are in Traditional Chinese.
 
-82 tools organized by the 8 stages of the research workflow: 81 external tools and 1 free tool made by this repo's maintainer, marked 🏠. For inclusion criteria and update principles, see the Researcher Base [content methodology](https://researcher.tw/methodology/) *(in Chinese)*. The online version can be filtered by free, open source and Chinese-language: the [Researcher Base Resource Library](https://researcher.tw/resources/) *(in Chinese)*.
+83 tools organized by the 8 stages of the research workflow: 82 external tools and 1 free tool made by this repo's maintainer, marked 🏠. For inclusion criteria and update principles, see the Researcher Base [content methodology](https://researcher.tw/methodology/) *(in Chinese)*. The online version can be filtered by free, open source and Chinese-language: the [Researcher Base Resource Library](https://researcher.tw/resources/) *(in Chinese)*.
 
 > Being listed here does not mean you should use them all. One or two comfortable tools per stage are enough. None of the AI tools is a literature database; always verify bibliographic entries yourself.
 
@@ -16,7 +16,7 @@
 - [Data Analysis and Methods](#data-analysis-and-methods) (11 tools)
 - [Figures and Data Sharing](#figures-and-data-sharing) (5 tools)
 - [Writing and Editing](#writing-and-editing) (9 tools)
-- [Submission and Defense](#submission-and-defense) (12 tools)
+- [Submission and Defense](#submission-and-defense) (13 tools)
 - [General-Purpose AI Assistants](#general-purpose-ai-assistants) (5 tools)
 
 ## Finding Literature
@@ -156,6 +156,7 @@ Choose the right journal, avoid the traps, and meet the formal requirements in f
 | [Open policy finder](https://openpolicyfinder.jisc.ac.uk/) | Looks up a journal's open access policy | You want to put the accepted manuscript on arXiv or an institutional repository, but are unsure whether it would breach the agreement | Free |
 | [JANE](https://jane.biosemantics.org/) | Finds biomedical journals from an abstract | Your biomedical paper is written and you want to know which journals besides the one you have in mind would be suitable | Free |
 | [TSSCI／THCI Core Journal Lists (TSSCI／THCI 核心期刊名單)](https://www.hss.ntu.edu.tw/zh-tw/thcitssci) | Check the results of core-journal indexing for Taiwanese humanities and social science journals | When choosing a journal, you need to confirm that it counts as a Taiwanese core journal under your department's graduation requirement or promotion rules | Free |
+| [Journal Submission Practice Workshop Slides (投稿實務工作坊教學簡報)](https://deck.researcher.tw/decks/journal-submission-practice/) | A 100-slide illustrated guide to practicing journal submission in three stages | When you are guiding junior students through practice submissions, or teaching submission practice in class, and need ready-made teaching material | Free |
 
 Limitations and cautions for each tool are in the [Researcher Base Resource Library](https://researcher.tw/resources/#stage-submission-and-defense) *(in Chinese)*.
 
