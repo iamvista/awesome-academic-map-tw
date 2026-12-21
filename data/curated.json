@@ -571,7 +571,9 @@
         "follow-up-panic",
         "defense-time"
       ],
-      "tools": [],
+      "tools": [
+        "thesis-format-check"
+      ],
       "learn": [],
       "courses": [],
       "articles": [

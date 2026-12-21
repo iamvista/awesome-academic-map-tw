@@ -66,6 +66,14 @@ From the [Thesis Stuck-Point Map](https://researcher.tw/thesis-map/) (論文卡�
 - 📄 [Preparing for the Thesis Defense](https://researcher.tw/articles/thesis-defense-prep/) *(in Chinese)*
 - 📄 [A Lifesaver for Researchers' Academic Posters](https://researcher.tw/articles/paper-academic-poster-skill/) *(in Chinese)*
 
+## Tools you can use
+
+### Free tools built by Researcher Base
+
+They run in your browser; no sign-up needed. (by the maintainer)
+
+- 🏠 [Thesis Format Check](https://researcher.tw/tools/thesis-format-check/) (論文格式健檢): Checks your Word thesis against your university's rules, item by item, before you hand it in. Choose your university and open your .docx, and it lists where the margins, fonts, line spacing, page numbers, figure and table numbering, and references do not match, with the original wording of each rule and the steps to fix it in Word. You can download the full report. It checks formatting only, not content. It currently supports four universities in Taiwan: National Taiwan University, National Taiwan Normal University, National Chengchi University and Yuan Ze University. Your thesis is checked in your browser and is never uploaded. The interface is in Chinese only. *(in Chinese)*
+
 ## AI red lines
 
 🚫 AI can play an unfamiliar reader or a committee member and ask you questions, but the answers and the script are yours to write and yours to deliver.
