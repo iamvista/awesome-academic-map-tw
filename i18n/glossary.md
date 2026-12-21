@@ -66,7 +66,7 @@
 | 做得動 | Get It Done | やり遂げる |
 | 投得中 | Get Accepted | 採択される |
 
-## 八支自製小工具
+## 自製小工具
 
 | 繁中 | English | 日本語 |
 |---|---|---|
@@ -78,6 +78,7 @@
 | AI 協作界線卡 | AI Collaboration Boundary Card | AI 協働の境界カード |
 | 好問題改造器 | Better Question Rewriter | 良い問いへのリライター |
 | AI 使用揭露＋倫理自檢 | AI Use Disclosure + Ethics Self-Check | AI 利用開示＋倫理セルフチェック |
+| 論文格式健檢 | Thesis Format Check | 論文書式チェッカー |
 
 ## 八本手冊與搭配商品
 

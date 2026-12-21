@@ -64,6 +64,14 @@
 - 📄 [論文口試準備](https://researcher.tw/articles/thesis-defense-prep/)
 - 📄 [研究者的學術海報救星](https://researcher.tw/articles/paper-academic-poster-skill/)
 
+## 用得上的工具
+
+### 研究者基地自製的免費小工具
+
+在瀏覽器裡執行，不用註冊。（作者自製）
+
+- 🏠 [論文格式健檢](https://researcher.tw/tools/thesis-format-check/)：繳交前，對照學校規定逐條檢查 Word 論文。選好學校、打開 .docx，逐條列出邊界、字型、行距、頁碼、圖表編號與參考文獻不符的地方，附規定原文與 Word 修改步驟，可以下載完整報告。目前支援臺大、臺師大、政大、元智。論文只在你的瀏覽器裡檢查，不會上傳。
+
 ## AI 紅線
 
 🚫 AI 可以扮演陌生讀者或口委來提問，但答案與講稿要你自己寫、自己講。
