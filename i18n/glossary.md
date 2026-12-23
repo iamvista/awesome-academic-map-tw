@@ -80,6 +80,7 @@
 | AI 使用揭露＋倫理自檢 | AI Use Disclosure + Ethics Self-Check | AI 利用開示＋倫理セルフチェック |
 | 論文格式健檢 | Thesis Format Check | 論文書式チェッカー |
 | 各校論文格式規定 | Thesis Format Rules by University | 大学別の論文書式規定 |
+| 離校前七天檢查表 | Seven-Day Checklist Before Leaving University | 修了手続き前の 7 日間チェックリスト |
 
 ## 八本手冊與搭配商品
 
