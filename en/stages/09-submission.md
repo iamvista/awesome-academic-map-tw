@@ -168,7 +168,7 @@ Filterable online version (free, open-source, Chinese-language): [Researcher Bas
 - **What it does**: From post-defense revisions to completing your university's leaving procedures, one page per day
 - **When to use it**: You have passed your defense, there is a long list of procedures ahead, and you do not know which to do first
 - **Pricing**: Free | In-house tool, Chinese interface
-- **Caveats**: Spreads revisions, format checks, uploading, printing, handing in the printed copies and the leaving procedures over seven days, with items to tick off and questions to confirm with your department each day. Available in Word and PDF. Leave your email address and confirm it, and the checklist is sent to you. The seven days are only a sample schedule; go by your university's announcements for the actual deadlines.
+- **Caveats**: Spreads revisions, format checks, uploading, printing, handing in the printed copies and the leaving procedures over seven days, with items to tick off and questions to confirm with your department each day. Available in Word and PDF. Leave your email address and confirm it, and the checklist is sent to you. After that you will receive at most 3 more emails, and the last one introduces the paid handbooks. The seven days are only a sample schedule; go by your university's announcements for the actual deadlines.
 - **Related Researcher Base article**: [Further reading](https://researcher.tw/articles/thesis-defense-prep/) *(in Chinese)*
 
 ## AI red lines
