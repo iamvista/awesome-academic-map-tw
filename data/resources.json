@@ -1145,6 +1145,22 @@
     "articles": []
   },
   {
+    "id": "departure-checklist",
+    "name": "離校前七天檢查表",
+    "url": "https://researcher.tw/thesis-format/departure-checklist/",
+    "stage": "投稿與口試",
+    "tagline": "從口試後修改到辦理離校，一天一頁",
+    "note": "把修改、格式檢查、上傳、送印、繳交紙本和辦理離校排成七天，每天列出可以勾選的事項與該向系所確認的問題，有 Word 與 PDF 兩種格式。留下 Email 並按過確認就會寄給你。七天只是排程範例，實際期限以學校公告為準。",
+    "useCase": "口試通過了，接下來要跑的手續很多，不知道先做哪一件",
+    "pricing": "免費",
+    "tags": [
+      "中文介面"
+    ],
+    "articles": [
+      "thesis-defense-prep"
+    ]
+  },
+  {
     "id": "biorxiv-medrxiv",
     "name": "bioRxiv 與 medRxiv",
     "url": "https://www.biorxiv.org/",

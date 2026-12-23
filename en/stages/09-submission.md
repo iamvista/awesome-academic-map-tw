@@ -46,7 +46,7 @@ They run in your browser; no sign-up needed. (by the maintainer)
 
 - 🏠 [AI Use Disclosure + Ethics Self-Check](https://researcher.tw/tools/ai-disclosure/) (AI 使用揭露＋倫理自檢): Drafts a disclosure statement based on what you actually used AI for. Tick what you did with AI and it produces a draft disclosure statement in both Chinese and English, and then you work through a self-check of six ethics warning signs. Before you submit, revise it sentence by sentence against the original text of the receiving venue's policy. *(in Chinese)*
 
-### External tools: Submission and defense (15 items)
+### External tools: Submission and defense (16 items)
 
 Choosing the right journal, avoiding traps, and meeting every formal requirement. When papers are rejected at this stage, the reason is usually unfinished homework, not weak research.
 
@@ -162,6 +162,14 @@ Filterable online version (free, open-source, Chinese-language): [Researcher Bas
 - **When to use it**: Before you start laying out your thesis, you want to know what your university requires for margins, fonts and page numbers
 - **Pricing**: Free | In-house tool, Chinese interface
 - **Caveats**: Lists every university in Taiwan with graduate programs on one page, showing whether university-wide rules were found, where the official documents are, and when they were checked. Universities with more complete rules also have their own page, with the official wording of each rule and common mistakes. Before you finalize your thesis, go by the latest announcements from your university and department.
+
+#### 🏠 [Seven-Day Checklist Before Leaving University](https://researcher.tw/thesis-format/departure-checklist/) (離校前七天檢查表) *(in Chinese)* (by the maintainer)
+
+- **What it does**: From post-defense revisions to completing your university's leaving procedures, one page per day
+- **When to use it**: You have passed your defense, there is a long list of procedures ahead, and you do not know which to do first
+- **Pricing**: Free | In-house tool, Chinese interface
+- **Caveats**: Spreads revisions, format checks, uploading, printing, handing in the printed copies and the leaving procedures over seven days, with items to tick off and questions to confirm with your department each day. Available in Word and PDF. Leave your email address and confirm it, and the checklist is sent to you. The seven days are only a sample schedule; go by your university's announcements for the actual deadlines.
+- **Related Researcher Base article**: [Further reading](https://researcher.tw/articles/thesis-defense-prep/) *(in Chinese)*
 
 ## AI red lines
 
