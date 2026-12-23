@@ -64,6 +64,7 @@ From the [Thesis Stuck-Point Map](https://researcher.tw/thesis-map/) (論文卡�
 - 📄 [The 15 Minutes on Stage, and What Comes After](https://researcher.tw/articles/conference-talk-delivery/) *(in Chinese)*
 - 📄 [Are the Words on Your Slides Piling Up?](https://researcher.tw/articles/slide-text-and-backup-slides/) *(in Chinese)*
 - 📄 [Preparing for the Thesis Defense](https://researcher.tw/articles/thesis-defense-prep/) *(in Chinese)*
+- 📄 [How Do You Check Your Thesis Format? A Free Thesis Format Checker That Compares Your File with Your University's Rules, Right in Your Browser](https://researcher.tw/articles/thesis-format-check-guide/) *(in Chinese)*
 - 📄 [A Lifesaver for Researchers' Academic Posters](https://researcher.tw/articles/paper-academic-poster-skill/) *(in Chinese)*
 
 ## Tools you can use
@@ -72,7 +73,7 @@ From the [Thesis Stuck-Point Map](https://researcher.tw/thesis-map/) (論文卡�
 
 They run in your browser; no sign-up needed. (by the maintainer)
 
-- 🏠 [Thesis Format Check](https://researcher.tw/tools/thesis-format-check/) (論文格式健檢): Checks your Word thesis against your university's rules, item by item, before you hand it in. Choose your university and open your .docx, and it lists where the margins, fonts, line spacing, page numbers, figure and table numbering, and references do not match, with the original wording of each rule and the steps to fix it in Word. You can download the full report. It checks formatting only, not content. It currently supports four universities in Taiwan: National Taiwan University, National Taiwan Normal University, National Chengchi University and Yuan Ze University. Your thesis is checked in your browser and is never uploaded. The interface is in Chinese only. *(in Chinese)*
+- 🏠 [Thesis Format Check](https://researcher.tw/tools/thesis-format-check/) (論文格式健檢): Checks your Word thesis against your university's rules, item by item, before you hand it in. Choose your university and open your .docx, and it lists where the margins, fonts, line spacing, page numbers, figure and table numbering, and references do not match, with the original wording of each rule and the steps to fix it in Word. You can download the full report. It checks formatting only, not content. You can choose any university in Taiwan that offers graduate programs; where university-wide rules can be found, your thesis is checked against them item by item. Your thesis is checked in your browser and is never uploaded. The interface is in Chinese only. *(in Chinese)*
 
 ## AI red lines
 

@@ -79,6 +79,7 @@
 | 好問題改造器 | Better Question Rewriter | 良い問いへのリライター |
 | AI 使用揭露＋倫理自檢 | AI Use Disclosure + Ethics Self-Check | AI 利用開示＋倫理セルフチェック |
 | 論文格式健檢 | Thesis Format Check | 論文書式チェッカー |
+| 各校論文格式規定 | Thesis Format Rules by University | 大学別の論文書式規定 |
 
 ## 八本手冊與搭配商品
 

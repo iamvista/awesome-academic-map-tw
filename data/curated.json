@@ -1,5 +1,15 @@
 {
   "_note": "本檔是 repo 唯一手寫的路線資料：每一站要讀什麼、用什麼、守什麼。其他 data/*.json 由 scripts/sync-from-site.mjs 從研究者基地同步，不要手改。改完跑 node scripts/build.mjs。",
+  "overrides": {
+    "resources": {
+      "thesis-format-schools": {
+        "tags": [
+          "自製工具",
+          "中文介面"
+        ]
+      }
+    }
+  },
   "stages": [
     {
       "no": "00",
@@ -600,6 +610,10 @@
         [
           "thesis-defense-prep",
           "論文口試準備"
+        ],
+        [
+          "thesis-format-check-guide",
+          "論文格式怎麼檢查？免費的「論文格式健檢」，在瀏覽器裡幫你對照學校規定"
         ],
         [
           "paper-academic-poster-skill",

@@ -46,7 +46,7 @@ They run in your browser; no sign-up needed. (by the maintainer)
 
 - 🏠 [AI Use Disclosure + Ethics Self-Check](https://researcher.tw/tools/ai-disclosure/) (AI 使用揭露＋倫理自檢): Drafts a disclosure statement based on what you actually used AI for. Tick what you did with AI and it produces a draft disclosure statement in both Chinese and English, and then you work through a self-check of six ethics warning signs. Before you submit, revise it sentence by sentence against the original text of the receiving venue's policy. *(in Chinese)*
 
-### External tools: Submission and defense (13 items)
+### External tools: Submission and defense (15 items)
 
 Choosing the right journal, avoiding traps, and meeting every formal requirement. When papers are rejected at this stage, the reason is usually unfinished homework, not weak research.
 
@@ -147,6 +147,21 @@ Filterable online version (free, open-source, Chinese-language): [Researcher Bas
 - **Pricing**: Free | Chinese interface
 - **Caveats**: A 100-slide teaching deck made by Researcher Base that turns the three-stage submission strategy of "first get published, then publish steadily, then aim for the top" into illustrations, covering everything from choosing a journal and writing the cover letter to what to do after a rejection. It is publicly viewable with no password. Advisors and senior students can project it directly in a workshop or class, and it also works for self-study alongside the original article.
 - **Related Researcher Base articles**: [Further reading](https://researcher.tw/articles/journal-submission-practice/) *(in Chinese)*
+
+#### 🏠 [Thesis Format Check](https://researcher.tw/tools/thesis-format-check/) (論文格式健檢) *(in Chinese)* (by the maintainer)
+
+- **What it does**: Checks your Word thesis against your university's rules, item by item, before you hand it in
+- **When to use it**: Your thesis is nearly finished and you want to catch formatting problems before it goes to your department or the library
+- **Pricing**: Free | In-house tool, Chinese interface
+- **Caveats**: Choose your university and open your .docx, and it lists where the margins, fonts, line spacing, page numbers, figure and table numbering, and references do not match, with the original wording of each rule and the steps to fix it. Your thesis is checked in your browser and is never uploaded. For universities whose university-wide rules could not be found, it runs general checks only.
+- **Related Researcher Base article**: [Further reading](https://researcher.tw/articles/thesis-defense-prep/) *(in Chinese)*
+
+#### 🏠 [Thesis Format Rules by University](https://researcher.tw/thesis-format/) (各校論文格式規定) *(in Chinese)* (by the maintainer)
+
+- **What it does**: Shows whether your university has published university-wide thesis format rules
+- **When to use it**: Before you start laying out your thesis, you want to know what your university requires for margins, fonts and page numbers
+- **Pricing**: Free | In-house tool, Chinese interface
+- **Caveats**: Lists every university in Taiwan with graduate programs on one page, showing whether university-wide rules were found, where the official documents are, and when they were checked. Universities with more complete rules also have their own page, with the official wording of each rule and common mistakes. Before you finalize your thesis, go by the latest announcements from your university and department.
 
 ## AI red lines
 

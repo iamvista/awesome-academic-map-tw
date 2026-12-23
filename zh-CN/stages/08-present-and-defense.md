@@ -64,6 +64,7 @@
 - 📄 [上台发表的那 15 分钟与之后](https://researcher.tw/articles/conference-talk-delivery/)
 - 📄 [投视频的字愈塞愈多？](https://researcher.tw/articles/slide-text-and-backup-slides/)
 - 📄 [论文口试准备](https://researcher.tw/articles/thesis-defense-prep/)
+- 📄 [论文格式怎么检查？免费的「论文格式健检」，在浏览器里帮你对照学校规定](https://researcher.tw/articles/thesis-format-check-guide/)
 - 📄 [研究者的学术海报救星](https://researcher.tw/articles/paper-academic-poster-skill/)
 
 ## 用得上的工具
@@ -72,7 +73,7 @@
 
 在浏览器里运行，不用注册。（作者自制）
 
-- 🏠 [论文格式健检](https://researcher.tw/tools/thesis-format-check/)：缴交前，对照学校规定逐条检查 Word 论文。选好学校、打开 .docx，逐条列出边界、字体、行距、页码、图表编号与参考文献不符的地方，附规定原文与 Word 修改步骤，可以下载完整报告。目前支持台大、台师大、政大、元智。论文只在你的浏览器里检查，不会上传。
+- 🏠 [论文格式健检](https://researcher.tw/tools/thesis-format-check/)：缴交前，对照学校规定逐条检查 Word 论文。选好学校、打开 .docx，逐条列出边界、字体、行距、页码、图表编号与参考文献不符的地方，附规定原文与 Word 修改步骤，可以下载完整报告。全台有硕博士班的学校都可以选，查得到全校规定的学校会逐条对照。论文只在你的浏览器里检查，不会上传。
 
 ## AI 红线
 

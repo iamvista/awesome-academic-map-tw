@@ -1084,6 +1084,23 @@
     "articles": []
   },
   {
+    "id": "thesis-format-check",
+    "name": "論文格式健檢",
+    "url": "https://researcher.tw/tools/thesis-format-check/",
+    "stage": "投稿與口試",
+    "tagline": "繳交前，對照學校規定逐條檢查 Word 論文",
+    "note": "選好學校、打開 .docx，逐條列出邊界、字型、行距、頁碼、圖表編號與參考文獻不符的地方，附規定原文與修改步驟。論文只在你的瀏覽器裡檢查，不會上傳。查不到全校規定的學校，只做通用檢查。",
+    "useCase": "論文快寫完了，想在交給系所或圖書館之前先抓出格式問題",
+    "pricing": "免費",
+    "tags": [
+      "自製工具",
+      "中文介面"
+    ],
+    "articles": [
+      "thesis-defense-prep"
+    ]
+  },
+  {
     "id": "unpaywall",
     "name": "Unpaywall",
     "url": "https://unpaywall.org/",
@@ -1095,6 +1112,20 @@
     "tags": [
       "開源",
       "瀏覽器外掛"
+    ],
+    "articles": []
+  },
+  {
+    "id": "thesis-format-schools",
+    "name": "各校論文格式規定",
+    "url": "https://researcher.tw/thesis-format/",
+    "stage": "投稿與口試",
+    "tagline": "查你的學校有沒有公開的全校格式規定",
+    "note": "把全臺有碩博士班的學校排成一頁，寫明有沒有找到全校規定、官方文件在哪裡、什麼時候查的。規定找得比較完整的學校另有專頁，逐條附上官方原文與常見錯誤。定稿前仍以學校與系所的最新公告為準。",
+    "useCase": "開始排版之前，想先知道學校對邊界、字型和頁碼有什麼規定",
+    "pricing": "免費",
+    "tags": [
+      "中文介面"
     ],
     "articles": []
   },
