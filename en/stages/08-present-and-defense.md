@@ -65,7 +65,9 @@ From the [Thesis Stuck-Point Map](https://researcher.tw/thesis-map/) (論文卡�
 - 📄 [Are the Words on Your Slides Piling Up?](https://researcher.tw/articles/slide-text-and-backup-slides/) *(in Chinese)*
 - 📄 [Preparing for the Thesis Defense](https://researcher.tw/articles/thesis-defense-prep/) *(in Chinese)*
 - 📄 [How Do You Check Your Thesis Format? A Free Thesis Format Checker That Compares Your File with Your University's Rules, Right in Your Browser](https://researcher.tw/articles/thesis-format-check-guide/) *(in Chinese)*
+- 📄 [How Do You Read and Fix Thesis Format Rules? A Free 200-Slide Deck, from Understanding Your University's Rules to Checking Your Own Thesis](https://researcher.tw/articles/thesis-format-guide/) *(in Chinese)*
 - 📄 [A Lifesaver for Researchers' Academic Posters](https://researcher.tw/articles/paper-academic-poster-skill/) *(in Chinese)*
+- 🖥️ Teaching slides: [Thesis Format Check: From Understanding the Rules to Checking Your Own Thesis](https://deck.researcher.tw/decks/thesis-format-guide/) *(in Chinese)*
 
 ## Tools you can use
 
