@@ -13,6 +13,12 @@
           "自製工具",
           "中文介面"
         ]
+      },
+      "thesis-format-guide-deck": {
+        "tags": [
+          "自製工具",
+          "中文介面"
+        ]
       }
     }
   },
@@ -622,12 +628,21 @@
           "論文格式怎麼檢查？免費的「論文格式健檢」，在瀏覽器裡幫你對照學校規定"
         ],
         [
+          "thesis-format-guide",
+          "論文格式怎麼看、怎麼改？200 頁免費簡報，從讀懂學校規定到自己檢查一遍"
+        ],
+        [
           "paper-academic-poster-skill",
           "研究者的學術海報救星"
         ]
       ],
       "videos": [],
-      "decks": [],
+      "decks": [
+        [
+          "thesis-format-guide",
+          "論文格式健檢：從看懂規定，到自己檢查一遍"
+        ]
+      ],
       "handbooks": [
         "slides",
         "defense"

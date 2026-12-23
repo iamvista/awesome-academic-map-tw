@@ -65,7 +65,9 @@
 - 📄 [投视频的字愈塞愈多？](https://researcher.tw/articles/slide-text-and-backup-slides/)
 - 📄 [论文口试准备](https://researcher.tw/articles/thesis-defense-prep/)
 - 📄 [论文格式怎么检查？免费的「论文格式健检」，在浏览器里帮你对照学校规定](https://researcher.tw/articles/thesis-format-check-guide/)
+- 📄 [论文格式怎么看、怎么改？200 页免费演示文稿，从读懂学校规定到自己检查一遍](https://researcher.tw/articles/thesis-format-guide/)
 - 📄 [研究者的学术海报救星](https://researcher.tw/articles/paper-academic-poster-skill/)
+- 🖥️ 教学演示文稿：[论文格式健检：从看懂规定，到自己检查一遍](https://deck.researcher.tw/decks/thesis-format-guide/)
 
 ## 用得上的工具
 

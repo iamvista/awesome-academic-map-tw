@@ -1176,6 +1176,22 @@
     "articles": []
   },
   {
+    "id": "thesis-format-guide-deck",
+    "name": "論文格式健檢教學簡報",
+    "url": "https://deck.researcher.tw/decks/thesis-format-guide/",
+    "stage": "投稿與口試",
+    "tagline": "看懂規定、自己檢查的 200 頁圖解",
+    "note": "研究者基地自製的 200 頁教學簡報，從規定怎麼找、版面與頁碼怎麼設，到十二所大學的格式對照、電子檔上傳與論文格式健檢工具的用法都有，公開瀏覽不需註冊。內容依 2026 年 12 月 22 日複核的版本整理，定稿前仍以學校與系所的最新公告為準。",
+    "useCase": "開始排版或準備上傳論文，想先弄懂規定怎麼讀、哪些地方最容易被退件",
+    "pricing": "免費",
+    "tags": [
+      "中文介面"
+    ],
+    "articles": [
+      "thesis-format-guide"
+    ]
+  },
+  {
     "id": "core",
     "name": "CORE",
     "url": "https://core.ac.uk/",

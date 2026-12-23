@@ -46,7 +46,7 @@ They run in your browser; no sign-up needed. (by the maintainer)
 
 - 🏠 [AI Use Disclosure + Ethics Self-Check](https://researcher.tw/tools/ai-disclosure/) (AI 使用揭露＋倫理自檢): Drafts a disclosure statement based on what you actually used AI for. Tick what you did with AI and it produces a draft disclosure statement in both Chinese and English, and then you work through a self-check of six ethics warning signs. Before you submit, revise it sentence by sentence against the original text of the receiving venue's policy. *(in Chinese)*
 
-### External tools: Submission and defense (16 items)
+### External tools: Submission and defense (17 items)
 
 Choosing the right journal, avoiding traps, and meeting every formal requirement. When papers are rejected at this stage, the reason is usually unfinished homework, not weak research.
 
@@ -170,6 +170,14 @@ Filterable online version (free, open-source, Chinese-language): [Researcher Bas
 - **Pricing**: Free | In-house tool, Chinese interface
 - **Caveats**: Spreads revisions, format checks, uploading, printing, handing in the printed copies and the leaving procedures over seven days, with items to tick off and questions to confirm with your department each day. Available in Word and PDF. Leave your email address and confirm it, and the checklist is sent to you. After that you will receive at most 3 more emails, and the last one introduces the paid handbooks. The seven days are only a sample schedule; go by your university's announcements for the actual deadlines.
 - **Related Researcher Base article**: [Further reading](https://researcher.tw/articles/thesis-defense-prep/) *(in Chinese)*
+
+#### 🏠 [Thesis Format Check Teaching Slides](https://deck.researcher.tw/decks/thesis-format-guide/) (論文格式健檢教學簡報) *(in Chinese)* (by the maintainer)
+
+- **What it does**: A 200-slide illustrated guide to understanding the rules and checking your own thesis
+- **When to use it**: You are starting to lay out your thesis or getting ready to upload it, and want to understand how to read the rules and what most often gets a thesis sent back
+- **Pricing**: Free | In-house tool, Chinese interface
+- **Caveats**: A 200-slide teaching deck made by Researcher Base, covering how to find the rules, how to set page layout and page numbers, a format comparison of twelve universities in Taiwan, uploading the electronic file, and how to use the Thesis Format Check tool. It is publicly viewable with no sign-up. The content follows the rules as reviewed on December 22, 2026; before you finalize your thesis, go by the latest announcements from your university and department.
+- **Related Researcher Base article**: [Further reading](https://researcher.tw/articles/thesis-format-guide/) *(in Chinese)*
 
 ## AI red lines
 

@@ -65,7 +65,9 @@
 - 📄 [スライドの文字がどんどん増えていませんか？](https://researcher.tw/articles/slide-text-and-backup-slides/)（中国語・繁体字）
 - 📄 [論文の口頭試問の準備](https://researcher.tw/articles/thesis-defense-prep/)（中国語・繁体字）
 - 📄 [論文のフォーマットはどう確認する？ブラウザ内で大学の規定と照合する、無料の「学位論文フォーマットチェッカー」](https://researcher.tw/articles/thesis-format-check-guide/)（中国語・繁体字）
+- 📄 [論文フォーマットの規定はどう読み、どう直す？大学の規定の理解から自己チェックまで、200ページの無料スライド](https://researcher.tw/articles/thesis-format-guide/)（中国語・繁体字）
 - 📄 [研究者の学術ポスターの強い味方](https://researcher.tw/articles/paper-academic-poster-skill/)（中国語・繁体字）
+- 🖥️ 授業スライド：[論文フォーマットの健康診断：規定の理解から自己チェックまで](https://deck.researcher.tw/decks/thesis-format-guide/)（中国語・繁体字）
 
 ## 役立つツール
 

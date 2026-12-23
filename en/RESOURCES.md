@@ -4,7 +4,7 @@
 
 > This is an English translation of the [Traditional Chinese original](../RESOURCES.md). The map was written for graduate students and researchers in Taiwan; most linked articles, free courses, tools and handbooks are in Traditional Chinese.
 
-86 tools organized by the 8 stages of the research workflow: 82 external tools and 4 free tools made by this repo's maintainer, marked 🏠. For inclusion criteria and update principles, see the Researcher Base [content methodology](https://researcher.tw/methodology/) *(in Chinese)*. The online version can be filtered by free, open source and Chinese-language: the [Researcher Base Resource Library](https://researcher.tw/resources/) *(in Chinese)*.
+87 tools organized by the 8 stages of the research workflow: 82 external tools and 5 free tools made by this repo's maintainer, marked 🏠. For inclusion criteria and update principles, see the Researcher Base [content methodology](https://researcher.tw/methodology/) *(in Chinese)*. The online version can be filtered by free, open source and Chinese-language: the [Researcher Base Resource Library](https://researcher.tw/resources/) *(in Chinese)*.
 
 > Being listed here does not mean you should use them all. One or two comfortable tools per stage are enough. None of the AI tools is a literature database; always verify bibliographic entries yourself.
 
@@ -16,7 +16,7 @@
 - [Data Analysis and Methods](#data-analysis-and-methods) (11 tools)
 - [Figures and Data Sharing](#figures-and-data-sharing) (5 tools)
 - [Writing and Editing](#writing-and-editing) (9 tools)
-- [Submission and Defense](#submission-and-defense) (16 tools)
+- [Submission and Defense](#submission-and-defense) (17 tools)
 - [General-Purpose AI Assistants](#general-purpose-ai-assistants) (5 tools)
 
 ## Finding Literature
@@ -160,6 +160,7 @@ Choose the right journal, avoid the traps, and meet the formal requirements in f
 | 🏠 [Thesis Format Check](https://researcher.tw/tools/thesis-format-check/) (論文格式健檢) (by the maintainer, in Chinese) | Checks your Word thesis against your university's rules, item by item, before you hand it in | Your thesis is nearly finished and you want to catch formatting problems before it goes to your department or the library | Free |
 | 🏠 [Thesis Format Rules by University](https://researcher.tw/thesis-format/) (各校論文格式規定) (by the maintainer, in Chinese) | Shows whether your university has published university-wide thesis format rules | Before you start laying out your thesis, you want to know what your university requires for margins, fonts and page numbers | Free |
 | 🏠 [Seven-Day Checklist Before Leaving University](https://researcher.tw/thesis-format/departure-checklist/) (離校前七天檢查表) (by the maintainer, in Chinese) | From post-defense revisions to completing your university's leaving procedures, one page per day | You have passed your defense, there is a long list of procedures ahead, and you do not know which to do first | Free |
+| 🏠 [Thesis Format Check Teaching Slides](https://deck.researcher.tw/decks/thesis-format-guide/) (論文格式健檢教學簡報) (by the maintainer, in Chinese) | A 200-slide illustrated guide to understanding the rules and checking your own thesis | You are starting to lay out your thesis or getting ready to upload it, and want to understand how to read the rules and what most often gets a thesis sent back | Free |
 
 Limitations and cautions for each tool are in the [Researcher Base Resource Library](https://researcher.tw/resources/#stage-submission-and-defense) *(in Chinese)*.
 

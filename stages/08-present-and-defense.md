@@ -63,7 +63,9 @@
 - 📄 [投影片的字愈塞愈多？](https://researcher.tw/articles/slide-text-and-backup-slides/)
 - 📄 [論文口試準備](https://researcher.tw/articles/thesis-defense-prep/)
 - 📄 [論文格式怎麼檢查？免費的「論文格式健檢」，在瀏覽器裡幫你對照學校規定](https://researcher.tw/articles/thesis-format-check-guide/)
+- 📄 [論文格式怎麼看、怎麼改？200 頁免費簡報，從讀懂學校規定到自己檢查一遍](https://researcher.tw/articles/thesis-format-guide/)
 - 📄 [研究者的學術海報救星](https://researcher.tw/articles/paper-academic-poster-skill/)
+- 🖥️ 教學簡報：[論文格式健檢：從看懂規定，到自己檢查一遍](https://deck.researcher.tw/decks/thesis-format-guide/)
 
 ## 用得上的工具
 
