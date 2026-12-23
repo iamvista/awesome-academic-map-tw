@@ -62,6 +62,7 @@
 - 📄 [上臺發表的那 15 分鐘與之後](https://researcher.tw/articles/conference-talk-delivery/)
 - 📄 [投影片的字愈塞愈多？](https://researcher.tw/articles/slide-text-and-backup-slides/)
 - 📄 [論文口試準備](https://researcher.tw/articles/thesis-defense-prep/)
+- 📄 [論文格式怎麼檢查？免費的「論文格式健檢」，在瀏覽器裡幫你對照學校規定](https://researcher.tw/articles/thesis-format-check-guide/)
 - 📄 [研究者的學術海報救星](https://researcher.tw/articles/paper-academic-poster-skill/)
 
 ## 用得上的工具
@@ -70,7 +71,7 @@
 
 在瀏覽器裡執行，不用註冊。（作者自製）
 
-- 🏠 [論文格式健檢](https://researcher.tw/tools/thesis-format-check/)：繳交前，對照學校規定逐條檢查 Word 論文。選好學校、打開 .docx，逐條列出邊界、字型、行距、頁碼、圖表編號與參考文獻不符的地方，附規定原文與 Word 修改步驟，可以下載完整報告。目前支援臺大、臺師大、政大、元智。論文只在你的瀏覽器裡檢查，不會上傳。
+- 🏠 [論文格式健檢](https://researcher.tw/tools/thesis-format-check/)：繳交前，對照學校規定逐條檢查 Word 論文。選好學校、打開 .docx，逐條列出邊界、字型、行距、頁碼、圖表編號與參考文獻不符的地方，附規定原文與 Word 修改步驟，可以下載完整報告。全臺有碩博士班的學校都可以選，查得到全校規定的學校會逐條對照。論文只在你的瀏覽器裡檢查，不會上傳。
 
 ## AI 紅線
 
