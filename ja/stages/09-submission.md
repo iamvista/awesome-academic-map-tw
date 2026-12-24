@@ -31,7 +31,7 @@
 - 📄 [初めて投稿する大学院生へ](https://researcher.tw/articles/first-submission-playbook/)（中国語・繁体字）
 - 📄 [学術誌の選び方から、自分の学術的な運命を握るまで](https://researcher.tw/articles/journal-selection-strategy/)（中国語・繁体字）
 - 📄 [大学院生が学術誌への投稿を練習する方法：まず載せる、次に安定させる、最後にトップを狙う](https://researcher.tw/articles/journal-submission-practice/)（中国語・繁体字）
-- 📄 [論文を書き終えたら、どこに投稿する？「論文募集カレンダー」で学会と学術誌の締切・費用・資格を並べて比べる](https://researcher.tw/articles/cfp-calendar-guide/)（中国語・繁体字）
+- 📄 [論文を書き終えたら、どこに投稿する？ 「論文募集カレンダー」を開いて、台湾の学会と学術誌の締切・費用・投稿資格を並べて比べよう](https://researcher.tw/articles/cfp-calendar-guide/)（中国語・繁体字）
 - 📄 [投稿が不採択になるのは日常](https://researcher.tw/articles/journal-rejection-resilience/)（中国語・繁体字）
 - 📄 [台湾の人文・社会科学系学術誌 26 誌の AI 規定一覧](https://researcher.tw/articles/taiwan-journals-ai-policy/)（中国語・繁体字）
 - 📄 [AI を使ったことは恥ではない。隠すことにこそリスクがある](https://researcher.tw/articles/ai-disclosure-ethics/)（中国語・繁体字）

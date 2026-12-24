@@ -31,7 +31,7 @@ From the [Thesis Stuck-Point Map](https://researcher.tw/thesis-map/) (論文卡�
 - 📄 [For Graduate Students Submitting for the First Time](https://researcher.tw/articles/first-submission-playbook/) *(in Chinese)*
 - 📄 [From Choosing a Journal to Taking Charge of Your Academic Fate](https://researcher.tw/articles/journal-selection-strategy/) *(in Chinese)*
 - 📄 [How Graduate Students Can Practice Submitting to Journals: Get Published, Get Steady, Then Aim High](https://researcher.tw/articles/journal-submission-practice/) *(in Chinese)*
-- 📄 [Your Paper Is Written. Where Should You Submit It? Use the CFP Calendar to Compare Deadlines, Fees, and Eligibility for Conferences and Journals](https://researcher.tw/articles/cfp-calendar-guide/) *(in Chinese)*
+- 📄 [Your Paper Is Written. Where Should You Submit It? Open the CFP Calendar and Compare Deadlines, Fees, and Eligibility for Conferences and Journals in Taiwan](https://researcher.tw/articles/cfp-calendar-guide/) *(in Chinese)*
 - 📄 [Rejection Is Normal](https://researcher.tw/articles/journal-rejection-resilience/) *(in Chinese)*
 - 📄 [AI Policies of 26 Taiwanese Humanities and Social Science Journals at a Glance](https://researcher.tw/articles/taiwan-journals-ai-policy/) *(in Chinese)*
 - 📄 [Using AI Is Nothing to Be Ashamed Of; Hiding It Is the Risk](https://researcher.tw/articles/ai-disclosure-ethics/) *(in Chinese)*
