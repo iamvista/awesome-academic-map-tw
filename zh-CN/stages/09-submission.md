@@ -31,6 +31,7 @@
 - 📄 [给第一次投稿的研究生](https://researcher.tw/articles/first-submission-playbook/)
 - 📄 [从选择期刊到掌控学术命运](https://researcher.tw/articles/journal-selection-strategy/)
 - 📄 [博硕士生如何练习投稿学术期刊：先求有、再求稳、最后求顶](https://researcher.tw/articles/journal-submission-practice/)
+- 📄 [论文写好了要投哪里？用「征稿历」把研讨会与期刊的截稿日、费用和资格排在一起看](https://researcher.tw/articles/cfp-calendar-guide/)
 - 📄 [投稿被拒是常态](https://researcher.tw/articles/journal-rejection-resilience/)
 - 📄 [26 本台湾人文社会期刊 AI 规定一览](https://researcher.tw/articles/taiwan-journals-ai-policy/)
 - 📄 [用了 AI 不可耻，藏起来才有风险](https://researcher.tw/articles/ai-disclosure-ethics/)
@@ -46,7 +47,7 @@
 
 - 🏠 [AI 使用揭露＋伦理自检](https://researcher.tw/tools/ai-disclosure/)：依你实际的用途起草揭露声明。勾选你用 AI 做了什么，产出中英文揭露声明草稿，再走六道伦理警讯自检。送出前要对照投稿单位的规定原文逐句修改。
 
-### 外部工具：投稿与口试（17 项）
+### 外部工具：投稿与口试（18 项）
 
 选对期刊、避开陷阱、把形式要求做足。这一段被退件，多半不是研究不好，而是功课没做完。
 
@@ -178,6 +179,14 @@
 - **价格**：免费｜自制工具、中文界面
 - **提醒**：研究者基地自制的 200 页教学演示文稿，从规定怎么找、版面与页码怎么设，到十二所大学的格式对照、电子档上传与论文格式健检工具的用法都有，公开浏览不需注册。内容依 2026 年 12 月 22 日复核的版本整理，定稿前仍以学校与系所的最新公告为准。
 - **研究者基地相关文章**：[延伸阅读](https://researcher.tw/articles/thesis-format-guide/)
+
+#### 🏠 [征稿历](https://researcher.tw/cfp/)（作者自制）
+
+- **做什么**：查台湾研讨会与期刊的征稿信息
+- **什么时候用**：手上有稿子，想比较各个投稿去处的截稿日、费用与投稿资格
+- **价格**：免费｜自制工具、中文界面
+- **提醒**：分成研讨会、期刊专题与常年收稿的期刊三类，可以用学门与关键字筛选，不用注册。目前只整理台湾的征稿；官方页面没写的字段会标「未公布」，不等于免费或不限资格。日期可能延期或更动，投稿前以官方公告为准。
+- **研究者基地相关文章**：[延伸阅读](https://researcher.tw/articles/cfp-calendar-guide/)
 
 ## AI 红线
 

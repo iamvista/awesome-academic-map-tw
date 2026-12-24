@@ -24,6 +24,8 @@ const map = read("data/thesis-map.json");
 
 // 同步資料的措辭覆寫（見 curated.json 的 overrides）
 const ov = curated.overrides ?? {};
+// 研究者基地資源庫還沒收的自家頁面，寫在 curated.json 的 extraResources；同步資料已有同 id 時以同步資料為準
+resources.push(...(curated.extraResources ?? []).filter((x) => !resources.some((r) => r.id === x.id)));
 const applyOv = (list, key, table) => list.forEach((x) => Object.assign(x, table?.[x[key]] ?? {}));
 applyOv(resources, "id", ov.resources);
 applyOv(tools, "slug", ov.tools);
