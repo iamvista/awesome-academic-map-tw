@@ -31,6 +31,7 @@ From the [Thesis Stuck-Point Map](https://researcher.tw/thesis-map/) (論文卡�
 - 📄 [For Graduate Students Submitting for the First Time](https://researcher.tw/articles/first-submission-playbook/) *(in Chinese)*
 - 📄 [From Choosing a Journal to Taking Charge of Your Academic Fate](https://researcher.tw/articles/journal-selection-strategy/) *(in Chinese)*
 - 📄 [How Graduate Students Can Practice Submitting to Journals: Get Published, Get Steady, Then Aim High](https://researcher.tw/articles/journal-submission-practice/) *(in Chinese)*
+- 📄 [Your Paper Is Written. Where Should You Submit It? Use the CFP Calendar to Compare Deadlines, Fees, and Eligibility for Conferences and Journals](https://researcher.tw/articles/cfp-calendar-guide/) *(in Chinese)*
 - 📄 [Rejection Is Normal](https://researcher.tw/articles/journal-rejection-resilience/) *(in Chinese)*
 - 📄 [AI Policies of 26 Taiwanese Humanities and Social Science Journals at a Glance](https://researcher.tw/articles/taiwan-journals-ai-policy/) *(in Chinese)*
 - 📄 [Using AI Is Nothing to Be Ashamed Of; Hiding It Is the Risk](https://researcher.tw/articles/ai-disclosure-ethics/) *(in Chinese)*
@@ -46,7 +47,7 @@ They run in your browser; no sign-up needed. (by the maintainer)
 
 - 🏠 [AI Use Disclosure + Ethics Self-Check](https://researcher.tw/tools/ai-disclosure/) (AI 使用揭露＋倫理自檢): Drafts a disclosure statement based on what you actually used AI for. Tick what you did with AI and it produces a draft disclosure statement in both Chinese and English, and then you work through a self-check of six ethics warning signs. Before you submit, revise it sentence by sentence against the original text of the receiving venue's policy. *(in Chinese)*
 
-### External tools: Submission and defense (17 items)
+### External tools: Submission and defense (18 items)
 
 Choosing the right journal, avoiding traps, and meeting every formal requirement. When papers are rejected at this stage, the reason is usually unfinished homework, not weak research.
 
@@ -178,6 +179,14 @@ Filterable online version (free, open-source, Chinese-language): [Researcher Bas
 - **Pricing**: Free | In-house tool, Chinese interface
 - **Caveats**: A 200-slide teaching deck made by Researcher Base, covering how to find the rules, how to set page layout and page numbers, a format comparison of twelve universities in Taiwan, uploading the electronic file, and how to use the Thesis Format Check tool. It is publicly viewable with no sign-up. The content follows the rules as reviewed on December 22, 2026; before you finalize your thesis, go by the latest announcements from your university and department.
 - **Related Researcher Base article**: [Further reading](https://researcher.tw/articles/thesis-format-guide/) *(in Chinese)*
+
+#### 🏠 [CFP Calendar](https://researcher.tw/cfp/) (徵稿曆) *(in Chinese)* (by the maintainer)
+
+- **What it does**: Shows calls for papers from conferences and journals in Taiwan
+- **When to use it**: You have a manuscript and want to compare deadlines, fees and eligibility across possible places to submit
+- **Pricing**: Free | In-house tool, Chinese interface
+- **Caveats**: Entries fall into three groups (conferences, journal special issues, and journals that accept submissions year-round) and can be filtered by discipline and keyword, with no sign-up. It currently covers calls in Taiwan only. Fields that the official page does not mention are marked "未公布" (not announced), which does not mean free of charge or open to everyone. Dates may be extended or changed, so go by the official announcement before you submit.
+- **Related Researcher Base article**: [Further reading](https://researcher.tw/articles/cfp-calendar-guide/) *(in Chinese)*
 
 ## AI red lines
 
