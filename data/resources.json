@@ -1206,6 +1206,23 @@
     "articles": []
   },
   {
+    "id": "cfp-calendar",
+    "name": "徵稿曆",
+    "url": "https://researcher.tw/cfp/",
+    "stage": "投稿與口試",
+    "tagline": "查臺灣研討會與期刊的徵稿資訊",
+    "note": "分成研討會、期刊專題與常年收稿的期刊三類，可以用學門與關鍵字篩選，不用註冊。目前只整理臺灣的徵稿；官方頁面沒寫的欄位會標「未公布」，不等於免費或不限資格。日期可能延期或更動，投稿前以官方公告為準。",
+    "useCase": "手上有稿子，想比較各個投稿去處的截稿日、費用與投稿資格",
+    "pricing": "免費",
+    "tags": [
+      "自製工具",
+      "中文介面"
+    ],
+    "articles": [
+      "cfp-calendar-guide"
+    ]
+  },
+  {
     "id": "litmaps",
     "name": "Litmaps",
     "url": "https://www.litmaps.com/",
