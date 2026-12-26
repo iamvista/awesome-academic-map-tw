@@ -2,7 +2,7 @@
 
 # Stage 09 · Submission, Disclosure, and Responding to Reviewers
 
-> This is an English translation of the [Traditional Chinese original](../../stages/09-submission.md). The map was written for graduate students and researchers in Taiwan; most linked articles, free courses, tools and handbooks are in Traditional Chinese.
+> This is an English translation of the [Traditional Chinese original](../../stages/09-submission.md). The map was written for graduate students and researchers in Taiwan; Researcher Base links go to its English pages where they exist; links marked *(in Chinese)*, such as the free courses and handbooks, lead to Traditional Chinese content.
 
 > **What this stage solves**: Choosing the right journal, writing an honest AI use disclosure, revising and responding in an orderly way once reviewer comments arrive, and resubmitting elsewhere after a rejection.
 >
@@ -12,30 +12,30 @@
 
 ## You might be stuck here
 
-From the [Thesis Stuck-Point Map](https://researcher.tw/thesis-map/) (論文卡關地圖) on Researcher Base *(in Chinese)*. Every item comes with a first step you can take today that needs no paid resources.
+From the [Thesis Stuck-Point Map](https://researcher.tw/en/thesis-map/) (論文卡關地圖) on Researcher Base. Every item comes with a first step you can take today that needs no paid resources.
 
 ### "I got the reviewer comments and don't know which one to fix first."
 
 - **What's really going on**: All the comments are mixed together and you cannot tell which matter more.
 - **One step for today**: Sort each comment into one of three kinds: revise the manuscript, add an explanation, or disagree and respond with your reasons. Then decide the order.
-- [See the full explanation in the Stuck-Point Map](https://researcher.tw/thesis-map/#reviewer-comments) *(in Chinese)*
+- [See the full explanation in the Stuck-Point Map](https://researcher.tw/en/thesis-map/#reviewer-comments)
 
 ### "I used AI in my paper and don't know how to write the disclosure statement."
 
 - **What's really going on**: You are relying on what others have told you about the rules and have not read your school's or the journal's original text.
 - **One step for today**: Find the original text of your school's or target journal's policy on AI use, and list the items it requires you to disclose.
-- [See the full explanation in the Stuck-Point Map](https://researcher.tw/thesis-map/#ai-disclosure) *(in Chinese)*
+- [See the full explanation in the Stuck-Point Map](https://researcher.tw/en/thesis-map/#ai-disclosure)
 
 ## Read first (all free)
 
-- 📄 [For Graduate Students Submitting for the First Time](https://researcher.tw/articles/first-submission-playbook/) *(in Chinese)*
-- 📄 [From Choosing a Journal to Taking Charge of Your Academic Fate](https://researcher.tw/articles/journal-selection-strategy/) *(in Chinese)*
-- 📄 [How Graduate Students Can Practice Submitting to Journals: Get Published, Get Steady, Then Aim High](https://researcher.tw/articles/journal-submission-practice/) *(in Chinese)*
-- 📄 [Your Paper Is Written. Where Should You Submit It? Open the CFP Calendar and Compare Deadlines, Fees, and Eligibility for Conferences and Journals in Taiwan](https://researcher.tw/articles/cfp-calendar-guide/) *(in Chinese)*
-- 📄 [A Graduate Student's Guide to Preprints: How to Choose Between SSRN and arXiv, How to Submit, and What to Watch For](https://researcher.tw/articles/ssrn-arxiv-preprint-guide/) *(in Chinese)*
-- 📄 [Rejection Is Normal](https://researcher.tw/articles/journal-rejection-resilience/) *(in Chinese)*
-- 📄 [AI Policies of 26 Taiwanese Humanities and Social Science Journals at a Glance](https://researcher.tw/articles/taiwan-journals-ai-policy/) *(in Chinese)*
-- 📄 [Using AI Is Nothing to Be Ashamed Of; Hiding It Is the Risk](https://researcher.tw/articles/ai-disclosure-ethics/) *(in Chinese)*
+- 📄 [For Graduate Students Submitting for the First Time](https://researcher.tw/en/articles/first-submission-playbook/)
+- 📄 [From Choosing a Journal to Taking Charge of Your Academic Fate](https://researcher.tw/en/articles/journal-selection-strategy/)
+- 📄 [How Graduate Students Can Practice Submitting to Journals: Get Published, Get Steady, Then Aim High](https://researcher.tw/en/articles/journal-submission-practice/)
+- 📄 [Your Paper Is Written. Where Should You Submit It? Open the CFP Calendar and Compare Deadlines, Fees, and Eligibility for Conferences and Journals in Taiwan](https://researcher.tw/en/articles/cfp-calendar-guide/)
+- 📄 [A Graduate Student's Guide to Preprints: How to Choose Between SSRN and arXiv, How to Submit, and What to Watch For](https://researcher.tw/en/articles/ssrn-arxiv-preprint-guide/)
+- 📄 [Rejection Is Normal](https://researcher.tw/en/articles/journal-rejection-resilience/)
+- 📄 [AI Policies of 26 Taiwanese Humanities and Social Science Journals at a Glance](https://researcher.tw/en/articles/taiwan-journals-ai-policy/)
+- 📄 [Using AI Is Nothing to Be Ashamed Of; Hiding It Is the Risk](https://researcher.tw/en/articles/ai-disclosure-ethics/)
 - 🎓 Free online course *Get Accepted* (投得中) (4 chapters, 8 units): [Start the course](https://share.minicoursegenerator.com/-34447573). Submitting is not mailing it off and waiting for fate. Choose a journal by fit rather than impact factor, reject your own manuscript once before a reviewer does, and when responding to comments, deal first with the ones that affect your conclusions. *(in Chinese)*
 - 🎓 Free online course *Draw the Line* (分得清) (3 chapters, 12 units): [Start the course](https://share.minicoursegenerator.com/ai-38378725). Where the line between a copilot and a ghostwriter falls, the three red lines in academia, and how to write an AI use disclosure. It includes six interactive scenario-judgment questions, and after you answer you see the reasoning right away. *(in Chinese)*
 - 🖥️ Teaching slides: [For Graduate Students Submitting for the First Time](https://deck.researcher.tw/decks/first-submission-playbook/) *(in Chinese)*
@@ -46,13 +46,13 @@ From the [Thesis Stuck-Point Map](https://researcher.tw/thesis-map/) (論文卡�
 
 They run in your browser; no sign-up needed. (by the maintainer)
 
-- 🏠 [AI Use Disclosure + Ethics Self-Check](https://researcher.tw/tools/ai-disclosure/) (AI 使用揭露＋倫理自檢): Drafts a disclosure statement based on what you actually used AI for. Tick what you did with AI and it produces a draft disclosure statement in both Chinese and English, and then you work through a self-check of six ethics warning signs. Before you submit, revise it sentence by sentence against the original text of the receiving venue's policy. *(in Chinese)*
+- 🏠 [AI Use Disclosure + Ethics Self-Check](https://researcher.tw/en/tools/ai-disclosure/) (AI 使用揭露＋倫理自檢): Drafts a disclosure statement based on what you actually used AI for. Tick what you did with AI and it produces a draft disclosure statement in both Chinese and English, and then you work through a self-check of six ethics warning signs. Before you submit, revise it sentence by sentence against the original text of the receiving venue's policy.
 
 ### External tools: Submission and defense (18 items)
 
 Choosing the right journal, avoiding traps, and meeting every formal requirement. When papers are rejected at this stage, the reason is usually unfinished homework, not weak research.
 
-Filterable online version (free, open-source, Chinese-language): [Researcher Base Resource Library](https://researcher.tw/resources/#stage-submission-and-defense) *(in Chinese)*
+Filterable online version (free, open-source, Chinese-language): [Researcher Base Resource Library](https://researcher.tw/en/resources/#stage-submission-and-defense)
 
 #### [SCImago Journal Rank](https://www.scimagojr.com/)
 
@@ -60,7 +60,7 @@ Filterable online version (free, open-source, Chinese-language): [Researcher Bas
 - **When to use it**: You want to confirm which quartile your target journal falls in within your field
 - **Pricing**: Free
 - **Caveats**: Journal rankings calculated from Scopus data, with Q1 to Q4 quartiles by subject area and historical trends, entirely free. If your school does not subscribe to JCR, this is the most practical substitute.
-- **Related Researcher Base article**: [Further reading](https://researcher.tw/articles/journal-selection-strategy/) *(in Chinese)*
+- **Related Researcher Base article**: [Further reading](https://researcher.tw/en/articles/journal-selection-strategy/)
 
 #### [Master Journal List](https://mjl.clarivate.com/)
 
@@ -68,7 +68,7 @@ Filterable online version (free, open-source, Chinese-language): [Researcher Bas
 - **When to use it**: Someone recommends a journal and you want to confirm that it is really in SSCI
 - **Pricing**: Free
 - **Caveats**: Clarivate's official coverage list, and the authoritative source for whether a journal is indexed in the Web of Science Core Collection. When you meet a suspicious journal that claims to be in SSCI, verify it here first.
-- **Related Researcher Base article**: [Further reading](https://researcher.tw/articles/journal-selection-strategy/) *(in Chinese)*
+- **Related Researcher Base article**: [Further reading](https://researcher.tw/en/articles/journal-selection-strategy/)
 
 #### [DOAJ](https://doaj.org/)
 
@@ -90,7 +90,7 @@ Filterable online version (free, open-source, Chinese-language): [Researcher Bas
 - **When to use it**: The manuscript is written and you have not decided where to submit
 - **Pricing**: Free
 - **Caveats**: Paste in your title and abstract and the system matches Elsevier journals on the same topic, with review times and acceptance rates. It covers only a single publisher, so cross-check against other tools.
-- **Related Researcher Base article**: [Further reading](https://researcher.tw/articles/journal-selection-strategy/) *(in Chinese)*
+- **Related Researcher Base article**: [Further reading](https://researcher.tw/en/articles/journal-selection-strategy/)
 
 #### [Turnitin](https://www.turnitin.com/)
 
@@ -106,13 +106,13 @@ Filterable online version (free, open-source, Chinese-language): [Researcher Bas
 - **Pricing**: Free
 - **Caveats**: A free researcher identifier that solves the confusion over authorship caused by people with the same name and inconsistent romanizations of Chinese names. More and more journal submission systems list it as required.
 
-#### 🏠 [AI Use Disclosure + Ethics Self-Check](https://researcher.tw/tools/ai-disclosure/) (AI 使用揭露產生器) *(in Chinese)* (by the maintainer)
+#### 🏠 [AI Use Disclosure + Ethics Self-Check](https://researcher.tw/en/tools/ai-disclosure/) (AI 使用揭露產生器) (by the maintainer)
 
 - **What it does**: Drafts a disclosure statement based on how you actually used AI
 - **When to use it**: A submission system shows a field asking you to describe your use of AI, and you do not know how to fill it in
 - **Pricing**: Free | In-house tool, Chinese interface
 - **Caveats**: Drafts disclosure text based on the steps where you actually used AI, with a self-check list of six ethics warning signs. Revise the draft sentence by sentence against the original text of the receiving venue's policy before sending it. There is no shame in using AI; the risk is in hiding it.
-- **Related Researcher Base article**: [Further reading](https://researcher.tw/articles/ai-disclosure-ethics/) *(in Chinese)*
+- **Related Researcher Base article**: [Further reading](https://researcher.tw/en/articles/ai-disclosure-ethics/)
 
 #### [Stanford Agentic Reviewer](https://paperreview.ai/)
 
@@ -148,7 +148,7 @@ Filterable online version (free, open-source, Chinese-language): [Researcher Bas
 - **When to use it**: When you are guiding junior students through practice submissions, or teaching submission practice in class, and need ready-made teaching material
 - **Pricing**: Free | Chinese interface
 - **Caveats**: A 100-slide teaching deck made by Researcher Base that turns the three-stage submission strategy of "first get published, then publish steadily, then aim for the top" into illustrations, covering everything from choosing a journal and writing the cover letter to what to do after a rejection. It is publicly viewable with no password. Advisors and senior students can project it directly in a workshop or class, and it also works for self-study alongside the original article.
-- **Related Researcher Base articles**: [Further reading](https://researcher.tw/articles/journal-submission-practice/) *(in Chinese)*
+- **Related Researcher Base articles**: [Further reading](https://researcher.tw/en/articles/journal-submission-practice/)
 
 #### 🏠 [Thesis Format Check](https://researcher.tw/tools/thesis-format-check/) (論文格式健檢) *(in Chinese)* (by the maintainer)
 
@@ -156,7 +156,7 @@ Filterable online version (free, open-source, Chinese-language): [Researcher Bas
 - **When to use it**: Your thesis is nearly finished and you want to catch formatting problems before it goes to your department or the library
 - **Pricing**: Free | In-house tool, Chinese interface
 - **Caveats**: Choose your university and open your .docx, and it lists where the margins, fonts, line spacing, page numbers, figure and table numbering, and references do not match, with the original wording of each rule and the steps to fix it. Your thesis is checked in your browser and is never uploaded. For universities whose university-wide rules could not be found, it runs general checks only.
-- **Related Researcher Base article**: [Further reading](https://researcher.tw/articles/thesis-defense-prep/) *(in Chinese)*
+- **Related Researcher Base article**: [Further reading](https://researcher.tw/en/articles/thesis-defense-prep/)
 
 #### 🏠 [Thesis Format Rules by University](https://researcher.tw/thesis-format/) (各校論文格式規定) *(in Chinese)* (by the maintainer)
 
@@ -171,7 +171,7 @@ Filterable online version (free, open-source, Chinese-language): [Researcher Bas
 - **When to use it**: You have passed your defense, there is a long list of procedures ahead, and you do not know which to do first
 - **Pricing**: Free | In-house tool, Chinese interface
 - **Caveats**: Spreads revisions, format checks, uploading, printing, handing in the printed copies and the leaving procedures over seven days, with items to tick off and questions to confirm with your department each day. Available in Word and PDF. Leave your email address and confirm it, and the checklist is sent to you. After that you will receive at most 3 more emails, and the last one introduces the paid handbooks. The seven days are only a sample schedule; go by your university's announcements for the actual deadlines.
-- **Related Researcher Base article**: [Further reading](https://researcher.tw/articles/thesis-defense-prep/) *(in Chinese)*
+- **Related Researcher Base article**: [Further reading](https://researcher.tw/en/articles/thesis-defense-prep/)
 
 #### 🏠 [Thesis Format Check Teaching Slides](https://deck.researcher.tw/decks/thesis-format-guide/) (論文格式健檢教學簡報) *(in Chinese)* (by the maintainer)
 
@@ -179,7 +179,7 @@ Filterable online version (free, open-source, Chinese-language): [Researcher Bas
 - **When to use it**: You are starting to lay out your thesis or getting ready to upload it, and want to understand how to read the rules and what most often gets a thesis sent back
 - **Pricing**: Free | In-house tool, Chinese interface
 - **Caveats**: A 200-slide teaching deck made by Researcher Base, covering how to find the rules, how to set page layout and page numbers, a format comparison of twelve universities in Taiwan, uploading the electronic file, and how to use the Thesis Format Check tool. It is publicly viewable with no sign-up. The content follows the rules as reviewed on December 22, 2026; before you finalize your thesis, go by the latest announcements from your university and department.
-- **Related Researcher Base article**: [Further reading](https://researcher.tw/articles/thesis-format-guide/) *(in Chinese)*
+- **Related Researcher Base article**: [Further reading](https://researcher.tw/en/articles/thesis-format-guide/)
 
 #### 🏠 [CFP Calendar](https://researcher.tw/cfp/) (徵稿曆) *(in Chinese)* (by the maintainer)
 
@@ -187,7 +187,7 @@ Filterable online version (free, open-source, Chinese-language): [Researcher Bas
 - **When to use it**: You have a manuscript and want to compare deadlines, fees and eligibility across possible places to submit
 - **Pricing**: Free | In-house tool, Chinese interface
 - **Caveats**: Entries fall into three groups (conferences, journal special issues, and journals that accept submissions year-round) and can be filtered by discipline and keyword, with no sign-up. It currently covers calls in Taiwan only. Fields that the official page does not mention are marked "未公布" (not announced), which does not mean free of charge or open to everyone. Dates may be extended or changed, so go by the official announcement before you submit.
-- **Related Researcher Base article**: [Further reading](https://researcher.tw/articles/cfp-calendar-guide/) *(in Chinese)*
+- **Related Researcher Base article**: [Further reading](https://researcher.tw/en/articles/cfp-calendar-guide/)
 
 ## AI red lines
 

@@ -2,9 +2,9 @@
 
 # 学術研究ツール総覧
 
-> 本ページは[繁体字中国語の原文](../RESOURCES.md)の日本語訳です。このマップは台湾の大学院生と研究者向けに作られており、リンク先の記事・無料講座・ツール・ハンドブックの多くは繁体字中国語です。
+> 本ページは[繁体字中国語の原文](../RESOURCES.md)の日本語訳です。このマップは台湾の大学院生と研究者向けに作られており、研究者基地へのリンクは日本語版があるページでは日本語版につながり、無料講座やハンドブックなど（中国語・繁体字）と記したリンク先は繁体字中国語です。
 
-研究プロセスの 8 段階に沿って 88 件のツールを整理しています。そのうち 82 件は外部ツール、6 件は 🏠 が付いた、本リポジトリの作者が制作した無料ツールです。掲載基準と更新方針は、研究者基地の[掲載の方法論](https://researcher.tw/methodology/)をご覧ください。オンライン版では、無料・オープンソース・中国語対応で絞り込めます：[研究者基地リソースライブラリ](https://researcher.tw/resources/)。いずれのリンク先も中国語・繁体字です。
+研究プロセスの 8 段階に沿って 88 件のツールを整理しています。そのうち 82 件は外部ツール、6 件は 🏠 が付いた、本リポジトリの作者が制作した無料ツールです。掲載基準と更新方針は、研究者基地の[掲載の方法論](https://researcher.tw/ja/methodology/)をご覧ください。オンライン版では、無料・オープンソース・中国語対応で絞り込めます：[研究者基地リソースライブラリ](https://researcher.tw/ja/resources/)。
 
 > ここに載っているからといって、すべてを使うことを勧めているわけではありません。各段階で、使いやすいものを一つか二つ選べば十分です。AI ツールはどれも文献データベースではないため、書誌情報は必ず自分で確認してください。
 
@@ -50,7 +50,7 @@
 | [Covidence](https://www.covidence.org/) | Cochrane 志向のレビュー・プラットフォーム | Cochrane の規範に沿ったシステマティックレビューやメタ分析を行うとき | 機関ライセンス |
 | [国家図書館 期刊文献資訊網（國家圖書館期刊文獻資訊網）](https://tpl.ncl.edu.tw/NclService/) | 台湾で刊行された学術誌の論文の索引と抄録を調べる | テーマが台湾固有の現象に関わり、Google Scholar や国際的なデータベースでは中国語の学術誌論文が十分に見つからないとき | 無料 |
 
-各項目の制限事項と注意点は、[研究者基地リソースライブラリ](https://researcher.tw/resources/#stage-find-literature)（中国語・繁体字）をご覧ください。
+各項目の制限事項と注意点は、[研究者基地リソースライブラリ](https://researcher.tw/ja/resources/#stage-find-literature)をご覧ください。
 
 ## 文献を読む・メモを取る
 
@@ -66,7 +66,7 @@
 | [SciSpace](https://scispace.com/) | ワンストップの AI 研究作業台 | 文献検索、読解、素材の整理を一か所で行い、複数のツールの間でデータを移し替えたくないとき | 無料＋有料 |
 | [ReadIN](https://readin.cc/) | 元のレイアウトを保ったまま英語論文を対訳で読めるリーダー | 英語論文 1 本を読むのに何日もかかり、まず訳文で構成をつかんでから、原文で重要な段落を精読したいとき | 無料＋有料 |
 
-各項目の制限事項と注意点は、[研究者基地リソースライブラリ](https://researcher.tw/resources/#stage-read-and-note)（中国語・繁体字）をご覧ください。
+各項目の制限事項と注意点は、[研究者基地リソースライブラリ](https://researcher.tw/ja/resources/#stage-read-and-note)をご覧ください。
 
 ## 文献と引用の管理
 
@@ -84,7 +84,7 @@
 | [Crossref](https://www.crossref.org/) | DOI の公式登録機関 | AI が生成した参考文献に偽物がないか疑われ、一件ずつ確認する必要があるとき | 無料 |
 | [Paperpile](https://paperpile.com/) | Google ドキュメントの中で動く文献管理 | 論文を Google ドキュメントで共同執筆していて、Word と文献管理ソフトの間を行き来したくないとき | 有料 |
 
-各項目の制限事項と注意点は、[研究者基地リソースライブラリ](https://researcher.tw/resources/#stage-manage-citations)（中国語・繁体字）をご覧ください。
+各項目の制限事項と注意点は、[研究者基地リソースライブラリ](https://researcher.tw/ja/resources/#stage-manage-citations)をご覧ください。
 
 ## データ分析と方法
 
@@ -104,7 +104,7 @@
 | [学術調査研究データベース SRDA（學術調查研究資料庫）](https://srda.sinica.edu.tw/) | 台湾の社会科学調査の個票データを申請して入手する | 全国を代表する調査データで研究課題に答えたいが、自分で作る質問紙ではその標本数や抽出の質に届かないとき | 無料 |
 | [中央研究院 人類研究倫理ガバナンス体制（中央研究院人類研究倫理治理架構）](https://irb.sinica.edu.tw/) | どのような研究が倫理審査の対象になるかを理解する | インタビューや質問紙調査を始める前に、自分の研究が倫理審査の対象かどうか、どんな書類を用意すべきか分からないとき | 無料 |
 
-各項目の制限事項と注意点は、[研究者基地リソースライブラリ](https://researcher.tw/resources/#stage-analysis-and-methods)（中国語・繁体字）をご覧ください。
+各項目の制限事項と注意点は、[研究者基地リソースライブラリ](https://researcher.tw/ja/resources/#stage-analysis-and-methods)をご覧ください。
 
 ## 作図とデータ公開
 
@@ -118,7 +118,7 @@
 | [Zenodo](https://zenodo.org/) | データとコードに DOI を発行する | 投稿時にデータ可用性声明（data availability statement）を求められ、長期的に引用できる URL が必要なとき | 無料 |
 | [GitHub](https://github.com/) | 分析コードのバージョン管理 | 分析スクリプトが 8 回目の改訂に達し、投稿時の結果がどの版で出たものか知りたいとき | 無料＋有料 |
 
-各項目の制限事項と注意点は、[研究者基地リソースライブラリ](https://researcher.tw/resources/#stage-figures-and-data)（中国語・繁体字）をご覧ください。
+各項目の制限事項と注意点は、[研究者基地リソースライブラリ](https://researcher.tw/ja/resources/#stage-figures-and-data)をご覧ください。
 
 ## 執筆と推敲
 
@@ -136,7 +136,7 @@
 | [LanguageTool](https://languagetool.org/) | 多言語の文法チェック。セルフホスト可能 | 原稿の内容が機微であるか、まだ未発表で、商用の校正サービスにアップロードしたくないとき | 無料＋有料 |
 | [Linggle](https://linggle.com/) | 英語のコロケーションの使い方を調べる | research on と research about のどちらを書くべきか、確信が持てないとき | 無料 |
 
-各項目の制限事項と注意点は、[研究者基地リソースライブラリ](https://researcher.tw/resources/#stage-writing-and-editing)（中国語・繁体字）をご覧ください。
+各項目の制限事項と注意点は、[研究者基地リソースライブラリ](https://researcher.tw/ja/resources/#stage-writing-and-editing)をご覧ください。
 
 ## 投稿と口頭試問
 
@@ -151,7 +151,7 @@
 | [Elsevier JournalFinder](https://journalfinder.elsevier.com/) | 要旨から適切な学術誌を探す | 原稿は書き上げたが、どの学術誌に投稿するかをまだ決めていないとき | 無料 |
 | [Turnitin](https://www.turnitin.com/) | 学位論文の類似度チェックの標準的なツール | 学位論文の口頭試問の前に、学科から類似度チェックのレポート（Turnitin レポート）の添付を求められたとき | 機関ライセンス |
 | [ORCID](https://orcid.org/) | 研究者のグローバルに一意な識別子 | 初めて国際学術誌に投稿し、システムから ORCID の入力を求められたとき | 無料 |
-| 🏠 [AI 利用開示＋倫理セルフチェック](https://researcher.tw/tools/ai-disclosure/)（作者制作、中国語・繁体字） | 実際の AI の用途に応じて開示文を下書きする | 投稿システムに「AI の利用状況を説明してください」という欄が現れ、どう書けばよいかわからないとき | 無料 |
+| 🏠 [AI 利用開示＋倫理セルフチェック](https://researcher.tw/ja/tools/ai-disclosure/)（作者制作） | 実際の AI の用途に応じて開示文を下書きする | 投稿システムに「AI の利用状況を説明してください」という欄が現れ、どう書けばよいかわからないとき | 無料 |
 | [Stanford Agentic Reviewer](https://paperreview.ai/) | 投稿前に AI に一度審査してもらう | 原稿を投稿する前に、査読者がどこで疑問を呈しそうかをあらかじめ知りたいとき | 無料 |
 | [Open policy finder](https://openpolicyfinder.jisc.ac.uk/) | 学術誌のオープンアクセス方針を調べる | 受理原稿を arXiv や機関リポジトリに公開したいが、契約違反にならないか確信が持てないとき | 無料 |
 | [JANE](https://jane.biosemantics.org/) | 要旨から生物医学系の学術誌を探す | 生物医学の論文を書き終え、想定している学術誌のほかに、どんな学術誌が適しているかを知りたいとき | 無料 |
@@ -163,7 +163,7 @@
 | 🏠 [論文書式チェック授業スライド（論文格式健檢教學簡報）](https://deck.researcher.tw/decks/thesis-format-guide/)（作者制作、中国語・繁体字） | 規定を理解し、自分で確認するための 200 枚の図解 | レイアウトを始めるとき、または論文のアップロードを準備するときに、規定の読み方と差し戻されやすい点を先に知っておきたいとき | 無料 |
 | 🏠 [論文募集カレンダー（徵稿曆）](https://researcher.tw/cfp/)（作者制作、中国語・繁体字） | 台湾の学会と学術誌の論文募集情報を調べる | 原稿が手元にあり、投稿先の候補の締切、費用、投稿資格を比べたいとき | 無料 |
 
-各項目の制限事項と注意点は、[研究者基地リソースライブラリ](https://researcher.tw/resources/#stage-submission-and-defense)（中国語・繁体字）をご覧ください。
+各項目の制限事項と注意点は、[研究者基地リソースライブラリ](https://researcher.tw/ja/resources/#stage-submission-and-defense)をご覧ください。
 
 ## 汎用 AI アシスタント
 
@@ -177,4 +177,4 @@
 | [Claude Code](https://claude.com/product/claude-code) | 自ら作業を行うターミナル上の AI エージェント | 繰り返しの多いデータ整理や図表の作成を、ワンクリックで再実行できるワークフローにしたいとき | 有料 |
 | [Perplexity](https://www.perplexity.ai/) | すべての文に出典が付く AI 検索 | 未知の概念をすばやく理解したく、しかも出典を確認できる必要があるとき | 無料＋有料 |
 
-各項目の制限事項と注意点は、[研究者基地リソースライブラリ](https://researcher.tw/resources/#stage-ai-assistants)（中国語・繁体字）をご覧ください。
+各項目の制限事項と注意点は、[研究者基地リソースライブラリ](https://researcher.tw/ja/resources/#stage-ai-assistants)をご覧ください。

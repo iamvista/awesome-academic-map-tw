@@ -2,7 +2,7 @@
 
 # Stage 08 · Presenting and the Oral Defense: Speak Clearly, Handle Questions
 
-> This is an English translation of the [Traditional Chinese original](../../stages/08-present-and-defense.md). The map was written for graduate students and researchers in Taiwan; most linked articles, free courses, tools and handbooks are in Traditional Chinese.
+> This is an English translation of the [Traditional Chinese original](../../stages/08-present-and-defense.md). The map was written for graduate students and researchers in Taiwan; Researcher Base links go to its English pages where they exist; links marked *(in Chinese)*, such as the free courses and handbooks, lead to Traditional Chinese content.
 
 > **What this stage solves**: Preparing for weekly progress reports, conference talks and the degree oral defense so that the discussion lands on things worth discussing.
 >
@@ -12,61 +12,61 @@
 
 ## You might be stuck here
 
-From the [Thesis Stuck-Point Map](https://researcher.tw/thesis-map/) (論文卡關地圖) on Researcher Base *(in Chinese)*. Every item comes with a first step you can take today that needs no paid resources.
+From the [Thesis Stuck-Point Map](https://researcher.tw/en/thesis-map/) (論文卡關地圖) on Researcher Base. Every item comes with a first step you can take today that needs no paid resources.
 
 ### "All the discussion time in my progress report goes to answering 'What are the units on this y-axis?'"
 
 - **What's really going on**: The figure is missing information the audience needs, such as units, sample size, or what the error bars represent, so questions naturally land there.
 - **One step for today**: Show each figure for 10 seconds to someone who is not involved in the research and ask them to state its conclusion in one sentence. Whatever they cannot say is what you need to add.
-- [See the full explanation in the Stuck-Point Map](https://researcher.tw/thesis-map/#axis-question) *(in Chinese)*
+- [See the full explanation in the Stuck-Point Map](https://researcher.tw/en/thesis-map/#axis-question)
 
 ### "My slides are full of text, and I still can't get to the point."
 
 - **What's really going on**: The titles name only a topic, such as "Results," and do not state a conclusion.
 - **One step for today**: Rewrite every slide title as a complete conclusion sentence. You are done only when someone could follow the whole deck from the titles alone.
-- [See the full explanation in the Stuck-Point Map](https://researcher.tw/thesis-map/#wordy-slides) *(in Chinese)*
+- [See the full explanation in the Stuck-Point Map](https://researcher.tw/en/thesis-map/#wordy-slides)
 
 ### "I'm behind schedule and don't know how to tell my advisor."
 
 - **What's really going on**: You say only that you are still working on it, without saying which step you are stuck on or what you need your advisor to do.
 - **One step for today**: Write three sentences: what you originally planned to do, which dataset or step you are actually stuck on, and what you need your advisor to decide or provide.
-- [See the full explanation in the Stuck-Point Map](https://researcher.tw/thesis-map/#behind-schedule) *(in Chinese)*
+- [See the full explanation in the Stuck-Point Map](https://researcher.tw/en/thesis-map/#behind-schedule)
 
 ### "I know the answers, but when the committee asks, I ramble."
 
 - **What's really going on**: Knowing an answer and being able to say it are two different things, and the second takes practicing aloud.
 - **One step for today**: Pick the three questions you most dread, answer each aloud without notes, and record yourself. When you play it back, check just one thing: does the first sentence answer the question directly?
-- [See the full explanation in the Stuck-Point Map](https://researcher.tw/thesis-map/#know-but-cant-say) *(in Chinese)*
+- [See the full explanation in the Stuck-Point Map](https://researcher.tw/en/thesis-map/#know-but-cant-say)
 
 ### "I don't know what the committee will ask."
 
 - **What's really going on**: You read the thesis only from your own point of view and have not put yourself in the committee's seat.
 - **One step for today**: Write one sentence each for your research question, method, main findings and limitations, and ask of each sentence: why this, and not something else?
-- [See the full explanation in the Stuck-Point Map](https://researcher.tw/thesis-map/#predict-questions) *(in Chinese)*
+- [See the full explanation in the Stuck-Point Map](https://researcher.tw/en/thesis-map/#predict-questions)
 
 ### "When I'm pressed on something I can't answer, my mind goes completely blank."
 
 - **What's really going on**: You have not thought in advance about how to respond when you do not know.
 - **One step for today**: Practice two moves first: when you do not follow a question, confirm what is being asked; when you do not know, separate what the study did not do from what the data allow you to infer.
-- [See the full explanation in the Stuck-Point Map](https://researcher.tw/thesis-map/#follow-up-panic) *(in Chinese)*
+- [See the full explanation in the Stuck-Point Map](https://researcher.tw/en/thesis-map/#follow-up-panic)
 
 ### "My defense talk is twenty minutes and I can't fit everything in."
 
 - **What's really going on**: You arrange the talk from the first slide forward, and by the time you reach the conclusion there is no time left.
 - **One step for today**: Decide first how many minutes the conclusion gets, then allocate time backward from there. Move the methodological details to backup slides and bring them up only if asked.
-- [See the full explanation in the Stuck-Point Map](https://researcher.tw/thesis-map/#defense-time) *(in Chinese)*
+- [See the full explanation in the Stuck-Point Map](https://researcher.tw/en/thesis-map/#defense-time)
 
 ## Read first (all free)
 
-- 📄 [Ten Minutes for a Progress Report](https://researcher.tw/articles/progress-report-clarity/) *(in Chinese)*
-- 📄 [A Conference Talk Is Not a Smaller Version of the Defense](https://researcher.tw/articles/conference-talk-mindset/) *(in Chinese)*
-- 📄 [How to Make a 12-Minute Conference Presentation](https://researcher.tw/articles/conference-talk-slide-craft/) *(in Chinese)*
-- 📄 [The 15 Minutes on Stage, and What Comes After](https://researcher.tw/articles/conference-talk-delivery/) *(in Chinese)*
-- 📄 [Are the Words on Your Slides Piling Up?](https://researcher.tw/articles/slide-text-and-backup-slides/) *(in Chinese)*
-- 📄 [Preparing for the Thesis Defense](https://researcher.tw/articles/thesis-defense-prep/) *(in Chinese)*
-- 📄 [How Do You Check Your Thesis Format? A Free Thesis Format Checker That Compares Your File with Your University's Rules, Right in Your Browser](https://researcher.tw/articles/thesis-format-check-guide/) *(in Chinese)*
-- 📄 [How Do You Read and Fix Thesis Format Rules? A Free 200-Slide Deck, from Understanding Your University's Rules to Checking Your Own Thesis](https://researcher.tw/articles/thesis-format-guide/) *(in Chinese)*
-- 📄 [A Lifesaver for Researchers' Academic Posters](https://researcher.tw/articles/paper-academic-poster-skill/) *(in Chinese)*
+- 📄 [Ten Minutes for a Progress Report](https://researcher.tw/en/articles/progress-report-clarity/)
+- 📄 [A Conference Talk Is Not a Smaller Version of the Defense](https://researcher.tw/en/articles/conference-talk-mindset/)
+- 📄 [How to Make a 12-Minute Conference Presentation](https://researcher.tw/en/articles/conference-talk-slide-craft/)
+- 📄 [The 15 Minutes on Stage, and What Comes After](https://researcher.tw/en/articles/conference-talk-delivery/)
+- 📄 [Are the Words on Your Slides Piling Up?](https://researcher.tw/en/articles/slide-text-and-backup-slides/)
+- 📄 [Preparing for the Thesis Defense](https://researcher.tw/en/articles/thesis-defense-prep/)
+- 📄 [How Do You Check Your Thesis Format? A Free Thesis Format Checker That Compares Your File with Your University's Rules, Right in Your Browser](https://researcher.tw/en/articles/thesis-format-check-guide/)
+- 📄 [How Do You Read and Fix Thesis Format Rules? A Free 200-Slide Deck, from Understanding Your University's Rules to Checking Your Own Thesis](https://researcher.tw/en/articles/thesis-format-guide/)
+- 📄 [A Lifesaver for Researchers' Academic Posters](https://researcher.tw/en/articles/paper-academic-poster-skill/)
 - 🖥️ Teaching slides: [Thesis Format Check: From Understanding the Rules to Checking Your Own Thesis](https://deck.researcher.tw/decks/thesis-format-guide/) *(in Chinese)*
 
 ## Tools you can use

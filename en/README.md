@@ -2,11 +2,11 @@
 
 # Taiwan Academic Research Resource Map
 
-> This is an English translation of the [Traditional Chinese original](../README.md). The map was written for graduate students and researchers in Taiwan; most linked articles, free courses, tools and handbooks are in Traditional Chinese.
+> This is an English translation of the [Traditional Chinese original](../README.md). The map was written for graduate students and researchers in Taiwan; Researcher Base links go to its English pages where they exist; links marked *(in Chinese)*, such as the free courses and handbooks, lead to Traditional Chinese content.
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](../LICENSE)
 [![Language: English](https://img.shields.io/badge/language-English-blue.svg)](README.md)
-[![Online version: Researcher Base](https://img.shields.io/badge/online_version-researcher.tw-1f3a5f.svg)](https://researcher.tw/)
+[![Online version: Researcher Base](https://img.shields.io/badge/online_version-researcher.tw-1f3a5f.svg)](https://researcher.tw/en/)
 
 <!-- BEGIN:lang -->
 [繁體中文](../README.md)｜[简体中文](../zh-CN/README.md)｜**English**｜[日本語](../ja/README.md)
@@ -57,7 +57,7 @@ The academic community has three red lines: **fabricating or falsifying data, pu
 - **[PhD students](roles/phd.md)**: The value of the research question, aligning method with data, submission and responding to reviewers.
 - **[Faculty and researchers](roles/faculty.md)**: Research tasks you can delegate to an AI agent, disclosure norms, and boundaries when supervising students.
 
-**No idea where to begin?** Spend twenty minutes on the first free course, *[Draw the Line](https://share.minicoursegenerator.com/ai-38378725)* (分得清), then open the [Thesis Stuck-Point Map](https://researcher.tw/thesis-map/) and find the sentence that matches what is on your mind right now. *(in Chinese)*
+**No idea where to begin?** Spend twenty minutes on the first free course, *[Draw the Line](https://share.minicoursegenerator.com/ai-38378725)* (分得清) *(in Chinese)*, then open the [Thesis Stuck-Point Map](https://researcher.tw/en/thesis-map/) and find the sentence that matches what is on your mind right now.
 
 ---
 
@@ -83,13 +83,13 @@ Every stage has the same structure: **What this stage solves → You might be st
 ## All Resources at a Glance
 
 - 🧰 **[Academic Research Tool Directory](RESOURCES.md)**: Tools grouped into eight categories by research workflow (this is a tool classification and differs from the ten-stage route above), each with what it does, when to use it, and its price.
-- 🏠 **Free tools made by Researcher Base**: [Research Question Scaffold (研究提問鷹架), Literature Review Matrix (文獻回顧矩陣), Summary-Chain Detector (摘要串燒偵測), AI Use Disclosure + Ethics Self-Check (AI 使用揭露＋倫理自檢) and more](https://researcher.tw/tools/) (in Chinese). They run in the browser, with no sign-up.
+- 🏠 **Free tools made by Researcher Base**: [Research Question Scaffold (研究提問鷹架), Literature Review Matrix (文獻回顧矩陣), Summary-Chain Detector (摘要串燒偵測), AI Use Disclosure + Ethics Self-Check (AI 使用揭露＋倫理自檢) and more](https://researcher.tw/en/tools/). They run in the browser, with no sign-up.
 - 🗓️ **[CFP Calendar](https://researcher.tw/cfp/)** (徵稿曆, in Chinese): Calls for papers from conferences and journals in Taiwan, in three groups: conferences, journal special issues, and journals that accept submissions year-round. Filter by discipline and keyword. Free, with no sign-up.
-- 📄 **[How to Use the CFP Calendar to Choose Where to Submit](https://researcher.tw/articles/cfp-calendar-guide/)** (in Chinese): Step-by-step guidance, from deciding between a conference and a journal to comparing deadlines, fees and eligibility.
-- 🎓 **[Six free online courses](https://researcher.tw/free/)** (in Chinese): *Draw the Line* (分得清), *Read with Understanding* (讀得懂), *Hold Your Ground in Writing* (寫得住), *Ask Precisely* (問得準), *Get It Done* (做得動), *Get Accepted* (投得中). No account needed.
-- 🗺️ **[Thesis Stuck-Point Map](https://researcher.tw/thesis-map/)** (in Chinese): The entry points are sentences graduate students actually say when they are stuck, and each comes with a first step you can take today.
-- 🧭 **[Interactive learning modules](https://researcher.tw/learn/)** (in Chinese): An eight-stage interactive journey you can finish on a phone.
-- 📚 **[Research Guides](https://researcher.tw/guides/)** and **[Book Recommendations](https://researcher.tw/books/)** (in Chinese): Q&A on eight topics and categorized reading lists.
+- 📄 **[How to Use the CFP Calendar to Choose Where to Submit](https://researcher.tw/en/articles/cfp-calendar-guide/)**: Step-by-step guidance, from deciding between a conference and a journal to comparing deadlines, fees and eligibility.
+- 🎓 **[Six free online courses](https://researcher.tw/en/free/)**: *Draw the Line* (分得清), *Read with Understanding* (讀得懂), *Hold Your Ground in Writing* (寫得住), *Ask Precisely* (問得準), *Get It Done* (做得動), *Get Accepted* (投得中). No account needed.
+- 🗺️ **[Thesis Stuck-Point Map](https://researcher.tw/en/thesis-map/)**: The entry points are sentences graduate students actually say when they are stuck, and each comes with a first step you can take today.
+- 🧭 **[Interactive learning modules](https://researcher.tw/en/learn/)**: An eight-stage interactive journey you can finish on a phone.
+- 📚 **[Research Guides](https://researcher.tw/en/guides/)** and **[Book Recommendations](https://researcher.tw/en/books/)**: Q&A on eight topics and categorized reading lists.
 - 🖥️ **[Teaching Slide Library](https://deck.researcher.tw/)** (in Chinese): Public teaching slides actually used in lectures at universities and research institutions.
 - 📖 **[Extension: Researcher Handbooks and Courses](HANDBOOKS.md)** (by the maintainer, paid): Eight Researcher Handbooks and an in-person workshop.
 
@@ -103,7 +103,7 @@ The easiest way to contribute: [open an issue](https://github.com/iamvista/aweso
 
 ## About This Map
 
-Maintained by Vista Cheng, the site owner of Researcher Base ([researcher.tw](https://researcher.tw/)). Researcher Base grew out of the Facebook group [博碩士生練功團](https://www.facebook.com/groups/thesisdojo) ("Thesis Dojo"). This map takes the methods and resources published on the site and packages them in a form you can fork and take with you.
+Maintained by Vista Cheng, the site owner of Researcher Base ([researcher.tw](https://researcher.tw/en/)). Researcher Base grew out of the Facebook group [博碩士生練功團](https://www.facebook.com/groups/thesisdojo) ("Thesis Dojo"). This map takes the methods and resources published on the site and packages them in a form you can fork and take with you.
 
 > A researcher is not a lone star. Here you can see the whole sky.
 

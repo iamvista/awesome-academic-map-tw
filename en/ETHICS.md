@@ -2,9 +2,9 @@
 
 # Where AI Belongs in Research
 
-> This is an English translation of the [Traditional Chinese original](../ETHICS.md). The map was written for graduate students and researchers in Taiwan; most linked articles, free courses, tools and handbooks are in Traditional Chinese.
+> This is an English translation of the [Traditional Chinese original](../ETHICS.md). The map was written for graduate students and researchers in Taiwan; Researcher Base links go to its English pages where they exist; links marked *(in Chinese)*, such as the free courses and handbooks, lead to Traditional Chinese content.
 
-This page is the foundation of the whole map. The "AI red lines" at the end of every stage extend from here. The content is compiled from the Researcher Base free course [*Draw the Line*](https://share.minicoursegenerator.com/ai-38378725) (分得清), Researcher Base's [editorial and corrections policy](https://researcher.tw/editorial-policy/), and the article [How Graduate Students Can Use AI Without Crossing the Line](https://researcher.tw/articles/grad-students-use-ai/) (研究生該怎麼用 AI 才不踩線). *(in Chinese)*
+This page is the foundation of the whole map. The "AI red lines" at the end of every stage extend from here. The content is compiled from the Researcher Base free course [*Draw the Line*](https://share.minicoursegenerator.com/ai-38378725) (分得清) *(in Chinese)*, Researcher Base's [editorial and corrections policy](https://researcher.tw/en/editorial-policy/), and the article [How Graduate Students Can Use AI Without Crossing the Line](https://researcher.tw/en/articles/grad-students-use-ai/) (研究生該怎麼用 AI 才不踩線).
 
 ## The Minimum Consensus
 
@@ -45,8 +45,8 @@ A disclosure is not a confession. It explains what you used and where, so that o
 
 Write it truthfully, without playing it down or rewording it to gloss over anything. Rules differ between journals and schools, so always read the original rules of the target venue before you submit.
 
-- Free tool: [AI Use Disclosure + Ethics Self-Check](https://researcher.tw/tools/ai-disclosure/) *(in Chinese)*
-- A roundup of Taiwanese journal rules: [AI Policies of 26 Taiwanese Humanities and Social Science Journals at a Glance](https://researcher.tw/articles/taiwan-journals-ai-policy/) *(in Chinese)*
+- Free tool: [AI Use Disclosure + Ethics Self-Check](https://researcher.tw/en/tools/ai-disclosure/)
+- A roundup of Taiwanese journal rules: [AI Policies of 26 Taiwanese Humanities and Social Science Journals at a Glance](https://researcher.tw/en/articles/taiwan-journals-ai-policy/)
 
 ## Data and Privacy
 
@@ -56,11 +56,9 @@ Write it truthfully, without playing it down or rewording it to gloss over anyth
 
 ## Further Reading
 
-All in Chinese:
-
-- [The P in PhD Is Not for Prompt](https://researcher.tw/articles/phd-not-prompt/) (博士的 P 不是 prompt): three criteria for what can and cannot be outsourced
-- [Seven Checks Before Graduate Students Use AI for Research](https://researcher.tw/articles/ai-research-seven-checks/) (研究生用 AI 做研究前先過七道檢查)
-- [The Gemini Share Link in a Thesis Footnote](https://researcher.tw/articles/dont-copy-ai-citations/) (論文腳註裡的 Gemini 分享連結)
-- [Using AI Is Nothing to Be Ashamed Of; Hiding It Is the Risk](https://researcher.tw/articles/ai-disclosure-ethics/) (用了 AI 不可恥，藏起來才有風險)
+- [The P in PhD Is Not for Prompt](https://researcher.tw/en/articles/phd-not-prompt/) (博士的 P 不是 prompt): three criteria for what can and cannot be outsourced
+- [Seven Checks Before Graduate Students Use AI for Research](https://researcher.tw/en/articles/ai-research-seven-checks/) (研究生用 AI 做研究前先過七道檢查)
+- [The Gemini Share Link in a Thesis Footnote](https://researcher.tw/en/articles/dont-copy-ai-citations/) (論文腳註裡的 Gemini 分享連結)
+- [Using AI Is Nothing to Be Ashamed Of; Hiding It Is the Risk](https://researcher.tw/en/articles/ai-disclosure-ethics/) (用了 AI 不可恥，藏起來才有風險)
 
 [← Back to the overview](README.md)

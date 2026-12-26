@@ -2,7 +2,7 @@
 
 # ステージ 09｜投稿・開示・査読への回答
 
-> 本ページは[繁体字中国語の原文](../../stages/09-submission.md)の日本語訳です。このマップは台湾の大学院生と研究者向けに作られており、リンク先の記事・無料講座・ツール・ハンドブックの多くは繁体字中国語です。
+> 本ページは[繁体字中国語の原文](../../stages/09-submission.md)の日本語訳です。このマップは台湾の大学院生と研究者向けに作られており、研究者基地へのリンクは日本語版があるページでは日本語版につながり、無料講座やハンドブックなど（中国語・繁体字）と記したリンク先は繁体字中国語です。
 
 > **このステージで解決すること**：適切な学術誌を選び、AI の利用を事実のとおりに開示し、査読コメントを受け取った後は筋道を立てて修正・回答し、不採択になったときは別の学術誌に投稿し直します。
 >
@@ -12,30 +12,30 @@
 
 ## ここでつまずいていませんか
 
-研究者基地の[論文つまずきマップ](https://researcher.tw/thesis-map/)（中国語・繁体字）からの抜粋です。どの項目にも、有料の資源を一切使わず、今日からできる最初の一歩があります。
+研究者基地の[論文つまずきマップ](https://researcher.tw/ja/thesis-map/)からの抜粋です。どの項目にも、有料の資源を一切使わず、今日からできる最初の一歩があります。
 
 ### 「査読コメントを受け取ったが、どれから直せばいいかわからない」
 
 - **本当の問題**：すべてのコメントが混ざっていて、軽重の区別がつけられません。
 - **今日の最初の一歩**：コメントを一つずつ、「原稿を修正する」「説明を補う」「同意しないので理由を述べて回答する」の 3 種類に分け、そのうえで順番を決めます。
-- [つまずきマップで詳しい説明を見る](https://researcher.tw/thesis-map/#reviewer-comments)（中国語・繁体字）
+- [つまずきマップで詳しい説明を見る](https://researcher.tw/ja/thesis-map/#reviewer-comments)
 
 ### 「論文で AI を使ったが、開示文をどう書けばいいかわからない」
 
 - **本当の問題**：人づてに聞いた規定をもとにしていて、大学や学術誌の規定の原文を読んでいません。
 - **今日の最初の一歩**：自分の大学または投稿先の学術誌の、AI の利用に関する規定の原文を探し、開示が求められている項目を書き出します。
-- [つまずきマップで詳しい説明を見る](https://researcher.tw/thesis-map/#ai-disclosure)（中国語・繁体字）
+- [つまずきマップで詳しい説明を見る](https://researcher.tw/ja/thesis-map/#ai-disclosure)
 
 ## まず読む（すべて無料）
 
-- 📄 [初めて投稿する大学院生へ](https://researcher.tw/articles/first-submission-playbook/)（中国語・繁体字）
-- 📄 [学術誌の選び方から、自分の学術的な運命を握るまで](https://researcher.tw/articles/journal-selection-strategy/)（中国語・繁体字）
-- 📄 [大学院生が学術誌への投稿を練習する方法：まず載せる、次に安定させる、最後にトップを狙う](https://researcher.tw/articles/journal-submission-practice/)（中国語・繁体字）
-- 📄 [論文を書き終えたら、どこに投稿する？ 「論文募集カレンダー」を開いて、台湾の学会と学術誌の締切・費用・投稿資格を並べて比べよう](https://researcher.tw/articles/cfp-calendar-guide/)（中国語・繁体字）
-- 📄 [大学院生のためのプレプリント入門：SSRN と arXiv はどう選び、どう投稿し、何に気をつける？](https://researcher.tw/articles/ssrn-arxiv-preprint-guide/)（中国語・繁体字）
-- 📄 [投稿が不採択になるのは日常](https://researcher.tw/articles/journal-rejection-resilience/)（中国語・繁体字）
-- 📄 [台湾の人文・社会科学系学術誌 26 誌の AI 規定一覧](https://researcher.tw/articles/taiwan-journals-ai-policy/)（中国語・繁体字）
-- 📄 [AI を使ったことは恥ではない。隠すことにこそリスクがある](https://researcher.tw/articles/ai-disclosure-ethics/)（中国語・繁体字）
+- 📄 [初めて投稿する大学院生へ](https://researcher.tw/ja/articles/first-submission-playbook/)
+- 📄 [学術誌の選び方から、自分の学術的な運命を握るまで](https://researcher.tw/ja/articles/journal-selection-strategy/)
+- 📄 [大学院生が学術誌への投稿を練習する方法：まず載せる、次に安定させる、最後にトップを狙う](https://researcher.tw/ja/articles/journal-submission-practice/)
+- 📄 [論文を書き終えたら、どこに投稿する？ 「論文募集カレンダー」を開いて、台湾の学会と学術誌の締切・費用・投稿資格を並べて比べよう](https://researcher.tw/ja/articles/cfp-calendar-guide/)
+- 📄 [大学院生のためのプレプリント入門：SSRN と arXiv はどう選び、どう投稿し、何に気をつける？](https://researcher.tw/ja/articles/ssrn-arxiv-preprint-guide/)
+- 📄 [投稿が不採択になるのは日常](https://researcher.tw/ja/articles/journal-rejection-resilience/)
+- 📄 [台湾の人文・社会科学系学術誌 26 誌の AI 規定一覧](https://researcher.tw/ja/articles/taiwan-journals-ai-policy/)
+- 📄 [AI を使ったことは恥ではない。隠すことにこそリスクがある](https://researcher.tw/ja/articles/ai-disclosure-ethics/)
 - 🎓 無料オンライン講座〈採択される〉（投得中）（全 4 章・8 ユニット）：[受講する](https://share.minicoursegenerator.com/-34447573)。投稿は、送ったあとで運命を待つことではありません。学術誌はインパクトファクターではなく適合性で選ぶこと、投稿前に自分で一度不採択の判定を下してみること、コメントへの回答では結論に影響するコメントから先に扱うことを学びます。（中国語・繁体字）
 - 🎓 無料オンライン講座〈見分ける〉（分得清）（全 3 章・12 ユニット）：[受講する](https://share.minicoursegenerator.com/ai-38378725)。副操縦士と代筆の境界線はどこに引くのか、学術界の 3 つのレッドライン、AI 利用の開示をどう書くかを扱います。6 問の場面判断のインタラクティブ課題があり、回答するとその場で判断の理由を確認できます。（中国語・繁体字）
 - 🖥️ 授業スライド：[初めて投稿する大学院生へ](https://deck.researcher.tw/decks/first-submission-playbook/)（中国語・繁体字）
@@ -46,13 +46,13 @@
 
 ブラウザ上で動作し、登録は不要です。（作者制作）
 
-- 🏠 [AI 利用開示＋倫理セルフチェック（AI 使用揭露＋倫理自檢）](https://researcher.tw/tools/ai-disclosure/)：実際の用途に沿って開示文を下書きします。AI で何をしたかにチェックを入れると、中国語と英語の開示文の下書きが出力され、続けて 6 つの倫理上の警告サインをセルフチェックできます。送信前に、投稿先の規定の原文と照らし合わせて、一文ずつ修正してください。（中国語・繁体字）
+- 🏠 [AI 利用開示＋倫理セルフチェック（AI 使用揭露＋倫理自檢）](https://researcher.tw/ja/tools/ai-disclosure/)：実際の用途に沿って開示文を下書きします。AI で何をしたかにチェックを入れると、中国語と英語の開示文の下書きが出力され、続けて 6 つの倫理上の警告サインをセルフチェックできます。送信前に、投稿先の規定の原文と照らし合わせて、一文ずつ修正してください。
 
 ### 外部ツール：投稿と口頭試問（18 件）
 
 適切な学術誌を選び、落とし穴を避け、形式面の要件を満たします。この部分で不採択になる場合、多くは研究が悪いのではなく、準備が終わっていないことが原因です。
 
-無料・オープンソース・中国語対応で絞り込めるオンライン版：[研究者基地リソースライブラリ](https://researcher.tw/resources/#stage-submission-and-defense)（中国語・繁体字）
+無料・オープンソース・中国語対応で絞り込めるオンライン版：[研究者基地リソースライブラリ](https://researcher.tw/ja/resources/#stage-submission-and-defense)
 
 #### [SCImago Journal Rank](https://www.scimagojr.com/)
 
@@ -60,7 +60,7 @@
 - **使いどころ**：投稿先の学術誌が、自分の分野で Q1〜Q4 のどの四分位に入るかを確認したいとき
 - **料金**：無料
 - **注意点**：Scopus のデータをもとに計算された学術誌ランキングで、分野別の Q1 から Q4 の四分位と、過去の推移を調べられ、すべて無料です。大学が JCR を契約していない場合、最も実用的な代替の情報源です。
-- **研究者基地の関連記事**：[関連記事](https://researcher.tw/articles/journal-selection-strategy/)（中国語・繁体字）
+- **研究者基地の関連記事**：[関連記事](https://researcher.tw/ja/articles/journal-selection-strategy/)
 
 #### [Master Journal List](https://mjl.clarivate.com/)
 
@@ -68,7 +68,7 @@
 - **使いどころ**：ある学術誌を勧められ、本当に SSCI 収録誌なのかを確かめたいとき
 - **料金**：無料
 - **注意点**：Clarivate 公式の収録リストで、学術誌が Web of Science Core Collection に収録されているかどうかを判断する、信頼できる情報源です。SSCI 収録を名乗る怪しい学術誌に出会ったら、まずここで確認してください。
-- **研究者基地の関連記事**：[関連記事](https://researcher.tw/articles/journal-selection-strategy/)（中国語・繁体字）
+- **研究者基地の関連記事**：[関連記事](https://researcher.tw/ja/articles/journal-selection-strategy/)
 
 #### [DOAJ](https://doaj.org/)
 
@@ -90,7 +90,7 @@
 - **使いどころ**：原稿は書き終えたが、どの学術誌に投稿するかまだ決めていないとき
 - **料金**：無料
 - **注意点**：タイトルと抄録を貼り付けると、主題が合う Elsevier の学術誌を照合し、査読にかかる期間と採択率を添えて示します。範囲が 1 つの出版社に限られるため、他のツールと照らし合わせて参考にするのがよいでしょう。
-- **研究者基地の関連記事**：[関連記事](https://researcher.tw/articles/journal-selection-strategy/)（中国語・繁体字）
+- **研究者基地の関連記事**：[関連記事](https://researcher.tw/ja/articles/journal-selection-strategy/)
 
 #### [Turnitin](https://www.turnitin.com/)
 
@@ -106,13 +106,13 @@
 - **料金**：無料
 - **注意点**：無料で取得できる研究者識別子で、同姓同名や、中国語の氏名のローマ字表記の不統一による、業績の帰属の混乱を解消します。投稿システムが必須項目にしているケースが増えています。
 
-#### 🏠 [AI 利用開示＋倫理セルフチェック（AI 使用揭露＋倫理自檢）](https://researcher.tw/tools/ai-disclosure/)（作者制作、中国語・繁体字）
+#### 🏠 [AI 利用開示＋倫理セルフチェック（AI 使用揭露＋倫理自檢）](https://researcher.tw/ja/tools/ai-disclosure/)（作者制作）
 
 - **できること**：実際の AI の用途に沿って開示文を下書きする
 - **使いどころ**：投稿システムに「AI の利用状況を説明してください」という欄が現れ、どう書けばよいかわからないとき
 - **料金**：無料｜作者制作ツール、中国語 UI
 - **注意点**：AI を実際に使った工程に沿って開示文を下書きし、6 つの倫理上の警告サインのセルフチェックリストを添えます。下書きは、投稿先の規定の原文と照らし合わせ、一文ずつ修正してから提出してください。AI を使ったことは恥ではなく、隠すことにこそリスクがあります。
-- **研究者基地の関連記事**：[関連記事](https://researcher.tw/articles/ai-disclosure-ethics/)（中国語・繁体字）
+- **研究者基地の関連記事**：[関連記事](https://researcher.tw/ja/articles/ai-disclosure-ethics/)
 
 #### [Stanford Agentic Reviewer](https://paperreview.ai/)
 
@@ -148,7 +148,7 @@
 - **使いどころ**：後輩に投稿の練習をさせるとき、または授業で投稿実務を教えるときに、そのまま使える教材が必要なとき
 - **料金**：無料｜中国語インターフェース
 - **注意点**：研究者基地が制作した 100 枚の授業スライドで、「まず載せる、次に安定させる、最後にトップを狙う」という 3 段階の投稿戦略を 1 枚ずつ図にしています。投稿先の選び方やカバーレターの書き方から、リジェクト後の次の一手までを扱い、パスワードなしで公開閲覧できます。指導教員や先輩がワークショップや授業でそのまま投影でき、元の記事と合わせて独習にも使えます。
-- **研究者基地の関連記事**：[関連記事](https://researcher.tw/articles/journal-submission-practice/)（中国語・繁体字）
+- **研究者基地の関連記事**：[関連記事](https://researcher.tw/ja/articles/journal-submission-practice/)
 
 #### 🏠 [論文書式チェッカー（論文格式健檢）](https://researcher.tw/tools/thesis-format-check/)（作者制作、中国語・繁体字）
 
@@ -156,7 +156,7 @@
 - **使いどころ**：論文がほぼ書き上がり、学科や図書館に提出する前に書式の問題を見つけておきたいとき
 - **料金**：無料｜作者制作ツール、中国語 UI
 - **注意点**：大学を選んで .docx を開くと、余白、フォント、行間、ページ番号、図表番号、参考文献のうち規定と合っていない箇所を、規定の原文と修正手順つきで一覧にします。論文はブラウザ内だけで処理され、アップロードされることはありません。全学規定が見つからない大学については、共通項目のチェックのみを行います。
-- **研究者基地の関連記事**：[関連記事](https://researcher.tw/articles/thesis-defense-prep/)（中国語・繁体字）
+- **研究者基地の関連記事**：[関連記事](https://researcher.tw/ja/articles/thesis-defense-prep/)
 
 #### 🏠 [大学別の論文書式規定（各校論文格式規定）](https://researcher.tw/thesis-format/)（作者制作、中国語・繁体字）
 
@@ -171,7 +171,7 @@
 - **使いどころ**：口頭試問に合格したものの、この先の手続きが多く、どれから手をつければよいか分からないとき
 - **料金**：無料｜作者制作ツール、中国語 UI
 - **注意点**：修正、書式の確認、アップロード、印刷、紙の論文の提出、離校手続きを 7 日間に割り振り、毎日チェックできる項目と、学科に確認すべき質問を並べています。Word と PDF の 2 形式があります。メールアドレスを入力し、確認メールで確認を済ませると送られてきます。その後に届くメールは最大 3 通で、最後の 1 通では有料のハンドブックを紹介します。7 日間はあくまで日程の例で、実際の期限は大学の告知に従ってください。
-- **研究者基地の関連記事**：[関連記事](https://researcher.tw/articles/thesis-defense-prep/)（中国語・繁体字）
+- **研究者基地の関連記事**：[関連記事](https://researcher.tw/ja/articles/thesis-defense-prep/)
 
 #### 🏠 [論文書式チェック授業スライド（論文格式健檢教學簡報）](https://deck.researcher.tw/decks/thesis-format-guide/)（作者制作、中国語・繁体字）
 
@@ -179,7 +179,7 @@
 - **使いどころ**：レイアウトを始めるとき、または論文のアップロードを準備するときに、規定の読み方と差し戻されやすい点を先に知っておきたいとき
 - **料金**：無料｜作者制作ツール、中国語 UI
 - **注意点**：研究者基地が制作した 200 枚の授業スライドです。規定の探し方、レイアウトとページ番号の設定、台湾の 12 大学の書式比較、電子ファイルのアップロード、論文書式チェッカーの使い方までを扱い、登録なしで公開閲覧できます。内容は 2026 年 12 月 22 日に再確認した規定に基づきます。最終稿にする前に、必ず大学と学科の最新の告知を確認してください。
-- **研究者基地の関連記事**：[関連記事](https://researcher.tw/articles/thesis-format-guide/)（中国語・繁体字）
+- **研究者基地の関連記事**：[関連記事](https://researcher.tw/ja/articles/thesis-format-guide/)
 
 #### 🏠 [論文募集カレンダー（徵稿曆）](https://researcher.tw/cfp/)（作者制作、中国語・繁体字）
 
@@ -187,7 +187,7 @@
 - **使いどころ**：原稿が手元にあり、投稿先の候補の締切、費用、投稿資格を比べたいとき
 - **料金**：無料｜作者制作ツール、中国語 UI
 - **注意点**：学会、学術誌の特集号、通年で投稿を受け付ける学術誌の 3 種類に分かれ、分野とキーワードで絞り込めます。登録は不要です。現在は台湾の募集だけを扱っています。公式ページに記載のない項目は「未公布」（未公表）と表示しており、無料や資格不問という意味ではありません。日程は延長や変更の可能性があるため、投稿前に必ず公式の告知を確認してください。
-- **研究者基地の関連記事**：[関連記事](https://researcher.tw/articles/cfp-calendar-guide/)（中国語・繁体字）
+- **研究者基地の関連記事**：[関連記事](https://researcher.tw/ja/articles/cfp-calendar-guide/)
 
 ## AI のレッドライン
 

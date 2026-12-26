@@ -2,7 +2,7 @@
 
 # ステージ 03｜文献を読む・メモを取る：理解し、記憶し、取り出す
 
-> 本ページは[繁体字中国語の原文](../../stages/03-read-and-note.md)の日本語訳です。このマップは台湾の大学院生と研究者向けに作られており、リンク先の記事・無料講座・ツール・ハンドブックの多くは繁体字中国語です。
+> 本ページは[繁体字中国語の原文](../../stages/03-read-and-note.md)の日本語訳です。このマップは台湾の大学院生と研究者向けに作られており、研究者基地へのリンクは日本語版があるページでは日本語版につながり、無料講座やハンドブックなど（中国語・繁体字）と記したリンク先は繁体字中国語です。
 
 > **このステージで解決すること**：どの論文をどう読むかを決め、読んだ内容を、後で見つけ出せるメモとして残します。
 >
@@ -12,33 +12,33 @@
 
 ## ここでつまずいていませんか
 
-研究者基地の[論文つまずきマップ](https://researcher.tw/thesis-map/)（中国語・繁体字）からの抜粋です。どの項目にも、有料の資源を一切使わず、今日からできる最初の一歩があります。
+研究者基地の[論文つまずきマップ](https://researcher.tw/ja/thesis-map/)からの抜粋です。どの項目にも、有料の資源を一切使わず、今日からできる最初の一歩があります。
 
 ### 「PDF をたくさんダウンロードしたものの、どれから読めばいいか分かりません。」
 
 - **本当の問題**：選別の基準がなく、どの論文も頭から読み始めています。
 - **今日の最初の一歩**：1 本につき要旨だけを読み、自分の研究課題のどの部分に答えているかを横に書きます。書けないものは、いったん脇に置きます。
-- [つまずきマップで詳しい説明を見る](https://researcher.tw/thesis-map/#too-many-pdfs)（中国語・繁体字）
+- [つまずきマップで詳しい説明を見る](https://researcher.tw/ja/thesis-map/#too-many-pdfs)
 
 ### 「読んでも忘れてしまい、引用するときにどの論文のどのページか分かりません。」
 
 - **本当の問題**：メモが原文の位置に結びついていません。
 - **今日の最初の一歩**：今日から、すべてのメモに著者、年、ページ番号を書きます。ページ番号のないメモは、論文には入れません。
-- [つまずきマップで詳しい説明を見る](https://researcher.tw/thesis-map/#forgot-source)（中国語・繁体字）
+- [つまずきマップで詳しい説明を見る](https://researcher.tw/ja/thesis-map/#forgot-source)
 
 ### 「専門外の分野に入ると、方法も用語も分かりません。」
 
 - **本当の問題**：分からない箇所がすべて混ざり合い、何から調べればいいか分からなくなっています。
 - **今日の最初の一歩**：分からない語を、方法・概念・統計の 3 種類に分けます。まず方法に関する語から調べてください。方法が分かれば、その論文の結果が信頼できるかを判断できるからです。
-- [つまずきマップで詳しい説明を見る](https://researcher.tw/thesis-map/#unfamiliar-method)（中国語・繁体字）
+- [つまずきマップで詳しい説明を見る](https://researcher.tw/ja/thesis-map/#unfamiliar-method)
 
 ## まず読む（すべて無料）
 
-- 📄 [文献を読む前に、先に試験問題を書く](https://researcher.tw/articles/exam-first-reading/)（中国語・繁体字）
-- 📄 [大学院生の文献の読み方と、指定文献の発表のしかた](https://researcher.tw/articles/grad-reading-and-weekly-presentation/)（中国語・繁体字）
-- 📄 [Gemini Notebook 学術利用ガイド](https://researcher.tw/articles/gemini-notebook-research-guide/)（中国語・繁体字）
-- 📄 [繰り返し使える学術副操縦士を作る](https://researcher.tw/articles/ai-academic-research-copilot-system/)（中国語・繁体字）
-- 🧭 インタラクティブ学習ユニット：[大学院生の文献の読み方と、指定文献の発表のしかた](https://researcher.tw/learn/grad-reading-and-weekly-presentation/)：1 ページずつ翻訳するのをやめ、著者が誰と論争しているのかをまず読み取る、全 8 ステップ、スマートフォン対応（中国語・繁体字）
+- 📄 [文献を読む前に、先に試験問題を書く](https://researcher.tw/ja/articles/exam-first-reading/)
+- 📄 [大学院生の文献の読み方と、指定文献の発表のしかた](https://researcher.tw/ja/articles/grad-reading-and-weekly-presentation/)
+- 📄 [Gemini Notebook 学術利用ガイド](https://researcher.tw/ja/articles/gemini-notebook-research-guide/)
+- 📄 [繰り返し使える学術副操縦士を作る](https://researcher.tw/ja/articles/ai-academic-research-copilot-system/)
+- 🧭 インタラクティブ学習ユニット：[大学院生の文献の読み方と、指定文献の発表のしかた](https://researcher.tw/ja/learn/grad-reading-and-weekly-presentation/)：1 ページずつ翻訳するのをやめ、著者が誰と論争しているのかをまず読み取る、全 8 ステップ、スマートフォン対応
 - 🎓 無料オンライン講座〈読み解く〉（讀得懂）（全 4 章・12 ユニット）：[受講する](https://share.minicoursegenerator.com/-29231973)。研究ワークフローの 8 つのノードのうち、どれを AI に任せてよく、どれを任せると問題が起きるのかを扱います。4 点要約と文献レビューのマトリクスで、数十本の論文を重ねて、空白が見える 1 枚の表にします。（中国語・繁体字）
 - 🎬 動画：[文献を読む前に、先に試験問題を書く](https://www.youtube.com/watch?v=23pYNt6FQQc)（中国語・繁体字）
 - 🖥️ 授業スライド：[大学院生の文献の読み方と、指定文献の発表のしかた](https://deck.researcher.tw/decks/grad-reading-and-weekly-presentation/)（中国語・繁体字）
@@ -50,14 +50,14 @@
 
 ブラウザ上で動作し、登録は不要です。（作者制作）
 
-- 🏠 [文献レビュー・マトリクス](https://researcher.tw/tools/litmatrix/)（文獻回顧矩陣）：数十本の論文を、比較できる 1 枚の表に並べます。論文ごとに、著者・年、研究課題、方法・サンプル、主な知見、限界・空白を分解し、「論文 × 観点」のマトリクスに自動で配置して、支持・反対・中立の本数をその場で集計します。（中国語・繁体字）
-- 🏠 [アウトプット・ノート作成ツール](https://researcher.tw/tools/output-note/)（輸出筆記器）：読み終えたらすぐ使えるメモが手に入ります。読む目的と本のエッセンスを書き、エッセンスごとに具体的な行動を結びつけて、記入しながらアウトプットへの転換率を確認できます。理論書や方法論の教材を読むときに特に便利です。（中国語・繁体字）
+- 🏠 [文献レビュー・マトリクス](https://researcher.tw/ja/tools/litmatrix/)（文獻回顧矩陣）：数十本の論文を、比較できる 1 枚の表に並べます。論文ごとに、著者・年、研究課題、方法・サンプル、主な知見、限界・空白を分解し、「論文 × 観点」のマトリクスに自動で配置して、支持・反対・中立の本数をその場で集計します。
+- 🏠 [アウトプット・ノート作成ツール](https://researcher.tw/ja/tools/output-note/)（輸出筆記器）：読み終えたらすぐ使えるメモが手に入ります。読む目的と本のエッセンスを書き、エッセンスごとに具体的な行動を結びつけて、記入しながらアウトプットへの転換率を確認できます。理論書や方法論の教材を読むときに特に便利です。
 
 ### 外部ツール：文献を読む・メモを取る（7 件）
 
 論文をダウンロードしただけでは、読んだことにはなりません。ここで扱うのは、どうすれば速く読めて、記憶に残り、後で取り出せるかです。
 
-無料・オープンソース・中国語対応で絞り込めるオンライン版：[研究者基地リソースライブラリ](https://researcher.tw/resources/#stage-read-and-note)（中国語・繁体字）
+無料・オープンソース・中国語対応で絞り込めるオンライン版：[研究者基地リソースライブラリ](https://researcher.tw/ja/resources/#stage-read-and-note)
 
 #### [Gemini Notebook](https://notebook.google.com/)
 
@@ -65,7 +65,7 @@
 - **使いどころ**：手元に 20 本の論文があり、1 週間で読み切ってメモにまとめたいとき
 - **料金**：無料＋有料｜AI 搭載、中国語 UI 対応
 - **注意点**：アップロードした情報源だけを読み、ウェブを勝手に調べないため、すべての回答から原文の該当箇所へ戻れます。要約、タイムライン、スライド、音声ガイドをワンクリックで生成でき、試験対策や精読で最もよく使われるツールです。旧称は NotebookLM で、2026 年 7 月に名称が変わりました。
-- **研究者基地の関連記事**：[関連記事](https://researcher.tw/articles/a-learning-tool-for-doctoral-and/)、[関連記事](https://researcher.tw/articles/notebooklm-evolution-guide-from-note-taking-tool-to/)、[関連記事](https://researcher.tw/articles/ai-academic-research-copilot-system/)、[関連記事](https://researcher.tw/articles/conference-talk-toolkit/)（中国語・繁体字）
+- **研究者基地の関連記事**：[関連記事](https://researcher.tw/ja/articles/a-learning-tool-for-doctoral-and/)、[関連記事](https://researcher.tw/ja/articles/notebooklm-evolution-guide-from-note-taking-tool-to/)、[関連記事](https://researcher.tw/ja/articles/ai-academic-research-copilot-system/)、[関連記事](https://researcher.tw/ja/articles/conference-talk-toolkit/)
 
 #### [UPDF](https://updf.com/)
 
@@ -73,7 +73,7 @@
 - **使いどころ**：論文の修正前後のバージョンを比較したいとき、またはスキャン版の古い文献を扱うとき
 - **料金**：無料＋有料｜中国語 UI 対応
 - **注意点**：編集、注釈、OCR、文書比較、マインドマップを 1 つのツールにまとめています。スキャン版の古い論文も、検索可能なテキストに変換できます。デバイス間で同期されるため、デスクトップで付けたハイライトをスマートフォンでも見られます。
-- **研究者基地の関連記事**：[関連記事](https://researcher.tw/articles/a-powerful-tool-for-academic-writing/)、[関連記事](https://researcher.tw/articles/vista-no90/)（中国語・繁体字）
+- **研究者基地の関連記事**：[関連記事](https://researcher.tw/ja/articles/a-powerful-tool-for-academic-writing/)、[関連記事](https://researcher.tw/ja/articles/vista-no90/)
 
 #### [Obsidian](https://obsidian.md/)
 
@@ -81,7 +81,7 @@
 - **使いどころ**：年をまたいで育っていく、個人の研究ナレッジベースを築きたいとき
 - **料金**：無料＋有料｜オフライン可、中国語 UI 対応
 - **注意点**：プレーンな Markdown ファイルをローカルに保存するため、データは完全に自分のものになり、サービスが終了しても困りません。双方向リンクとグラフビューで概念どうしの関係が浮かび上がり、長期的に蓄積する研究メモに向いています。
-- **研究者基地の関連記事**：[関連記事](https://researcher.tw/articles/research-hq-dashboard-build/)（中国語・繁体字）
+- **研究者基地の関連記事**：[関連記事](https://researcher.tw/ja/articles/research-hq-dashboard-build/)
 
 #### [Heptabase](https://heptabase.com/)
 
@@ -110,7 +110,7 @@
 - **使いどころ**：英語論文 1 本を読むのに何日もかかり、まず訳文で構成をつかんでから、原文で重要な段落を精読したいとき
 - **料金**：無料＋有料｜AI 搭載、Zotero 連携、ブラウザ拡張、中国語 UI 対応
 - **注意点**：論文をまるごと中国語に訳し、図表や数式は元の位置のまま、原文と一文ずつ対応させて表示します。AI の回答にはページ番号が付き、クリックで原文に戻れます。複数の論文を選ぶと、研究課題、方法、サンプル、結論を並べた「マトリクス」を作成でき、どのセルも原文の該当文に戻って確認できます。Zotero プラグインでハイライトとメモが文献ライブラリに戻ります。現在は個人開発者によるベータ版で、料金は確定していません。AI 機能を使うと論文の内容が AI 事業者（国際版は Anthropic）に送られるため、未発表の原稿や口頭試問用の論文をアップロードする前によく考えてください。
-- **研究者基地の関連記事**：[関連記事](https://researcher.tw/articles/academic-english-for-grad-students/)（中国語・繁体字）
+- **研究者基地の関連記事**：[関連記事](https://researcher.tw/ja/articles/academic-english-for-grad-students/)
 
 ## AI のレッドライン
 

@@ -2,7 +2,7 @@
 
 # ステージ 06｜研究デザインとデータ分析：問い・データ・分析をそろえる
 
-> 本ページは[繁体字中国語の原文](../../stages/06-method-and-analysis.md)の日本語訳です。このマップは台湾の大学院生と研究者向けに作られており、リンク先の記事・無料講座・ツール・ハンドブックの多くは繁体字中国語です。
+> 本ページは[繁体字中国語の原文](../../stages/06-method-and-analysis.md)の日本語訳です。このマップは台湾の大学院生と研究者向けに作られており、研究者基地へのリンクは日本語版があるページでは日本語版につながり、無料講座やハンドブックなど（中国語・繁体字）と記したリンク先は繁体字中国語です。
 
 > **このステージで解決すること**：研究課題、データ、分析方法、結論が互いに対応していることを確かめ、分析を再現可能にし、図表を読み取りやすくします。
 >
@@ -12,25 +12,25 @@
 
 ## ここでつまずいていませんか
 
-研究者基地の[論文つまずきマップ](https://researcher.tw/thesis-map/)（中国語・繁体字）からの抜粋です。どの項目にも、有料の資源を一切使わず、今日からできる最初の一歩があります。
+研究者基地の[論文つまずきマップ](https://researcher.tw/ja/thesis-map/)からの抜粋です。どの項目にも、有料の資源を一切使わず、今日からできる最初の一歩があります。
 
 ### 「インタビューの逐語録が山積みで、コーディングをどこから始めればいいかわからない」
 
 - **本当の問題**：一度でテーマを見つけようとして、段落ごとの記述を飛ばしています。
 - **今日の最初の一歩**：まず匿名化します（人名、校名、誰かわかる肩書き）。そのうえで最も内容の豊かな逐語録を 1 本選び、段落ごとに「この段落は何を言っているか」だけを書きます。理論は、まだ考えません。
-- [つまずきマップで詳しい説明を見る](https://researcher.tw/thesis-map/#coding-start)（中国語・繁体字）
+- [つまずきマップで詳しい説明を見る](https://researcher.tw/ja/thesis-map/#coding-start)
 
 ### 「自分の研究方法で研究課題に答えられるのか、自信がない」
 
 - **本当の問題**：研究課題とデータ、分析方法の間に、筋の通ったつながりがありません。
 - **今日の最初の一歩**：研究課題ごとに、どのデータを、どの分析で扱い、どんな種類の結論が得られるのかを対応させます。対応づけられないところが、足りない部分です。
-- [つまずきマップで詳しい説明を見る](https://researcher.tw/thesis-map/#design-mismatch)（中国語・繁体字）
+- [つまずきマップで詳しい説明を見る](https://researcher.tw/ja/thesis-map/#design-mismatch)
 
 ## まず読む（すべて無料）
 
-- 📄 [AI にアンケートを点検させたら、3 回とも結果が違った](https://researcher.tw/articles/ai-survey-interview-check/)（中国語・繁体字）
-- 📄 [JASP の使い方](https://researcher.tw/articles/jasp-statistics-guide/)（中国語・繁体字）
-- 📄 [大学院生と大学教員のための Vibe Coding 入門](https://researcher.tw/articles/vibe-coding-research-tools/)（中国語・繁体字）
+- 📄 [AI にアンケートを点検させたら、3 回とも結果が違った](https://researcher.tw/ja/articles/ai-survey-interview-check/)
+- 📄 [JASP の使い方](https://researcher.tw/ja/articles/jasp-statistics-guide/)
+- 📄 [大学院生と大学教員のための Vibe Coding 入門](https://researcher.tw/ja/articles/vibe-coding-research-tools/)
 - 🎓 無料オンライン講座〈やり遂げる〉（做得動）（全 4 章・7 ユニット）：[受講する](https://share.minicoursegenerator.com/-30393949)。結果がおかしいときに、もう一度実行するのは最もコストの高い対応です。診断の規律、4 段階の検証パイプライン、そして質的研究者のためのコーディングの反復とデータ倫理のレッドラインを扱います。（中国語・繁体字）
 - 🖥️ 授業スライド：[AI エージェントを研究の副操縦士にする](https://deck.researcher.tw/decks/research-copilot/)（中国語・繁体字）
 
@@ -40,7 +40,7 @@
 
 量的・質的な分析ツールと、研究を再現可能にし、検証に耐えるものにするための基盤です。
 
-無料・オープンソース・中国語対応で絞り込めるオンライン版：[研究者基地リソースライブラリ](https://researcher.tw/resources/#stage-analysis-and-methods)（中国語・繁体字）
+無料・オープンソース・中国語対応で絞り込めるオンライン版：[研究者基地リソースライブラリ](https://researcher.tw/ja/resources/#stage-analysis-and-methods)
 
 #### [jamovi](https://www.jamovi.org/)
 
@@ -48,7 +48,7 @@
 - **使いどころ**：大学に SPSS のライセンスがないが、授業の課題で統計を回す必要があるとき
 - **料金**：無料｜オープンソース、オフライン可
 - **注意点**：画面は SPSS に近く、しかも完全に無料です。内部では R が動いており、どの分析でも対応する R のコードをワンクリックで確認できます。大学院の量的研究の授業に向けた独学では、第一候補です。
-- **研究者基地の関連記事**：[関連記事](https://researcher.tw/articles/jasp-statistics-guide/)（中国語・繁体字）
+- **研究者基地の関連記事**：[関連記事](https://researcher.tw/ja/articles/jasp-statistics-guide/)
 
 #### [JASP](https://jasp-stats.org/)
 
@@ -56,7 +56,7 @@
 - **使いどころ**：査読者からベイズ分析の追加を求められたとき、または表の組み直しの手間を省きたいとき
 - **料金**：無料｜オープンソース、オフライン可
 - **注意点**：アムステルダム大学のチームが開発しています。同じデータで古典的な分析とベイズ分析の両方を実行でき、出力はそのまま APA 形式の表になります。オープンソースで無料、SPSS の .sav ファイルも直接読み込め、論文の表にそのままコピーして使えます。
-- **研究者基地の関連記事**：[関連記事](https://researcher.tw/articles/jasp-statistics-guide/)（中国語・繁体字）
+- **研究者基地の関連記事**：[関連記事](https://researcher.tw/ja/articles/jasp-statistics-guide/)
 
 #### [G*Power](https://www.psychologie.hhu.de/arbeitsgruppen/allgemeine-psychologie-und-arbeitspsychologie/gpower)
 
@@ -64,7 +64,7 @@
 - **使いどころ**：審査委員から「サンプルサイズはどう決めたのか」と問われたとき
 - **料金**：無料｜オフライン可
 - **注意点**：研究に必要な最小サンプルサイズを計算できます。逆に感度分析を行い、現在のデザインでどの程度の効果量まで確実に検出できるかを逆算することもできます。量的な論文の方法の章では標準的な装備です。無料で軽量ですが、画面は昔ながらのスタイルのままです。
-- **研究者基地の関連記事**：[関連記事](https://researcher.tw/articles/jasp-statistics-guide/)（中国語・繁体字）
+- **研究者基地の関連記事**：[関連記事](https://researcher.tw/ja/articles/jasp-statistics-guide/)
 
 #### [Taguette](https://www.taguette.org/)
 
@@ -100,7 +100,7 @@
 - **使いどころ**：研究の信頼性を高めたいとき、または学術誌がオープンデータへのリンクを求めているとき
 - **料金**：無料｜オープンソース
 - **注意点**：研究計画の事前登録を無料で行え、データとプログラムを保存して DOI を取得できます。事前登録を評価する学術誌が増えており、投稿要件にしているところもあります。
-- **研究者基地の関連記事**：[関連記事](https://researcher.tw/articles/jasp-statistics-guide/)（中国語・繁体字）
+- **研究者基地の関連記事**：[関連記事](https://researcher.tw/ja/articles/jasp-statistics-guide/)
 
 #### [REDCap](https://projectredcap.org/)
 
@@ -127,7 +127,7 @@
 
 分析の計算が終わっても、作業が終わったわけではありません。学術誌が求めるのは、読み取れる図と、引用できるデータです。この部分が、他の人があなたの結果を検証できるかどうかと、あなたのデータが再利用されるかどうかを左右します。
 
-無料・オープンソース・中国語対応で絞り込めるオンライン版：[研究者基地リソースライブラリ](https://researcher.tw/resources/#stage-figures-and-data)（中国語・繁体字）
+無料・オープンソース・中国語対応で絞り込めるオンライン版：[研究者基地リソースライブラリ](https://researcher.tw/ja/resources/#stage-figures-and-data)
 
 #### [BioRender](https://www.biorender.com/)
 

@@ -9,6 +9,9 @@
  *
  * en/、ja/ 是人工翻譯（可由 AI 起草、人審），i18n/manifest.json 記錄每份譯文對應的原文版本，
  * 原文一改，--check 就會列出哪些譯文過期。
+ *
+ * en/、ja/ 裡的研究者基地連結由本腳本依 data/translated-pages.json 改成同語言頁面
+ * （該檔由 scripts/check-translations.mjs 實測產生，本腳本不連網）。
  */
 import { readFileSync, writeFileSync, existsSync, mkdirSync, readdirSync } from "node:fs";
 import { createHash } from "node:crypto";
@@ -72,6 +75,34 @@ function fixLocaleLinks(body, path, locale) {
   });
 }
 
+/**
+ * 研究者基地有同語言譯文的頁面，en/ja 連結改到 https://researcher.tw/<lang>/…，
+ * 並拿掉緊貼在連結（或包住連結的粗斜體記號）後面的「只有中文」標記。
+ * 名單外的連結不動；已改過的連結再跑一次不會變，所以可以重複執行。
+ */
+const TRANSLATED_PAGES = existsSync(abs("data/translated-pages.json")) ? JSON.parse(read("data/translated-pages.json")) : {};
+const ZH_ONLY = { en: String.raw`(?: \*\(in Chinese\)\*| \(in Chinese\))`, ja: "（中国語・繁体字）" };
+const SITE_LINK = (lang) => new RegExp(String.raw`\]\(https:\/\/researcher\.tw(\/(?!${lang}\/)[^)\s#?]*)?([?#][^)\s]*)?\)(\**)(${ZH_ONLY[lang]})?`, "g");
+function localizeSiteLinks(body, lang) {
+  const pages = new Set(TRANSLATED_PAGES[lang] || []);
+  body = body.replace(SITE_LINK(lang), (m, p = "/", rest = "", stars) =>
+    pages.has(p) ? `](https://researcher.tw/${lang}${p}${rest})${stars}` : m);
+  // 表格或內文裡的裸網址（GitHub 會自動轉成連結）
+  body = body.replace(new RegExp(String.raw`(^|[\s|：:（(])https:\/\/researcher\.tw(\/(?!${lang}\/)[^\s)|#?]*)`, "gm"), (m, pre, p) =>
+    pre !== "(" && pages.has(p) ? `${pre}https://researcher.tw/${lang}${p}` : m);
+  // 已經連到譯文頁、後面卻還留著「只有中文」標記的，也一併拿掉
+  body = body.replace(new RegExp(String.raw`(\]\(https:\/\/researcher\.tw\/${lang}\/[^)\s]*\)\**)${ZH_ONLY[lang]}`, "g"), "$1");
+  // 一行（一個段落或表格列）裡的外部連結全都是研究者基地譯文頁時，段尾或括號裡的「只有中文」標記也拿掉；
+  // 行內還有其他外部連結（免費課、影片、簡報庫等仍是中文）就不動，交給譯者判斷
+  return body.split("\n").map((line) => {
+    const ext = [...line.matchAll(/\]\((https?:[^)\s]+)\)/g)].map((m) => m[1]);
+    if (!ext.length || !ext.every((u) => u.startsWith(`https://researcher.tw/${lang}/`))) return line;
+    return lang === "en"
+      ? line.replace(/ \*\(in Chinese\)\*| \(in Chinese\)/g, "").replace(/, in Chinese\)/g, ")")
+      : line.replace(/（(?:いずれも)?中国語・繁体字）/g, "").replace(/、中国語・繁体字）/g, "）");
+  }).join("\n");
+}
+
 /* ---------- zh-CN：OpenCC 臺灣正體（含慣用詞）→ 簡體 ---------- */
 
 const toCN = OpenCC.Converter({ from: "twp", to: "cn" });
@@ -117,6 +148,10 @@ function checkLinks(file, md, problems, source) {
     problems.push(`${file}：頁首沒有連回原文 ${source}`);
   for (const m of md.matchAll(/\]\(([^)\s]+)\)/g)) {
     const link = m[1];
+    // 連到研究者基地的譯文頁，必須是 check-translations.mjs 實測過存在的頁面
+    const site = link.match(/^https:\/\/researcher\.tw\/(en|ja)(\/[^#?]*)/);
+    if (site && !(TRANSLATED_PAGES[site[1]] || []).includes(site[2]))
+      problems.push(`${file}：${link} 不在 data/translated-pages.json 的 ${site[1]} 名單，請先跑 node scripts/check-translations.mjs 確認譯文存在`);
     if (/^(https?:|mailto:)/.test(link)) continue;
     const [p, hash] = link.split("#");
     const target = p ? join(dir, p) : file;
@@ -183,7 +218,7 @@ for (const lang of TRANSLATED) for (const f of SOURCES) {
   const t = `${lang}/${f}`;
   if (!existsSync(abs(t))) continue;
   const cur = read(t);
-  let next = fixRootOnly(fixLocaleLinks(cur, f, lang), f, lang);
+  let next = localizeSiteLinks(fixRootOnly(fixLocaleLinks(cur, f, lang), f, lang), lang);
   if (f === "README.md") next = setLangBar(next, lang);
   if (next !== cur) { changed.push(t); if (!CHECK) writeFileSync(abs(t), next); }
 }

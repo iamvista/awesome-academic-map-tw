@@ -22,7 +22,7 @@ I am an adjunct lecturer in the Department of Journalism at Shih Hsin University
 |---|---|
 | Recommend a resource, report an error | Use the GitHub issue forms; see [Contributing](CONTRIBUTING.md) |
 | Invite a talk or corporate training | https://www.vista.tw/speaking |
-| Invitations from universities and research institutes | https://researcher.tw/services/ |
+| Invitations from universities and research institutes | https://researcher.tw/en/services/ |
 | Media interviews, book licensing and other collaboration | Email iamvista@gmail.com |
 | Follow along | Newsletter (in Chinese) https://iamvista.substack.com/ |
 
@@ -32,5 +32,5 @@ I reply personally. Chinese or English are both fine.
 
 - Profile and background (Chinese): https://www.vista.tw/about
 - Long-form biography (Chinese): https://vistacheng.com/about/
-- Talks at universities and research institutes (Chinese): https://researcher.tw/talks/
+- Talks at universities and research institutes: https://researcher.tw/en/talks/
 - Books: https://www.vista.tw/books

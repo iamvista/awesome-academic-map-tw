@@ -2,9 +2,9 @@
 
 # 研究における AI の境界線
 
-> 本ページは[繁体字中国語の原文](../ETHICS.md)の日本語訳です。このマップは台湾の大学院生と研究者向けに作られており、リンク先の記事・無料講座・ツール・ハンドブックの多くは繁体字中国語です。
+> 本ページは[繁体字中国語の原文](../ETHICS.md)の日本語訳です。このマップは台湾の大学院生と研究者向けに作られており、研究者基地へのリンクは日本語版があるページでは日本語版につながり、無料講座やハンドブックなど（中国語・繁体字）と記したリンク先は繁体字中国語です。
 
-このページは、マップ全体の土台です。各ステージ末尾の「AI のレッドライン」は、すべてここから展開しています。内容は、研究者基地の[無料講座〈見分ける〉](https://share.minicoursegenerator.com/ai-38378725)、[編集・訂正ポリシー](https://researcher.tw/editorial-policy/)、〈[大学院生はどう AI を使えば一線を越えずに済むか](https://researcher.tw/articles/grad-students-use-ai/)〉（いずれも中国語・繁体字）をもとに整理したものです。
+このページは、マップ全体の土台です。各ステージ末尾の「AI のレッドライン」は、すべてここから展開しています。内容は、研究者基地の[無料講座〈見分ける〉](https://share.minicoursegenerator.com/ai-38378725)（中国語・繁体字）、[編集・訂正ポリシー](https://researcher.tw/ja/editorial-policy/)、〈[大学院生はどう AI を使えば一線を越えずに済むか](https://researcher.tw/ja/articles/grad-students-use-ai/)〉をもとに整理したものです。
 
 ## 最低限の共通認識
 
@@ -45,10 +45,8 @@ AI は練習相手であって、替え玉ではありません。
 
 事実どおりに書き、薄めたり、言い換えてごまかしたりしないでください。学術誌や大学によって規定は異なります。提出前に、必ず提出先の規定の原文を読んでください。
 
-- 無料ツール：[AI 利用開示＋倫理セルフチェック](https://researcher.tw/tools/ai-disclosure/)
-- 台湾の学術誌の規定まとめ：[台湾の人文・社会科学系学術誌 26 誌の AI 規定一覧](https://researcher.tw/articles/taiwan-journals-ai-policy/)
-
-いずれも中国語・繁体字です。
+- 無料ツール：[AI 利用開示＋倫理セルフチェック](https://researcher.tw/ja/tools/ai-disclosure/)
+- 台湾の学術誌の規定まとめ：[台湾の人文・社会科学系学術誌 26 誌の AI 規定一覧](https://researcher.tw/ja/articles/taiwan-journals-ai-policy/)
 
 ## データとプライバシー
 
@@ -58,11 +56,9 @@ AI は練習相手であって、替え玉ではありません。
 
 ## 関連資料
 
-いずれも中国語・繁体字です。
-
-- [博士の P は prompt ではない](https://researcher.tw/articles/phd-not-prompt/)：任せてよいことと任せてはいけないことを分ける三つの基準
-- [大学院生が AI で研究する前に通す 7 つのチェック](https://researcher.tw/articles/ai-research-seven-checks/)
-- [論文の脚注にある Gemini の共有リンク](https://researcher.tw/articles/dont-copy-ai-citations/)
-- [AI を使うことは恥ではない、隠すことにこそリスクがある](https://researcher.tw/articles/ai-disclosure-ethics/)
+- [博士の P は prompt ではない](https://researcher.tw/ja/articles/phd-not-prompt/)：任せてよいことと任せてはいけないことを分ける三つの基準
+- [大学院生が AI で研究する前に通す 7 つのチェック](https://researcher.tw/ja/articles/ai-research-seven-checks/)
+- [論文の脚注にある Gemini の共有リンク](https://researcher.tw/ja/articles/dont-copy-ai-citations/)
+- [AI を使うことは恥ではない、隠すことにこそリスクがある](https://researcher.tw/ja/articles/ai-disclosure-ethics/)
 
 [← 概要に戻る](README.md)

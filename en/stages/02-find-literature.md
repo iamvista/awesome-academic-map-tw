@@ -2,7 +2,7 @@
 
 # Stage 02 · Finding Literature: From Keywords to Citation Networks
 
-> This is an English translation of the [Traditional Chinese original](../../stages/02-find-literature.md). The map was written for graduate students and researchers in Taiwan; most linked articles, free courses, tools and handbooks are in Traditional Chinese.
+> This is an English translation of the [Traditional Chinese original](../../stages/02-find-literature.md). The map was written for graduate students and researchers in Taiwan; Researcher Base links go to its English pages where they exist; links marked *(in Chinese)*, such as the free courses and handbooks, lead to Traditional Chinese content.
 
 > **What this stage solves**: Breaking your research question into search strings, searching at least two kinds of sources, and then following the citation network to find the key nodes.
 >
@@ -12,23 +12,23 @@
 
 ## You might be stuck here
 
-From the [Thesis Stuck-Point Map](https://researcher.tw/thesis-map/) (論文卡關地圖) on Researcher Base *(in Chinese)*. Every item comes with a first step you can take today that needs no paid resources.
+From the [Thesis Stuck-Point Map](https://researcher.tw/en/thesis-map/) (論文卡關地圖) on Researcher Base. Every item comes with a first step you can take today that needs no paid resources.
 
 ### "My keyword search returns either tens of thousands of papers or none."
 
 - **What's really going on**: Synonyms were not expanded, or too many conditions were stacked in at once.
 - **One step for today**: Break your research question into two or three concepts and list Chinese and English synonyms for each. Use OR within a concept, and AND only between concepts.
-- [See the full explanation in the Stuck-Point Map](https://researcher.tw/thesis-map/#search-keywords) *(in Chinese)*
+- [See the full explanation in the Stuck-Point Map](https://researcher.tw/en/thesis-map/#search-keywords)
 
 ## Read first (all free)
 
-- 📄 [What Is "Literature"?](https://researcher.tw/articles/what-is-literature/) *(in Chinese)*
-- 📄 [Finding Literature with AI: Stop Asking It for "Ten Papers"](https://researcher.tw/articles/ai-literature-exploration-five-steps/) *(in Chinese)*
-- 📄 [Why You Should Use an AI Agent to Find Literature](https://researcher.tw/articles/ai-agent-literature-search/) *(in Chinese)*
-- 📄 [How to Use Research Rabbit](https://researcher.tw/articles/research-rabbit-guide/) *(in Chinese)*
-- 📄 [How to Use Publish or Perish](https://researcher.tw/articles/publish-or-perish-guide/) *(in Chinese)*
-- 📄 [Should Graduate Students Buy or Borrow Academic Books?](https://researcher.tw/articles/buy-or-borrow-academic-books/) *(in Chinese)*
-- 📄 [How I Let Muse Collect Journal Articles Every Day and File Them in Obsidian](https://researcher.tw/articles/daily-academic-papers-obsidian/) *(in Chinese)*
+- 📄 [What Is "Literature"?](https://researcher.tw/en/articles/what-is-literature/)
+- 📄 [Finding Literature with AI: Stop Asking It for "Ten Papers"](https://researcher.tw/en/articles/ai-literature-exploration-five-steps/)
+- 📄 [Why You Should Use an AI Agent to Find Literature](https://researcher.tw/en/articles/ai-agent-literature-search/)
+- 📄 [How to Use Research Rabbit](https://researcher.tw/en/articles/research-rabbit-guide/)
+- 📄 [How to Use Publish or Perish](https://researcher.tw/en/articles/publish-or-perish-guide/)
+- 📄 [Should Graduate Students Buy or Borrow Academic Books?](https://researcher.tw/en/articles/buy-or-borrow-academic-books/)
+- 📄 [How I Let Muse Collect Journal Articles Every Day and File Them in Obsidian](https://researcher.tw/en/articles/daily-academic-papers-obsidian/)
 - 🎬 Video: [Finding Literature with AI: Stop Asking It for "Ten Papers"](https://www.youtube.com/watch?v=IC7ZZ9wDJu4) *(in Chinese)*
 - 🖥️ Teaching slides: [What Is "Literature"?](https://deck.researcher.tw/decks/what-is-literature/) *(in Chinese)*
 - 🖥️ Teaching slides: [Building a Literature Search Skill from Scratch](https://deck.researcher.tw/decks/lit-search-skill/) *(in Chinese)*
@@ -39,7 +39,7 @@ From the [Thesis Stuck-Point Map](https://researcher.tw/thesis-map/) (論文卡�
 
 From a vague hunch to a defensible bibliography. A keyword search is only the starting point; the citation network is what shows you who the key nodes are.
 
-Filterable online version (free, open-source, Chinese-language): [Researcher Base Resource Library](https://researcher.tw/resources/#stage-find-literature) *(in Chinese)*
+Filterable online version (free, open-source, Chinese-language): [Researcher Base Resource Library](https://researcher.tw/en/resources/#stage-find-literature)
 
 #### [Google Scholar](https://scholar.google.com/)
 
@@ -47,7 +47,7 @@ Filterable online version (free, open-source, Chinese-language): [Researcher Bas
 - **When to use it**: You are new to a topic and want to know first whether anyone has worked on it
 - **Pricing**: Free | Chinese-language literature
 - **Caveats**: The widest-coverage free academic search, including Chinese and English journals, theses and dissertations, book chapters and conference papers. The downside is its lenient inclusion criteria: predatory journals also appear in the results, so you have to judge the sources yourself.
-- **Related Researcher Base articles**: [Further reading](https://researcher.tw/articles/publish-or-perish-guide/) *(in Chinese)*
+- **Related Researcher Base articles**: [Further reading](https://researcher.tw/en/articles/publish-or-perish-guide/)
 
 #### [Semantic Scholar](https://www.semanticscholar.org/)
 
@@ -55,7 +55,7 @@ Filterable online version (free, open-source, Chinese-language): [Researcher Bas
 - **When to use it**: You want to see quickly who cites whom in a field and which papers are the key nodes
 - **Pricing**: Free | Open API
 - **Caveats**: Run by the Allen Institute for AI. Besides search, it offers citation graphs, influential-citation markers and TLDR summaries. Its open API makes it the data source behind many academic AI tools.
-- **Related Researcher Base articles**: [Further reading](https://researcher.tw/articles/ai-agent-literature-search/) *(in Chinese)*
+- **Related Researcher Base articles**: [Further reading](https://researcher.tw/en/articles/ai-agent-literature-search/)
 
 #### [OpenAlex](https://openalex.org/)
 
@@ -63,7 +63,7 @@ Filterable online version (free, open-source, Chinese-language): [Researcher Bas
 - **When to use it**: You are doing bibliometric analysis, or want to pull literature data in bulk with code
 - **Pricing**: Free | Open-source, open API
 - **Caveats**: An open database of more than 200 million scholarly works, with authors, institutions, journals and topics all built into a linked graph; the API can be called without a key. Its coverage of the social sciences and education is especially worth trying.
-- **Related Researcher Base articles**: [Further reading](https://researcher.tw/articles/publish-or-perish-guide/) *(in Chinese)*
+- **Related Researcher Base articles**: [Further reading](https://researcher.tw/en/articles/publish-or-perish-guide/)
 
 #### [Publish or Perish](https://harzing.com/resources/publish-or-perish)
 
@@ -71,7 +71,7 @@ Filterable online version (free, open-source, Chinese-language): [Researcher Bas
 - **When to use it**: You are checking whether a topic has been done, comparing candidate journals, or computing a citation metric for a scholar that you can account for
 - **Pricing**: Free
 - **Caveats**: A free desktop program developed by Anne-Wil Harzing. It does not store data itself; it sends your query to nine sources, including Google Scholar, Crossref, OpenAlex and Scopus, lays out the raw results as a table you can tick through entry by entry, and computes citation metrics such as the h-index on the fly. Because the list is editable, the numbers reflect your own judgment, so clean the list before you report anything.
-- **Related Researcher Base articles**: [Further reading](https://researcher.tw/articles/publish-or-perish-guide/) *(in Chinese)*
+- **Related Researcher Base articles**: [Further reading](https://researcher.tw/en/articles/publish-or-perish-guide/)
 
 #### [Connected Papers](https://www.connectedpapers.com/)
 
@@ -86,7 +86,7 @@ Filterable online version (free, open-source, Chinese-language): [Researcher Bas
 - **When to use it**: Your thesis will take a full year to write and you need to keep up with newly published related research
 - **Pricing**: Free + paid | Connects to Zotero
 - **Caveats**: Turns the literature review from a one-off task into a subscription: once you build a collection, it keeps pushing new papers by the same authors and on the same topics. You can import from Zotero, but at present sync is one-way and manual. Good for cultivating a research line over the long term.
-- **Related Researcher Base articles**: [Further reading](https://researcher.tw/articles/research-rabbit-guide/) *(in Chinese)*
+- **Related Researcher Base articles**: [Further reading](https://researcher.tw/en/articles/research-rabbit-guide/)
 
 #### [Elicit](https://elicit.com/)
 
@@ -108,7 +108,7 @@ Filterable online version (free, open-source, Chinese-language): [Researcher Bas
 - **When to use it**: You have tried every keyword and still cannot find the right literature
 - **Pricing**: Free + paid | AI-powered
 - **Caveats**: It does not aim for instant answers. Instead it spends several minutes iterating on its search strategy and reports an estimate of how complete the search was. For niche or cross-disciplinary topics, its hit rate is clearly higher than ordinary keyword search.
-- **Related Researcher Base articles**: [Further reading](https://researcher.tw/articles/ai-agent-literature-search/) *(in Chinese)*
+- **Related Researcher Base articles**: [Further reading](https://researcher.tw/en/articles/ai-agent-literature-search/)
 
 #### [STORM](https://storm.genie.stanford.edu/)
 

@@ -2,7 +2,7 @@
 
 # ステージ 04｜文献と引用の管理：参考文献リストを自動で整える
 
-> 本ページは[繁体字中国語の原文](../../stages/04-manage-citations.md)の日本語訳です。このマップは台湾の大学院生と研究者向けに作られており、リンク先の記事・無料講座・ツール・ハンドブックの多くは繁体字中国語です。
+> 本ページは[繁体字中国語の原文](../../stages/04-manage-citations.md)の日本語訳です。このマップは台湾の大学院生と研究者向けに作られており、研究者基地へのリンクは日本語版があるページでは日本語版につながり、無料講座やハンドブックなど（中国語・繁体字）と記したリンク先は繁体字中国語です。
 
 > **このステージで解決すること**：文献管理ツールで文献を集め、注釈を付け、Word に引用を挿入します。最後の仕上げで、参考文献の体裁を整えるために徹夜しなくて済むようにします。
 >
@@ -12,20 +12,20 @@
 
 ## ここでつまずいていませんか
 
-研究者基地の[論文つまずきマップ](https://researcher.tw/thesis-map/)（中国語・繁体字）からの抜粋です。どの項目にも、有料の資源を一切使わず、今日からできる最初の一歩があります。
+研究者基地の[論文つまずきマップ](https://researcher.tw/ja/thesis-map/)からの抜粋です。どの項目にも、有料の資源を一切使わず、今日からできる最初の一歩があります。
 
 ### 「AI に実在しない文献を示されたり、著者が言っていないことを論文に書かれたりするのが心配です。」
 
 - **本当の問題**：AI の出力を、確認すべき手がかりではなく、文献そのものとして扱っています。
 - **今日の最初の一歩**：AI の出力のうち引用符付きの文は、すべて原文の全文検索にかけます。見つからなければ、それは原文ではありません。
-- [つまずきマップで詳しい説明を見る](https://researcher.tw/thesis-map/#fake-citation)（中国語・繁体字）
+- [つまずきマップで詳しい説明を見る](https://researcher.tw/ja/thesis-map/#fake-citation)
 
 ## まず読む（すべて無料）
 
-- 📄 [文献に埋もれないために：Zotero 入門](https://researcher.tw/articles/zotero-beginner-guide/)（中国語・繁体字）
-- 📄 [Zotero MCP 完全ガイド](https://researcher.tw/articles/zotero-mcp-guide/)（中国語・繁体字）
-- 📄 [脚注の照合で目が疲れ果てていませんか](https://researcher.tw/articles/thesis-citation-workflow/)（中国語・繁体字）
-- 📄 [APA や MLA の論文書式は暗記しなくていい](https://researcher.tw/articles/apa-mla-citation-tools/)（中国語・繁体字）
+- 📄 [文献に埋もれないために：Zotero 入門](https://researcher.tw/ja/articles/zotero-beginner-guide/)
+- 📄 [Zotero MCP 完全ガイド](https://researcher.tw/ja/articles/zotero-mcp-guide/)
+- 📄 [脚注の照合で目が疲れ果てていませんか](https://researcher.tw/ja/articles/thesis-citation-workflow/)
+- 📄 [APA や MLA の論文書式は暗記しなくていい](https://researcher.tw/ja/articles/apa-mla-citation-tools/)
 - 🖥️ 授業スライド：[PaperBrain 論文脳](https://deck.researcher.tw/decks/paperbrain/)（中国語・繁体字）
 
 ## 役立つツール
@@ -34,7 +34,7 @@
 
 文献管理によって、執筆の最後の仕上げで参考文献の体裁を整えるために徹夜するかどうかが決まり、引用したものが実在するかどうかも決まります。
 
-無料・オープンソース・中国語対応で絞り込めるオンライン版：[研究者基地リソースライブラリ](https://researcher.tw/resources/#stage-manage-citations)（中国語・繁体字）
+無料・オープンソース・中国語対応で絞り込めるオンライン版：[研究者基地リソースライブラリ](https://researcher.tw/ja/resources/#stage-manage-citations)
 
 #### [Zotero](https://www.zotero.org/)
 
@@ -42,7 +42,7 @@
 - **使いどころ**：初めて自分の文献ライブラリを作るとき、または参考文献を手作業で整える作業から抜け出したいとき
 - **料金**：無料＋有料｜オープンソース、中国語 UI 対応、オフライン可
 - **注意点**：ブラウザでワンクリックして書誌情報と全文の添付ファイルを取り込み、執筆時は Word や Google ドキュメントから直接引用を挿入して、参考文献を自動生成します。オープンソースで無料、データを完全にエクスポートでき、特定のベンダーに縛られません。
-- **研究者基地の関連記事**：[関連記事](https://researcher.tw/articles/zotero-beginner-guide/)、[関連記事](https://researcher.tw/articles/zotero-mcp-guide/)、[関連記事](https://researcher.tw/articles/research-hq-dashboard-build/)、[関連記事](https://researcher.tw/articles/publish-or-perish-guide/)、[関連記事](https://researcher.tw/articles/apa-mla-citation-tools/)、[関連記事](https://researcher.tw/articles/thesis-citation-workflow/)（中国語・繁体字）
+- **研究者基地の関連記事**：[関連記事](https://researcher.tw/ja/articles/zotero-beginner-guide/)、[関連記事](https://researcher.tw/ja/articles/zotero-mcp-guide/)、[関連記事](https://researcher.tw/ja/articles/research-hq-dashboard-build/)、[関連記事](https://researcher.tw/ja/articles/publish-or-perish-guide/)、[関連記事](https://researcher.tw/ja/articles/apa-mla-citation-tools/)、[関連記事](https://researcher.tw/ja/articles/thesis-citation-workflow/)
 
 #### [Zotero MCP](https://github.com/54yyyu/zotero-mcp)
 
@@ -50,7 +50,7 @@
 - **使いどころ**：ウェブで適当に調べさせるのではなく、自分の文献ライブラリに対して AI に質問したいとき
 - **料金**：無料｜オープンソース、Zotero 連携、AI 搭載
 - **注意点**：Zotero を MCP 対応の AI アシスタントにつなぐと、自然言語で書誌情報の検索、全文の読み取り、注釈の整理ができ、1 本ずつコピー＆ペーストする必要がなくなります。導入には、Zotero のローカル API を有効にする設定が必要です。
-- **研究者基地の関連記事**：[関連記事](https://researcher.tw/articles/zotero-mcp-guide/)（中国語・繁体字）
+- **研究者基地の関連記事**：[関連記事](https://researcher.tw/ja/articles/zotero-mcp-guide/)
 
 #### [Mendeley](https://www.mendeley.com/)
 
@@ -86,7 +86,7 @@
 - **使いどころ**：投稿前の最終チェックで、参考文献の信頼性を確認するとき
 - **料金**：無料
 - **注意点**：世界中の撤回論文の公開データベースで、撤回の理由と時期も収録しています。引用リストを提出する前に一度通して確認すれば、すでに撤回された研究を引用するという致命的な誤りを避けられます。このデータは Crossref も REST API と CSV で公開しているため、参考文献リスト全体の DOI を一括で照合できます。
-- **研究者基地の関連記事**：[関連記事](https://researcher.tw/articles/grad-students-use-ai/)（中国語・繁体字）
+- **研究者基地の関連記事**：[関連記事](https://researcher.tw/ja/articles/grad-students-use-ai/)
 
 #### [Crossref](https://www.crossref.org/)
 
@@ -94,7 +94,7 @@
 - **使いどころ**：AI が生成した参考文献に偽物が混じっている疑いがあり、1 件ずつ確認する必要があるとき
 - **料金**：無料｜オープン API
 - **注意点**：学術誌論文の DOI の公式な登録・照会元で、書誌情報が実在するかを 1 件ずつ検証するのに使えます。AI で整理した参考文献は、必ずここで一通り照合してください。
-- **研究者基地の関連記事**：[関連記事](https://researcher.tw/articles/grad-students-use-ai/)、[関連記事](https://researcher.tw/articles/ai-agent-literature-search/)（中国語・繁体字）
+- **研究者基地の関連記事**：[関連記事](https://researcher.tw/ja/articles/grad-students-use-ai/)、[関連記事](https://researcher.tw/ja/articles/ai-agent-literature-search/)
 
 #### [Paperpile](https://paperpile.com/)
 

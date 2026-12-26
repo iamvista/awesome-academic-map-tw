@@ -22,7 +22,7 @@
 |---|---|
 | リソースの推薦、誤りの報告 | GitHub の Issue フォームからお送りください。[参加方法](CONTRIBUTING.md)をご覧ください |
 | 講演・企業研修のご依頼 | https://www.vista.tw/speaking |
-| 大学・研究機関からのご依頼 | https://researcher.tw/services/ |
+| 大学・研究機関からのご依頼 | https://researcher.tw/ja/services/ |
 | 取材、書籍のライセンス、その他のご協力 | iamvista@gmail.com までメールでご連絡ください |
 | 近況を知る | ニュースレター（中国語）https://iamvista.substack.com/ |
 
@@ -32,5 +32,5 @@
 
 - プロフィールと経歴（中国語）：https://www.vista.tw/about
 - 長編の自己紹介（中国語）：https://vistacheng.com/about/
-- 大学・研究機関での授業記録（中国語）：https://researcher.tw/talks/
+- 大学・研究機関での授業記録：https://researcher.tw/ja/talks/
 - 著書一覧：https://www.vista.tw/books
