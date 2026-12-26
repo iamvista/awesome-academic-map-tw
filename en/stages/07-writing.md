@@ -2,7 +2,7 @@
 
 # Stage 07 · Writing and Revising: Getting Words Down, Making Them Better
 
-> This is an English translation of the [Traditional Chinese original](../../stages/07-writing.md). The map was written for graduate students and researchers in Taiwan; most linked articles, free courses, tools and handbooks are in Traditional Chinese.
+> This is an English translation of the [Traditional Chinese original](../../stages/07-writing.md). The map was written for graduate students and researchers in Taiwan; Researcher Base links go to its English pages where they exist; links marked *(in Chinese)*, such as the free courses and handbooks, lead to Traditional Chinese content.
 
 > **What this stage solves**: Getting past the opening paragraph, setting a writing schedule, and using AI to revise your draft rather than replace it.
 >
@@ -12,15 +12,15 @@
 
 ## Read first (all free)
 
-- 📄 [Writing a Thesis with Claude: Which of the Eight Parts Can Be Handed to AI](https://researcher.tw/articles/claude-thesis-writing/) *(in Chinese)*
-- 📄 [Why Does AI Fabricate References? 120 Test Runs](https://researcher.tw/articles/ai-research-prompt-tested/) *(in Chinese)*
-- 📄 [The "AI Flavor" in Academic Writing](https://researcher.tw/articles/ai-flavor-academic-writing/) *(in Chinese)*
-- 📄 [Good Papers Begin Before You Write: A Writing Lesson for Graduate Students from a Nature Editor](https://researcher.tw/articles/first-class-paper-nature-editor/) *(in Chinese)*
-- 📄 [What Should a Thesis Abstract Actually Say?](https://researcher.tw/articles/abstract-writing-guide/) *(in Chinese)*
-- 📄 [When Your Thesis Stalls Before You Even Begin](https://researcher.tw/articles/thesis-daily-five-habits/) *(in Chinese)*
-- 📄 [A Recovery Guide for Thesis Procrastination](https://researcher.tw/articles/thesis-procrastination-treatment/) *(in Chinese)*
-- 📄 [Weak English as a Grad Student? How to Catch Up](https://researcher.tw/articles/academic-english-for-grad-students/) *(in Chinese)*
-- 📄 [How Grad Students Can Take Stock at Term's End: Ten Methods from the Animation *Who Is in Your Right Column*](https://researcher.tw/articles/grad-term-end-review/) *(in Chinese)*
+- 📄 [Writing a Thesis with Claude: Which of the Eight Parts Can Be Handed to AI](https://researcher.tw/en/articles/claude-thesis-writing/)
+- 📄 [Why Does AI Fabricate References? 120 Test Runs](https://researcher.tw/en/articles/ai-research-prompt-tested/)
+- 📄 [The "AI Flavor" in Academic Writing](https://researcher.tw/en/articles/ai-flavor-academic-writing/)
+- 📄 [Good Papers Begin Before You Write: A Writing Lesson for Graduate Students from a Nature Editor](https://researcher.tw/en/articles/first-class-paper-nature-editor/)
+- 📄 [What Should a Thesis Abstract Actually Say?](https://researcher.tw/en/articles/abstract-writing-guide/)
+- 📄 [When Your Thesis Stalls Before You Even Begin](https://researcher.tw/en/articles/thesis-daily-five-habits/)
+- 📄 [A Recovery Guide for Thesis Procrastination](https://researcher.tw/en/articles/thesis-procrastination-treatment/)
+- 📄 [Weak English as a Grad Student? How to Catch Up](https://researcher.tw/en/articles/academic-english-for-grad-students/)
+- 📄 [How Grad Students Can Take Stock at Term's End: Ten Methods from the Animation *Who Is in Your Right Column*](https://researcher.tw/en/articles/grad-term-end-review/)
 - 🎓 Free online course *Hold Your Ground in Writing* (寫得住) (4 chapters, 11 units): [Start the course](https://share.minicoursegenerator.com/-25215910). The real reason you are stuck on the first paragraph; three levels for having AI revise your draft instead of replacing it; and using a reviewer's three questions to reject your own manuscript once before you submit. *(in Chinese)*
 - 🎬 Video: [When Your Thesis Stalls Before You Even Begin](https://www.youtube.com/watch?v=tlhpwe9_YI0) *(in Chinese)*
 - 🖥️ Teaching slides: [What Should a Thesis Abstract Actually Say?](https://deck.researcher.tw/decks/abstract-writing-guide/) *(in Chinese)*
@@ -33,13 +33,13 @@
 
 They run in your browser; no sign-up needed. (by the maintainer)
 
-- 🏠 [Thesis Backward Planner](https://researcher.tw/tools/thesis-planner/) (論文倒推排程): Works backward from your defense date to show how many words to write this week. Enter your defense date, your department's deadline and the progress on each chapter, and it works backward to a completion date for each chapter and a weekly word count. Log your progress once a week and it uses your actual pace to tell you whether you will make it. Exports to a calendar. *(in Chinese)*
+- 🏠 [Thesis Backward Planner](https://researcher.tw/en/tools/thesis-planner/) (論文倒推排程): Works backward from your defense date to show how many words to write this week. Enter your defense date, your department's deadline and the progress on each chapter, and it works backward to a completion date for each chapter and a weekly word count. Log your progress once a week and it uses your actual pace to tell you whether you will make it. Exports to a calendar.
 
 ### External tools: Writing and editing (9 items)
 
 Turning analysis results into prose others can read. Academic English has its own register, which general grammar checkers do not handle.
 
-Filterable online version (free, open-source, Chinese-language): [Researcher Base Resource Library](https://researcher.tw/resources/#stage-writing-and-editing) *(in Chinese)*
+Filterable online version (free, open-source, Chinese-language): [Researcher Base Resource Library](https://researcher.tw/en/resources/#stage-writing-and-editing)
 
 #### [Overleaf](https://www.overleaf.com/)
 

@@ -2,7 +2,7 @@
 
 # ステージ 07｜執筆と推敲：書き出し、書き直す
 
-> 本ページは[繁体字中国語の原文](../../stages/07-writing.md)の日本語訳です。このマップは台湾の大学院生と研究者向けに作られており、リンク先の記事・無料講座・ツール・ハンドブックの多くは繁体字中国語です。
+> 本ページは[繁体字中国語の原文](../../stages/07-writing.md)の日本語訳です。このマップは台湾の大学院生と研究者向けに作られており、研究者基地へのリンクは日本語版があるページでは日本語版につながり、無料講座やハンドブックなど（中国語・繁体字）と記したリンク先は繁体字中国語です。
 
 > **このステージで解決すること**：書き出しの一段落を乗り越え、執筆の進捗を組み立て、AI には原稿を直させても、あなたの原稿と差し替えさせないようにします。
 >
@@ -12,15 +12,15 @@
 
 ## まず読む（すべて無料）
 
-- 📄 [Claude で論文を書く：8 つの工程のうち AI に任せてよいもの](https://researcher.tw/articles/claude-thesis-writing/)（中国語・繁体字）
-- 📄 [AI はなぜ存在しない文献を作り出すのか？ 120 回の実測](https://researcher.tw/articles/ai-research-prompt-tested/)（中国語・繁体字）
-- 📄 [学術文章の「AI くささ」](https://researcher.tw/articles/ai-flavor-academic-writing/)（中国語・繁体字）
-- 📄 [よい論文は書き始める前に始まっている：Nature の編集者が大学院生に贈る論文執筆の授業](https://researcher.tw/articles/first-class-paper-nature-editor/)（中国語・繁体字）
-- 📄 [論文の要旨には結局何を書くのか](https://researcher.tw/articles/abstract-writing-guide/)（中国語・繁体字）
-- 📄 [論文が「起動」の瞬間で止まってしまう](https://researcher.tw/articles/thesis-daily-five-habits/)（中国語・繁体字）
-- 📄 [論文執筆の先延ばし症のためのセルフケアガイド](https://researcher.tw/articles/thesis-procrastination-treatment/)（中国語・繁体字）
-- 📄 [英語が苦手な大学院生が外国語力を追いつかせるには](https://researcher.tw/articles/academic-english-for-grad-students/)（中国語・繁体字）
-- 📄 [大学院生の学期末の棚卸し：アニメ〈あなたの右の欄には誰がいる〉の十の方法](https://researcher.tw/articles/grad-term-end-review/)（中国語・繁体字）
+- 📄 [Claude で論文を書く：8 つの工程のうち AI に任せてよいもの](https://researcher.tw/ja/articles/claude-thesis-writing/)
+- 📄 [AI はなぜ存在しない文献を作り出すのか？ 120 回の実測](https://researcher.tw/ja/articles/ai-research-prompt-tested/)
+- 📄 [学術文章の「AI くささ」](https://researcher.tw/ja/articles/ai-flavor-academic-writing/)
+- 📄 [よい論文は書き始める前に始まっている：Nature の編集者が大学院生に贈る論文執筆の授業](https://researcher.tw/ja/articles/first-class-paper-nature-editor/)
+- 📄 [論文の要旨には結局何を書くのか](https://researcher.tw/ja/articles/abstract-writing-guide/)
+- 📄 [論文が「起動」の瞬間で止まってしまう](https://researcher.tw/ja/articles/thesis-daily-five-habits/)
+- 📄 [論文執筆の先延ばし症のためのセルフケアガイド](https://researcher.tw/ja/articles/thesis-procrastination-treatment/)
+- 📄 [英語が苦手な大学院生が外国語力を追いつかせるには](https://researcher.tw/ja/articles/academic-english-for-grad-students/)
+- 📄 [大学院生の学期末の棚卸し：アニメ〈あなたの右の欄には誰がいる〉の十の方法](https://researcher.tw/ja/articles/grad-term-end-review/)
 - 🎓 無料オンライン講座〈書き抜く〉（寫得住）（全 4 章・11 ユニット）：[受講する](https://share.minicoursegenerator.com/-25215910)。最初の一段落で止まってしまう本当の理由、AI に原稿を「直させる」ための 3 つのレベル（別の原稿に入れ替えさせない）、そして査読者の 3 つの問いを使い、投稿前に自分で一度不採択の判定を下してみる方法を扱います。（中国語・繁体字）
 - 🎬 動画：[論文が「起動」の瞬間で止まってしまう](https://www.youtube.com/watch?v=tlhpwe9_YI0)（中国語・繁体字）
 - 🖥️ 授業スライド：[論文の要旨には結局何を書くのか](https://deck.researcher.tw/decks/abstract-writing-guide/)（中国語・繁体字）
@@ -33,13 +33,13 @@
 
 ブラウザ上で動作し、登録は不要です。（作者制作）
 
-- 🏠 [論文逆算スケジューラー（論文倒推排程）](https://researcher.tw/tools/thesis-planner/)：口頭試問の日から逆算して、今週どれだけ書くべきかを出します。口頭試問の日付、学科の締め切り、各章の進捗を入力すると、各章の完成日と週ごとに書くべき文字数を逆算します。週に一度進捗を記録すれば、実際のペースから間に合うかどうかを計算し、カレンダーに書き出せます。（中国語・繁体字）
+- 🏠 [論文逆算スケジューラー（論文倒推排程）](https://researcher.tw/ja/tools/thesis-planner/)：口頭試問の日から逆算して、今週どれだけ書くべきかを出します。口頭試問の日付、学科の締め切り、各章の進捗を入力すると、各章の完成日と週ごとに書くべき文字数を逆算します。週に一度進捗を記録すれば、実際のペースから間に合うかどうかを計算し、カレンダーに書き出せます。
 
 ### 外部ツール：執筆と推敲（9 件）
 
 分析結果を、他の人が読み通せる文章にします。学術英語には独自のレジスターがあり、一般的な文法チェックツールでは対応しきれません。
 
-無料・オープンソース・中国語対応で絞り込めるオンライン版：[研究者基地リソースライブラリ](https://researcher.tw/resources/#stage-writing-and-editing)（中国語・繁体字）
+無料・オープンソース・中国語対応で絞り込めるオンライン版：[研究者基地リソースライブラリ](https://researcher.tw/ja/resources/#stage-writing-and-editing)
 
 #### [Overleaf](https://www.overleaf.com/)
 

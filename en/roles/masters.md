@@ -2,7 +2,7 @@
 
 # A Route for Master's Students
 
-> This is an English translation of the [Traditional Chinese original](../../roles/masters.md). The map was written for graduate students and researchers in Taiwan; most linked articles, free courses, tools and handbooks are in Traditional Chinese.
+> This is an English translation of the [Traditional Chinese original](../../roles/masters.md). The map was written for graduate students and researchers in Taiwan; Researcher Base links go to its English pages where they exist; links marked *(in Chinese)*, such as the free courses and handbooks, lead to Traditional Chinese content.
 
 **You might be**: writing a degree thesis for the first time, and often stuck on choosing a topic, literature you can't finish reading, and the oral defense.
 

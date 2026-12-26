@@ -2,7 +2,7 @@
 
 # ステージ 02｜文献を探す：キーワードから引用ネットワークへ
 
-> 本ページは[繁体字中国語の原文](../../stages/02-find-literature.md)の日本語訳です。このマップは台湾の大学院生と研究者向けに作られており、リンク先の記事・無料講座・ツール・ハンドブックの多くは繁体字中国語です。
+> 本ページは[繁体字中国語の原文](../../stages/02-find-literature.md)の日本語訳です。このマップは台湾の大学院生と研究者向けに作られており、研究者基地へのリンクは日本語版があるページでは日本語版につながり、無料講座やハンドブックなど（中国語・繁体字）と記したリンク先は繁体字中国語です。
 
 > **このステージで解決すること**：研究課題を検索式に分解し、2 種類以上の情報源で調べたうえで、引用ネットワークをたどって鍵となる文献を見つけます。
 >
@@ -12,23 +12,23 @@
 
 ## ここでつまずいていませんか
 
-研究者基地の[論文つまずきマップ](https://researcher.tw/thesis-map/)（中国語・繁体字）からの抜粋です。どの項目にも、有料の資源を一切使わず、今日からできる最初の一歩があります。
+研究者基地の[論文つまずきマップ](https://researcher.tw/ja/thesis-map/)からの抜粋です。どの項目にも、有料の資源を一切使わず、今日からできる最初の一歩があります。
 
 ### 「キーワードで検索すると、数万件ヒットするか、ゼロ件になるかのどちらかです。」
 
 - **本当の問題**：同義語を展開していないか、一度に条件を詰め込みすぎています。
 - **今日の最初の一歩**：研究課題を 2〜3 個の概念に分け、概念ごとに中国語と英語の同義語を挙げます。同じ概念の中は OR でつなぎ、概念どうしの間だけ AND でつなぎます。
-- [つまずきマップで詳しい説明を見る](https://researcher.tw/thesis-map/#search-keywords)（中国語・繁体字）
+- [つまずきマップで詳しい説明を見る](https://researcher.tw/ja/thesis-map/#search-keywords)
 
 ## まず読む（すべて無料）
 
-- 📄 [文献とは何か](https://researcher.tw/articles/what-is-literature/)（中国語・繁体字）
-- 📄 [AI で文献を探すとき、「10 本ください」と頼むのはやめよう](https://researcher.tw/articles/ai-literature-exploration-five-steps/)（中国語・繁体字）
-- 📄 [文献探索にこそ AI エージェントを使うべき理由](https://researcher.tw/articles/ai-agent-literature-search/)（中国語・繁体字）
-- 📄 [Research Rabbit の使い方](https://researcher.tw/articles/research-rabbit-guide/)（中国語・繁体字）
-- 📄 [Publish or Perish の使い方](https://researcher.tw/articles/publish-or-perish-guide/)（中国語・繁体字）
-- 📄 [大学院生の本は、買うべきか借りるべきか](https://researcher.tw/articles/buy-or-borrow-academic-books/)（中国語・繁体字）
-- 📄 [Muse に毎日学術論文を集めてもらい、Obsidian に保存する方法](https://researcher.tw/articles/daily-academic-papers-obsidian/)（中国語・繁体字）
+- 📄 [文献とは何か](https://researcher.tw/ja/articles/what-is-literature/)
+- 📄 [AI で文献を探すとき、「10 本ください」と頼むのはやめよう](https://researcher.tw/ja/articles/ai-literature-exploration-five-steps/)
+- 📄 [文献探索にこそ AI エージェントを使うべき理由](https://researcher.tw/ja/articles/ai-agent-literature-search/)
+- 📄 [Research Rabbit の使い方](https://researcher.tw/ja/articles/research-rabbit-guide/)
+- 📄 [Publish or Perish の使い方](https://researcher.tw/ja/articles/publish-or-perish-guide/)
+- 📄 [大学院生の本は、買うべきか借りるべきか](https://researcher.tw/ja/articles/buy-or-borrow-academic-books/)
+- 📄 [Muse に毎日学術論文を集めてもらい、Obsidian に保存する方法](https://researcher.tw/ja/articles/daily-academic-papers-obsidian/)
 - 🎬 動画：[AI で文献を探すとき「10 本ください」と頼むのはやめよう](https://www.youtube.com/watch?v=IC7ZZ9wDJu4)（中国語・繁体字）
 - 🖥️ 授業スライド：[文献とは何か](https://deck.researcher.tw/decks/what-is-literature/)（中国語・繁体字）
 - 🖥️ 授業スライド：[ゼロから作る文献検索スキル](https://deck.researcher.tw/decks/lit-search-skill/)（中国語・繁体字）
@@ -39,7 +39,7 @@
 
 漠然とした思いつきから、根拠のある文献リストまで。キーワード検索は出発点にすぎず、鍵となる文献は引用ネットワークを見て初めて分かります。
 
-無料・オープンソース・中国語対応で絞り込めるオンライン版：[研究者基地リソースライブラリ](https://researcher.tw/resources/#stage-find-literature)（中国語・繁体字）
+無料・オープンソース・中国語対応で絞り込めるオンライン版：[研究者基地リソースライブラリ](https://researcher.tw/ja/resources/#stage-find-literature)
 
 #### [Google Scholar](https://scholar.google.com/)
 
@@ -47,7 +47,7 @@
 - **使いどころ**：新しいテーマに取りかかったばかりで、すでに誰かが研究しているかをまず知りたいとき
 - **料金**：無料｜中国語文献
 - **注意点**：無料の学術検索としては最も対象範囲が広く、中国語・英語の学術誌、学位論文、書籍の章、学会論文を収録しています。欠点は収録基準が緩く、ハゲタカジャーナルも検索結果に出てくることです。情報源の信頼性は自分で判断してください。
-- **研究者基地の関連記事**：[関連記事](https://researcher.tw/articles/publish-or-perish-guide/)（中国語・繁体字）
+- **研究者基地の関連記事**：[関連記事](https://researcher.tw/ja/articles/publish-or-perish-guide/)
 
 #### [Semantic Scholar](https://www.semanticscholar.org/)
 
@@ -55,7 +55,7 @@
 - **使いどころ**：ある分野で誰が誰を引用しているか、どの論文が鍵となるかをすばやく把握したいとき
 - **料金**：無料｜オープン API
 - **注意点**：Allen Institute for AI が運営しており、検索に加えて、引用グラフ、影響力のある引用の表示、TLDR 要約を提供します。オープン API があるため、多くの学術 AI ツールのデータ源にもなっています。
-- **研究者基地の関連記事**：[関連記事](https://researcher.tw/articles/ai-agent-literature-search/)（中国語・繁体字）
+- **研究者基地の関連記事**：[関連記事](https://researcher.tw/ja/articles/ai-agent-literature-search/)
 
 #### [OpenAlex](https://openalex.org/)
 
@@ -63,7 +63,7 @@
 - **使いどころ**：計量書誌学的な分析をしたいとき、またはプログラムで文献データをまとめて取得したいとき
 - **料金**：無料｜オープンソース、オープン API
 - **注意点**：2 億件を超える学術成果を収録するオープンデータベースで、著者、機関、学術誌、主題がすべて関連グラフとして構築されています。API キーなしで呼び出せます。社会科学や教育分野のカバー率は、特に試してみる価値があります。
-- **研究者基地の関連記事**：[関連記事](https://researcher.tw/articles/publish-or-perish-guide/)（中国語・繁体字）
+- **研究者基地の関連記事**：[関連記事](https://researcher.tw/ja/articles/publish-or-perish-guide/)
 
 #### [Publish or Perish](https://harzing.com/resources/publish-or-perish)
 
@@ -71,7 +71,7 @@
 - **使いどころ**：テーマがすでに研究されているかを確認したいとき、候補の学術誌を比較したいとき、ある研究者について説明のつく引用指標を算出したいとき
 - **料金**：無料
 - **注意点**：Anne-Wil Harzing が開発した無料のデスクトップソフトです。自らデータを保持せず、クエリを Google Scholar、Crossref、OpenAlex、Scopus など 9 つの情報源に送り、取得した書誌データを 1 件ずつチェックできる表に展開して、h 指数などの引用指標をその場で計算します。リストは編集できるため、数字はあなたの判断で決まります。報告する前に必ずデータをクリーニングしてください。
-- **研究者基地の関連記事**：[関連記事](https://researcher.tw/articles/publish-or-perish-guide/)（中国語・繁体字）
+- **研究者基地の関連記事**：[関連記事](https://researcher.tw/ja/articles/publish-or-perish-guide/)
 
 #### [Connected Papers](https://www.connectedpapers.com/)
 
@@ -86,7 +86,7 @@
 - **使いどころ**：論文執筆が 1 年がかりで、出たばかりの関連研究を追い続ける必要があるとき
 - **料金**：無料＋有料｜Zotero 連携
 - **注意点**：文献レビューを一回きりの作業から購読型に変えます。コレクションを作ると、同じ著者や同じテーマの新しい論文を継続的に通知してくれます。Zotero からインポートできますが、現状は一方向の手動同期のみです。長期にわたって 1 つの研究テーマを育てる用途に向いています。
-- **研究者基地の関連記事**：[関連記事](https://researcher.tw/articles/research-rabbit-guide/)（中国語・繁体字）
+- **研究者基地の関連記事**：[関連記事](https://researcher.tw/ja/articles/research-rabbit-guide/)
 
 #### [Elicit](https://elicit.com/)
 
@@ -108,7 +108,7 @@
 - **使いどころ**：キーワードをひと通り試しても、適切な文献が見つからないとき
 - **料金**：無料＋有料｜AI 搭載
 - **注意点**：即答を目指さず、数分かけて検索戦略を繰り返し改善し、検索の網羅度の推定値も報告します。ニッチなテーマや分野をまたぐテーマでは、通常のキーワード検索より明らかにヒット率が高くなります。
-- **研究者基地の関連記事**：[関連記事](https://researcher.tw/articles/ai-agent-literature-search/)（中国語・繁体字）
+- **研究者基地の関連記事**：[関連記事](https://researcher.tw/ja/articles/ai-agent-literature-search/)
 
 #### [STORM](https://storm.genie.stanford.edu/)
 

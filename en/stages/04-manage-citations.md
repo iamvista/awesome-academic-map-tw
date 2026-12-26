@@ -2,7 +2,7 @@
 
 # Stage 04 · Managing References and Citations: Let the Bibliography Build Itself
 
-> This is an English translation of the [Traditional Chinese original](../../stages/04-manage-citations.md). The map was written for graduate students and researchers in Taiwan; most linked articles, free courses, tools and handbooks are in Traditional Chinese.
+> This is an English translation of the [Traditional Chinese original](../../stages/04-manage-citations.md). The map was written for graduate students and researchers in Taiwan; Researcher Base links go to its English pages where they exist; links marked *(in Chinese)*, such as the free courses and handbooks, lead to Traditional Chinese content.
 
 > **What this stage solves**: Using a reference manager to collect literature, annotate it, and insert citations in Word, so that the last mile does not mean staying up all night formatting the reference list.
 >
@@ -12,20 +12,20 @@
 
 ## You might be stuck here
 
-From the [Thesis Stuck-Point Map](https://researcher.tw/thesis-map/) (論文卡關地圖) on Researcher Base *(in Chinese)*. Every item comes with a first step you can take today that needs no paid resources.
+From the [Thesis Stuck-Point Map](https://researcher.tw/en/thesis-map/) (論文卡關地圖) on Researcher Base. Every item comes with a first step you can take today that needs no paid resources.
 
 ### "I'm afraid AI will give me references I can't find, or put words in my thesis that the author never said."
 
 - **What's really going on**: Treating the AI's output as the literature itself, rather than as leads that still need verifying.
 - **One step for today**: Paste every quoted sentence in the AI's output back into the full text of the original and search for it. If it cannot be found, it is not from the original.
-- [See the full explanation in the Stuck-Point Map](https://researcher.tw/thesis-map/#fake-citation) *(in Chinese)*
+- [See the full explanation in the Stuck-Point Map](https://researcher.tw/en/thesis-map/#fake-citation)
 
 ## Read first (all free)
 
-- 📄 [Stop Drowning in Literature: Getting Started with Zotero](https://researcher.tw/articles/zotero-beginner-guide/) *(in Chinese)*
-- 📄 [A Complete Guide to Zotero MCP](https://researcher.tw/articles/zotero-mcp-guide/) *(in Chinese)*
-- 📄 [Checking Footnotes Until Your Eyes Give Out?](https://researcher.tw/articles/thesis-citation-workflow/) *(in Chinese)*
-- 📄 [You Don't Have to Memorize APA and MLA Formats](https://researcher.tw/articles/apa-mla-citation-tools/) *(in Chinese)*
+- 📄 [Stop Drowning in Literature: Getting Started with Zotero](https://researcher.tw/en/articles/zotero-beginner-guide/)
+- 📄 [A Complete Guide to Zotero MCP](https://researcher.tw/en/articles/zotero-mcp-guide/)
+- 📄 [Checking Footnotes Until Your Eyes Give Out?](https://researcher.tw/en/articles/thesis-citation-workflow/)
+- 📄 [You Don't Have to Memorize APA and MLA Formats](https://researcher.tw/en/articles/apa-mla-citation-tools/)
 - 🖥️ Teaching slides: [PaperBrain](https://deck.researcher.tw/decks/paperbrain/) *(in Chinese)*
 
 ## Tools you can use
@@ -34,7 +34,7 @@ From the [Thesis Stuck-Point Map](https://researcher.tw/thesis-map/) (論文卡�
 
 Your reference manager decides whether you stay up all night formatting the reference list in the last stretch of writing, and whether the things you cite actually exist.
 
-Filterable online version (free, open-source, Chinese-language): [Researcher Base Resource Library](https://researcher.tw/resources/#stage-manage-citations) *(in Chinese)*
+Filterable online version (free, open-source, Chinese-language): [Researcher Base Resource Library](https://researcher.tw/en/resources/#stage-manage-citations)
 
 #### [Zotero](https://www.zotero.org/)
 
@@ -42,7 +42,7 @@ Filterable online version (free, open-source, Chinese-language): [Researcher Bas
 - **When to use it**: You are building your own library for the first time, or want to stop formatting references by hand
 - **Pricing**: Free + paid | Open-source, Chinese interface, works offline
 - **Caveats**: Capture bibliographic data and full-text attachments from the browser in one click, then insert citations directly in Word or Google Docs while you write and generate the reference list automatically. It is free and open-source, and your data can be fully exported, so you are not locked in to a single vendor.
-- **Related Researcher Base articles**: [Further reading](https://researcher.tw/articles/zotero-beginner-guide/), [Further reading](https://researcher.tw/articles/zotero-mcp-guide/), [Further reading](https://researcher.tw/articles/research-hq-dashboard-build/), [Further reading](https://researcher.tw/articles/publish-or-perish-guide/), [Further reading](https://researcher.tw/articles/apa-mla-citation-tools/), [Further reading](https://researcher.tw/articles/thesis-citation-workflow/) *(in Chinese)*
+- **Related Researcher Base articles**: [Further reading](https://researcher.tw/en/articles/zotero-beginner-guide/), [Further reading](https://researcher.tw/en/articles/zotero-mcp-guide/), [Further reading](https://researcher.tw/en/articles/research-hq-dashboard-build/), [Further reading](https://researcher.tw/en/articles/publish-or-perish-guide/), [Further reading](https://researcher.tw/en/articles/apa-mla-citation-tools/), [Further reading](https://researcher.tw/en/articles/thesis-citation-workflow/)
 
 #### [Zotero MCP](https://github.com/54yyyu/zotero-mcp)
 
@@ -50,7 +50,7 @@ Filterable online version (free, open-source, Chinese-language): [Researcher Bas
 - **When to use it**: You want the AI to answer questions about your own library, rather than searching the web at random
 - **Pricing**: Free | Open-source, connects to Zotero, AI-powered
 - **Caveats**: Connects Zotero to an AI assistant that supports MCP, so you can query bibliographic data, read full text and organize annotations in natural language, without copying and pasting paper by paper. Installation requires turning on Zotero's local API switch.
-- **Related Researcher Base articles**: [Further reading](https://researcher.tw/articles/zotero-mcp-guide/) *(in Chinese)*
+- **Related Researcher Base articles**: [Further reading](https://researcher.tw/en/articles/zotero-mcp-guide/)
 
 #### [Mendeley](https://www.mendeley.com/)
 
@@ -86,7 +86,7 @@ Filterable online version (free, open-source, Chinese-language): [Researcher Bas
 - **When to use it**: A final reliability check of your references before submission
 - **Pricing**: Free
 - **Caveats**: A public database of retracted papers worldwide, with the reasons and dates of retraction. Scan your reference list once before you send it out, to avoid the serious mistake of citing research that has already been withdrawn. The data are also openly available from Crossref through a REST API and a CSV file, so you can match the DOIs of a whole reference list in one batch.
-- **Related Researcher Base articles**: [Further reading](https://researcher.tw/articles/grad-students-use-ai/) *(in Chinese)*
+- **Related Researcher Base articles**: [Further reading](https://researcher.tw/en/articles/grad-students-use-ai/)
 
 #### [Crossref](https://www.crossref.org/)
 
@@ -94,7 +94,7 @@ Filterable online version (free, open-source, Chinese-language): [Researcher Bas
 - **When to use it**: You suspect that AI-generated references include fake ones and need to verify them one by one
 - **Pricing**: Free | Open API
 - **Caveats**: The official registry and lookup source for journal article DOIs, which you can use to verify entry by entry whether a reference really exists. Any reference list that AI has helped organize must be checked against this.
-- **Related Researcher Base articles**: [Further reading](https://researcher.tw/articles/grad-students-use-ai/), [Further reading](https://researcher.tw/articles/ai-agent-literature-search/) *(in Chinese)*
+- **Related Researcher Base articles**: [Further reading](https://researcher.tw/en/articles/grad-students-use-ai/), [Further reading](https://researcher.tw/en/articles/ai-agent-literature-search/)
 
 #### [Paperpile](https://paperpile.com/)
 

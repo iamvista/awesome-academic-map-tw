@@ -45,7 +45,7 @@
 
 ## 数据从哪里来
 
-`data/` 底下除了 `curated.json` 以外，都是从研究者基地（researcher.tw）同步过来的快照，由维护者更新。工具信息的更正请开 issue，维护者会改正数据源后重新同步，两边才不会不一致。
+`data/` 底下除了 `curated.json` 与 `translated-pages.json` 以外，都是从研究者基地（researcher.tw）同步过来的快照，由维护者更新。`translated-pages.json` 记录研究者基地哪些页面有英文版、日文版，由 `node scripts/check-translations.mjs` 实测产生，英日译文会依它连到同语言页面。工具信息的更正请开 issue，维护者会改正数据源后重新同步，两边才不会不一致。
 
 `stages/`、`roles/`、`RESOURCES.md`、`HANDBOOKS.md` 由 `node scripts/build.mjs` 产生，请不要直接修改这些文件。
 

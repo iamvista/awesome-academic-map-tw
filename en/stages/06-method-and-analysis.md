@@ -2,7 +2,7 @@
 
 # Stage 06 · Research Design and Data Analysis: Aligning Questions, Data, and Analysis
 
-> This is an English translation of the [Traditional Chinese original](../../stages/06-method-and-analysis.md). The map was written for graduate students and researchers in Taiwan; most linked articles, free courses, tools and handbooks are in Traditional Chinese.
+> This is an English translation of the [Traditional Chinese original](../../stages/06-method-and-analysis.md). The map was written for graduate students and researchers in Taiwan; Researcher Base links go to its English pages where they exist; links marked *(in Chinese)*, such as the free courses and handbooks, lead to Traditional Chinese content.
 
 > **What this stage solves**: Making sure your research questions, data, analytic methods and conclusions line up with one another, that your analysis is reproducible, and that your figures are readable.
 >
@@ -12,25 +12,25 @@
 
 ## You might be stuck here
 
-From the [Thesis Stuck-Point Map](https://researcher.tw/thesis-map/) (論文卡關地圖) on Researcher Base *(in Chinese)*. Every item comes with a first step you can take today that needs no paid resources.
+From the [Thesis Stuck-Point Map](https://researcher.tw/en/thesis-map/) (論文卡關地圖) on Researcher Base. Every item comes with a first step you can take today that needs no paid resources.
 
 ### "I have a mountain of interview transcripts and don't know how to start coding."
 
 - **What's really going on**: You are trying to find the themes in one pass and skipping descriptive, segment-by-segment work.
 - **One step for today**: First de-identify the transcripts (names, school names, job titles that point to a specific person). Then pick the richest transcript and, segment by segment, write only what each segment is saying, setting theory aside for now.
-- [See the full explanation in the Stuck-Point Map](https://researcher.tw/thesis-map/#coding-start) *(in Chinese)*
+- [See the full explanation in the Stuck-Point Map](https://researcher.tw/en/thesis-map/#coding-start)
 
 ### "I'm not sure my research method can answer my research question."
 
 - **What's really going on**: There is a missing link between the research question and the data and analytic method.
 - **One step for today**: For each research question, write down which data, which analysis, and which kind of conclusion it leads to. Wherever the mapping breaks, you have found a gap.
-- [See the full explanation in the Stuck-Point Map](https://researcher.tw/thesis-map/#design-mismatch) *(in Chinese)*
+- [See the full explanation in the Stuck-Point Map](https://researcher.tw/en/thesis-map/#design-mismatch)
 
 ## Read first (all free)
 
-- 📄 [Asking AI to Check a Questionnaire Gave Three Different Results in Three Runs](https://researcher.tw/articles/ai-survey-interview-check/) *(in Chinese)*
-- 📄 [How to Use JASP](https://researcher.tw/articles/jasp-statistics-guide/) *(in Chinese)*
-- 📄 [An Introduction to Vibe Coding for Graduate Students and University Faculty](https://researcher.tw/articles/vibe-coding-research-tools/) *(in Chinese)*
+- 📄 [Asking AI to Check a Questionnaire Gave Three Different Results in Three Runs](https://researcher.tw/en/articles/ai-survey-interview-check/)
+- 📄 [How to Use JASP](https://researcher.tw/en/articles/jasp-statistics-guide/)
+- 📄 [An Introduction to Vibe Coding for Graduate Students and University Faculty](https://researcher.tw/en/articles/vibe-coding-research-tools/)
 - 🎓 Free online course *Get It Done* (做得動) (4 chapters, 7 units): [Start the course](https://share.minicoursegenerator.com/-30393949). When the results look wrong, rerunning the analysis is the costliest response. The course covers a diagnostic discipline, a four-stage verification pipeline, and, for qualitative researchers, iterative coding and the red lines of data ethics. *(in Chinese)*
 - 🖥️ Teaching slides: [Let an AI Agent Be Your Research Copilot](https://deck.researcher.tw/decks/research-copilot/) *(in Chinese)*
 
@@ -40,7 +40,7 @@ From the [Thesis Stuck-Point Map](https://researcher.tw/thesis-map/) (論文卡�
 
 Quantitative and qualitative analysis tools, plus the infrastructure that makes research reproducible and able to withstand scrutiny.
 
-Filterable online version (free, open-source, Chinese-language): [Researcher Base Resource Library](https://researcher.tw/resources/#stage-analysis-and-methods) *(in Chinese)*
+Filterable online version (free, open-source, Chinese-language): [Researcher Base Resource Library](https://researcher.tw/en/resources/#stage-analysis-and-methods)
 
 #### [jamovi](https://www.jamovi.org/)
 
@@ -48,7 +48,7 @@ Filterable online version (free, open-source, Chinese-language): [Researcher Bas
 - **When to use it**: Your school has no SPSS license, but your coursework requires running statistics
 - **Pricing**: Free | Open source, works offline
 - **Caveats**: The interface resembles SPSS but is completely free. It runs R underneath, and every analysis shows the corresponding R syntax with one click. A good first choice for self-study in graduate quantitative courses.
-- **Related Researcher Base article**: [Further reading](https://researcher.tw/articles/jasp-statistics-guide/) *(in Chinese)*
+- **Related Researcher Base article**: [Further reading](https://researcher.tw/en/articles/jasp-statistics-guide/)
 
 #### [JASP](https://jasp-stats.org/)
 
@@ -56,7 +56,7 @@ Filterable online version (free, open-source, Chinese-language): [Researcher Bas
 - **When to use it**: A reviewer asks you to add a Bayesian analysis, or you want to save time reformatting tables
 - **Pricing**: Free | Open source, works offline
 - **Caveats**: Developed by a team at the University of Amsterdam. The same dataset can be run with both classical and Bayesian analyses, and the output is already in APA-format tables. It is free and open source, reads SPSS .sav files directly, and its tables can be copied straight into a paper.
-- **Related Researcher Base article**: [Further reading](https://researcher.tw/articles/jasp-statistics-guide/) *(in Chinese)*
+- **Related Researcher Base article**: [Further reading](https://researcher.tw/en/articles/jasp-statistics-guide/)
 
 #### [G*Power](https://www.psychologie.hhu.de/arbeitsgruppen/allgemeine-psychologie-und-arbeitspsychologie/gpower)
 
@@ -64,7 +64,7 @@ Filterable online version (free, open-source, Chinese-language): [Researcher Bas
 - **When to use it**: A defense committee member asks, "How did you arrive at your sample size?"
 - **Pricing**: Free | Works offline
 - **Caveats**: Calculates the minimum sample size a study needs. It can also run a sensitivity analysis in reverse, working out how large an effect your current design can reliably detect, which makes it standard equipment for the methods chapter of a quantitative thesis. Free and lightweight, though the interface looks dated.
-- **Related Researcher Base article**: [Further reading](https://researcher.tw/articles/jasp-statistics-guide/) *(in Chinese)*
+- **Related Researcher Base article**: [Further reading](https://researcher.tw/en/articles/jasp-statistics-guide/)
 
 #### [Taguette](https://www.taguette.org/)
 
@@ -100,7 +100,7 @@ Filterable online version (free, open-source, Chinese-language): [Researcher Bas
 - **When to use it**: You want to strengthen the credibility of your research, or a journal requires a link to open data
 - **Pricing**: Free | Open source
 - **Caveats**: Lets you preregister your study for free, store data and code, and obtain a DOI. More and more journals treat preregistration as a plus, and some even make it a submission requirement.
-- **Related Researcher Base article**: [Further reading](https://researcher.tw/articles/jasp-statistics-guide/) *(in Chinese)*
+- **Related Researcher Base article**: [Further reading](https://researcher.tw/en/articles/jasp-statistics-guide/)
 
 #### [REDCap](https://projectredcap.org/)
 
@@ -127,7 +127,7 @@ Filterable online version (free, open-source, Chinese-language): [Researcher Bas
 
 Finishing the analysis does not mean you are done. Journals want figures people can read and data that can be cited. This section decides whether others can verify your results and whether your data will be reused.
 
-Filterable online version (free, open-source, Chinese-language): [Researcher Base Resource Library](https://researcher.tw/resources/#stage-figures-and-data) *(in Chinese)*
+Filterable online version (free, open-source, Chinese-language): [Researcher Base Resource Library](https://researcher.tw/en/resources/#stage-figures-and-data)
 
 #### [BioRender](https://www.biorender.com/)
 

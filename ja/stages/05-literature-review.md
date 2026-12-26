@@ -2,7 +2,7 @@
 
 # ステージ 05｜文献レビューを書く：要約の羅列から論点へ
 
-> 本ページは[繁体字中国語の原文](../../stages/05-literature-review.md)の日本語訳です。このマップは台湾の大学院生と研究者向けに作られており、リンク先の記事・無料講座・ツール・ハンドブックの多くは繁体字中国語です。
+> 本ページは[繁体字中国語の原文](../../stages/05-literature-review.md)の日本語訳です。このマップは台湾の大学院生と研究者向けに作られており、研究者基地へのリンクは日本語版があるページでは日本語版につながり、無料講座やハンドブックなど（中国語・繁体字）と記したリンク先は繁体字中国語です。
 
 > **このステージで解決すること**：「A さんはこう言い、B さんはこう言い、C さんはこう言う」という並べ書きを、概念を軸に、比較があり、立場のある文献レビューに書き直します。
 >
@@ -12,26 +12,26 @@
 
 ## ここでつまずいていませんか
 
-研究者基地の[論文つまずきマップ](https://researcher.tw/thesis-map/)（中国語・繁体字）からの抜粋です。どの項目にも、有料の資源を一切使わず、今日からできる最初の一歩があります。
+研究者基地の[論文つまずきマップ](https://researcher.tw/ja/thesis-map/)からの抜粋です。どの項目にも、有料の資源を一切使わず、今日からできる最初の一歩があります。
 
 ### 「文献レビューが、論文の要約を一本ずつ並べただけになってしまう」
 
 - **本当の問題**：段落の主語が論点ではなく文献になっています。
 - **今日の最初の一歩**：各段落の冒頭の一文を、自分の主張に書き換えます。たとえば「多くの研究はある関係を支持しているが、対象は特定の集団に偏っている」のようにし、文献は括弧の中に根拠として入れるだけにします。
-- [つまずきマップで詳しい説明を見る](https://researcher.tw/thesis-map/#summary-chain)（中国語・繁体字）
+- [つまずきマップで詳しい説明を見る](https://researcher.tw/ja/thesis-map/#summary-chain)
 
 ### 「文献レビューをどう節に分ければよいかわからない」
 
 - **本当の問題**：自分が答えたい問いではなく、著者順や年代順に並べています。
 - **今日の最初の一歩**：読んだ文献を、どの下位の問いに答えているかで山に分けます。それぞれの山が節の候補になります。どの山にも入らない文献は、そもそも必要ないのではないかと自問してください。
-- [つまずきマップで詳しい説明を見る](https://researcher.tw/thesis-map/#review-structure)（中国語・繁体字）
+- [つまずきマップで詳しい説明を見る](https://researcher.tw/ja/thesis-map/#review-structure)
 
 ## まず読む（すべて無料）
 
-- 📄 [文献レビューとは結局何をするのか](https://researcher.tw/articles/literature-review-guide/)（中国語・繁体字）
-- 📄 [literature review は中国語で何と言うか](https://researcher.tw/articles/literature-review-chinese-terms/)（中国語・繁体字）
-- 📄 [文献レビュー小論：井戸を掘る人の三度の春](https://researcher.tw/articles/literature-review-well-parable/)（中国語・繁体字）
-- 📄 [Claude 向け文献レビュー用プロンプト 10 本](https://researcher.tw/articles/claude-literature-review-prompts/)（中国語・繁体字）
+- 📄 [文献レビューとは結局何をするのか](https://researcher.tw/ja/articles/literature-review-guide/)
+- 📄 [literature review は中国語で何と言うか](https://researcher.tw/ja/articles/literature-review-chinese-terms/)
+- 📄 [文献レビュー小論：井戸を掘る人の三度の春](https://researcher.tw/ja/articles/literature-review-well-parable/)
+- 📄 [Claude 向け文献レビュー用プロンプト 10 本](https://researcher.tw/ja/articles/claude-literature-review-prompts/)
 - 🖥️ 授業スライド：[文献レビューとは結局何をするのか](https://deck.researcher.tw/decks/literature-review-guide/)（中国語・繁体字）
 - 🖥️ 授業スライド：[Literature review は中国語でどう言うか](https://deck.researcher.tw/decks/literature-review-chinese-terms/)（中国語・繁体字）
 
@@ -41,7 +41,7 @@
 
 ブラウザ上で動作し、登録は不要です。（作者制作）
 
-- 🏠 [要約羅列チェッカー（摘要串燒偵測）](https://researcher.tw/tools/summary-chain/)：一本ずつの要約の並びを見つけ、比較のある文献レビューに直すためのツールです。文献レビューの一段落を貼り付けると、1 本の研究をなぞっただけの文と、比較・統合した文を一文ずつ判別して示し、「A さんはこう言い、B さんはこう言い」式の羅列段落や主題文のない段落を見つけて、段落ごとの書き直しの方向を示します。（中国語・繁体字）
+- 🏠 [要約羅列チェッカー（摘要串燒偵測）](https://researcher.tw/ja/tools/summary-chain/)：一本ずつの要約の並びを見つけ、比較のある文献レビューに直すためのツールです。文献レビューの一段落を貼り付けると、1 本の研究をなぞっただけの文と、比較・統合した文を一文ずつ判別して示し、「A さんはこう言い、B さんはこう言い」式の羅列段落や主題文のない段落を見つけて、段落ごとの書き直しの方向を示します。
 
 ### 外部ツール：システマティックレビューとスクリーニング（3 件）
 

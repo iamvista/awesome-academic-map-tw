@@ -2,7 +2,7 @@
 
 # Extension: Researcher Handbooks and Courses (by the Maintainer)
 
-> This is an English translation of the [Traditional Chinese original](../HANDBOOKS.md). The map was written for graduate students and researchers in Taiwan; most linked articles, free courses, tools and handbooks are in Traditional Chinese.
+> This is an English translation of the [Traditional Chinese original](../HANDBOOKS.md). The map was written for graduate students and researchers in Taiwan; Researcher Base links go to its English pages where they exist; links marked *(in Chinese)*, such as the free courses and handbooks, lead to Traditional Chinese content.
 
 > **Conflict-of-interest disclosure**: This page lists paid products and courses made by Vista, the maintainer of this repo and site owner of Researcher Base. They are placed here because they use the same methods as the free content in this repo. That does not mean they are better than other resources, nor are they required to complete the route.
 
@@ -13,7 +13,7 @@ All handbooks are written in Traditional Chinese.
 - AI does not make up content for you; you are responsible for the judgment and for the final text you hand in
 - The prompts have been tested over multiple rounds, and what remains unfixed or untested is written into the known limitations
 
-Prices are as shown on the product pages. You can also read about all the handbooks on the Researcher Base [handbooks page](https://researcher.tw/handbooks/) (in Chinese).
+Prices are as shown on the product pages. You can also read about all the handbooks on the Researcher Base [handbooks page](https://researcher.tw/en/handbooks/).
 
 ## The Eight Handbooks (in Research Workflow Order)
 
@@ -154,7 +154,7 @@ A thesis-writing calendar for master's and doctoral students in Taiwan. For each
   - *Ask Precisely* (問得準), 3 chapters, 8 units: [Start the course](https://share.minicoursegenerator.com/-42501575)
   - *Get It Done* (做得動), 4 chapters, 7 units: [Start the course](https://share.minicoursegenerator.com/-30393949)
   - *Get Accepted* (投得中), 4 chapters, 8 units: [Start the course](https://share.minicoursegenerator.com/-34447573)
-- 🧑‍🏫 **Hands-on Workshop: AI for Academic Research and Writing** (in person, paid): Bring your own topic and draft and work through an Agent workflow once on site. For cohorts and registration, see the [course page](https://researcher.tw/courses/ai-academic-workshop/) (in Chinese).
-- 🏫 **Invitations to teach and speak**: For universities, research institutions and academic units. See the [services page](https://researcher.tw/services/) (in Chinese) for topics and contact details; the teaching slides actually used in past talks are in the [Teaching Slide Library](https://deck.researcher.tw/) (in Chinese).
+- 🧑‍🏫 **Hands-on Workshop: AI for Academic Research and Writing** (in person, paid): Bring your own topic and draft and work through an Agent workflow once on site. For cohorts and registration, see the [course page](https://researcher.tw/en/courses/ai-academic-workshop/).
+- 🏫 **Invitations to teach and speak**: For universities, research institutions and academic units. See the [services page](https://researcher.tw/en/services/) for topics and contact details; the teaching slides actually used in past talks are in the [Teaching Slide Library](https://deck.researcher.tw/) (in Chinese).
 
 [← Back to the overview](README.md)

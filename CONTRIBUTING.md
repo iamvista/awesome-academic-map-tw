@@ -43,7 +43,7 @@
 
 ## 資料從哪裡來
 
-`data/` 底下除了 `curated.json` 以外，都是從研究者基地（researcher.tw）同步過來的快照，由維護者更新。工具資訊的更正請開 issue，維護者會改正資料來源後重新同步，兩邊才不會不一致。
+`data/` 底下除了 `curated.json` 與 `translated-pages.json` 以外，都是從研究者基地（researcher.tw）同步過來的快照，由維護者更新。`translated-pages.json` 記錄研究者基地哪些頁面有英文版、日文版，由 `node scripts/check-translations.mjs` 實測產生，英日譯文會依它連到同語言頁面。工具資訊的更正請開 issue，維護者會改正資料來源後重新同步，兩邊才不會不一致。
 
 `stages/`、`roles/`、`RESOURCES.md`、`HANDBOOKS.md` 由 `node scripts/build.mjs` 產生，請不要直接修改這些檔案。
 

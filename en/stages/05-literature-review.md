@@ -2,7 +2,7 @@
 
 # Stage 05 · Writing the Literature Review: From a Chain of Summaries to an Argument
 
-> This is an English translation of the [Traditional Chinese original](../../stages/05-literature-review.md). The map was written for graduate students and researchers in Taiwan; most linked articles, free courses, tools and handbooks are in Traditional Chinese.
+> This is an English translation of the [Traditional Chinese original](../../stages/05-literature-review.md). The map was written for graduate students and researchers in Taiwan; Researcher Base links go to its English pages where they exist; links marked *(in Chinese)*, such as the free courses and handbooks, lead to Traditional Chinese content.
 
 > **What this stage solves**: Turning "A said this, B said that, C said something else" into a literature review that is organized around concepts, makes comparisons, and takes a position.
 >
@@ -12,26 +12,26 @@
 
 ## You might be stuck here
 
-From the [Thesis Stuck-Point Map](https://researcher.tw/thesis-map/) (論文卡關地圖) on Researcher Base *(in Chinese)*. Every item comes with a first step you can take today that needs no paid resources.
+From the [Thesis Stuck-Point Map](https://researcher.tw/en/thesis-map/) (論文卡關地圖) on Researcher Base. Every item comes with a first step you can take today that needs no paid resources.
 
 ### "My literature review reads like one summary after another."
 
 - **What's really going on**: The subject of each paragraph is a source, not a claim.
 - **One step for today**: Rewrite the first sentence of each paragraph as your own claim, for example "Most studies support a relationship between X and Y, but the samples are concentrated in one group," and put the sources in parentheses as evidence.
-- [See the full explanation in the Stuck-Point Map](https://researcher.tw/thesis-map/#summary-chain) *(in Chinese)*
+- [See the full explanation in the Stuck-Point Map](https://researcher.tw/en/thesis-map/#summary-chain)
 
 ### "I don't know how to divide the literature review into sections."
 
 - **What's really going on**: The sections follow authors or years instead of the question you need to answer.
 - **One step for today**: Sort what you have read into piles by the sub-question each source answers. Each pile is a candidate section. If something fits no pile, ask yourself whether you need it at all.
-- [See the full explanation in the Stuck-Point Map](https://researcher.tw/thesis-map/#review-structure) *(in Chinese)*
+- [See the full explanation in the Stuck-Point Map](https://researcher.tw/en/thesis-map/#review-structure)
 
 ## Read first (all free)
 
-- 📄 [What Is a Literature Review Actually for?](https://researcher.tw/articles/literature-review-guide/) *(in Chinese)*
-- 📄 [How Do You Say "Literature Review" in Chinese?](https://researcher.tw/articles/literature-review-chinese-terms/) *(in Chinese)*
-- 📄 [A Brief Note on Literature Reviews: The Well-Digger's Three Springs](https://researcher.tw/articles/literature-review-well-parable/) *(in Chinese)*
-- 📄 [Ten Claude Prompts for Literature Reviews](https://researcher.tw/articles/claude-literature-review-prompts/) *(in Chinese)*
+- 📄 [What Is a Literature Review Actually for?](https://researcher.tw/en/articles/literature-review-guide/)
+- 📄 [How Do You Say "Literature Review" in Chinese?](https://researcher.tw/en/articles/literature-review-chinese-terms/)
+- 📄 [A Brief Note on Literature Reviews: The Well-Digger's Three Springs](https://researcher.tw/en/articles/literature-review-well-parable/)
+- 📄 [Ten Claude Prompts for Literature Reviews](https://researcher.tw/en/articles/claude-literature-review-prompts/)
 - 🖥️ Teaching slides: [What Is a Literature Review Actually for?](https://deck.researcher.tw/decks/literature-review-guide/) *(in Chinese)*
 - 🖥️ Teaching slides: [How Do You Say "Literature Review" in Chinese?](https://deck.researcher.tw/decks/literature-review-chinese-terms/) *(in Chinese)*
 
@@ -41,7 +41,7 @@ From the [Thesis Stuck-Point Map](https://researcher.tw/thesis-map/) (論文卡�
 
 They run in your browser; no sign-up needed. (by the maintainer)
 
-- 🏠 [Summary-Chain Detector](https://researcher.tw/tools/summary-chain/) (摘要串燒偵測): Finds paragraphs that are one summary after another so you can turn them into a literature review that compares sources. Paste in a passage of your literature review and it marks, sentence by sentence, which sentences merely paraphrase a single study and which compare or synthesize. It flags "A said, B said, C said" chains and paragraphs with no topic sentence, and suggests a direction for rewriting each paragraph. *(in Chinese)*
+- 🏠 [Summary-Chain Detector](https://researcher.tw/en/tools/summary-chain/) (摘要串燒偵測): Finds paragraphs that are one summary after another so you can turn them into a literature review that compares sources. Paste in a passage of your literature review and it marks, sentence by sentence, which sentences merely paraphrase a single study and which compare or synthesize. It flags "A said, B said, C said" chains and paragraphs with no topic sentence, and suggests a direction for rewriting each paragraph.
 
 ### External tools: Systematic reviews and screening (3 items)
 

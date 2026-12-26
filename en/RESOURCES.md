@@ -2,9 +2,9 @@
 
 # Academic Research Tool Directory
 
-> This is an English translation of the [Traditional Chinese original](../RESOURCES.md). The map was written for graduate students and researchers in Taiwan; most linked articles, free courses, tools and handbooks are in Traditional Chinese.
+> This is an English translation of the [Traditional Chinese original](../RESOURCES.md). The map was written for graduate students and researchers in Taiwan; Researcher Base links go to its English pages where they exist; links marked *(in Chinese)*, such as the free courses and handbooks, lead to Traditional Chinese content.
 
-88 tools organized by the 8 stages of the research workflow: 82 external tools and 6 free tools made by this repo's maintainer, marked 🏠. For inclusion criteria and update principles, see the Researcher Base [content methodology](https://researcher.tw/methodology/) *(in Chinese)*. The online version can be filtered by free, open source and Chinese-language: the [Researcher Base Resource Library](https://researcher.tw/resources/) *(in Chinese)*.
+88 tools organized by the 8 stages of the research workflow: 82 external tools and 6 free tools made by this repo's maintainer, marked 🏠. For inclusion criteria and update principles, see the Researcher Base [content methodology](https://researcher.tw/en/methodology/). The online version can be filtered by free, open source and Chinese-language: the [Researcher Base Resource Library](https://researcher.tw/en/resources/).
 
 > Being listed here does not mean you should use them all. One or two comfortable tools per stage are enough. None of the AI tools is a literature database; always verify bibliographic entries yourself.
 
@@ -50,7 +50,7 @@ From a vague hunch to a defensible list of references. Keyword search is only th
 | [Covidence](https://www.covidence.org/) | A review platform in the Cochrane tradition | You need a systematic review or meta-analysis that follows Cochrane standards | Institutional license |
 | [National Central Library Periodical Literature Index (國家圖書館期刊文獻資訊網)](https://tpl.ncl.edu.tw/NclService/) | Look up the index and abstracts of journal articles published in Taiwan | Your topic concerns a Taiwanese phenomenon, and Google Scholar and the international databases do not turn up enough Chinese-language journal articles | Free |
 
-Limitations and cautions for each tool are in the [Researcher Base Resource Library](https://researcher.tw/resources/#stage-find-literature) *(in Chinese)*.
+Limitations and cautions for each tool are in the [Researcher Base Resource Library](https://researcher.tw/en/resources/#stage-find-literature).
 
 ## Reading and Note-Taking
 
@@ -66,7 +66,7 @@ Having downloaded a paper does not mean you have read it. This section is about 
 | [SciSpace](https://scispace.com/) | An all-in-one AI research workbench | You want to go from finding to reading to organizing material in one place, without moving data between several tools | Free + paid |
 | [ReadIN](https://readin.cc/) | A side-by-side reader for English papers that keeps the original layout | An English paper takes you days to get through, and you want to grasp its structure in Chinese first, then go back to the original for the key passages | Free + paid |
 
-Limitations and cautions for each tool are in the [Researcher Base Resource Library](https://researcher.tw/resources/#stage-read-and-note) *(in Chinese)*.
+Limitations and cautions for each tool are in the [Researcher Base Resource Library](https://researcher.tw/en/resources/#stage-read-and-note).
 
 ## Managing References and Citations
 
@@ -84,7 +84,7 @@ Reference management decides whether you stay up all night formatting references
 | [Crossref](https://www.crossref.org/) | The authoritative registration agency for DOIs | You suspect that AI-generated references are fake and need to verify them one by one | Free |
 | [Paperpile](https://paperpile.com/) | Reference management that lives inside Google Docs | Your thesis is co-written in Google Docs and you don't want to shuttle between Word and reference software | Paid |
 
-Limitations and cautions for each tool are in the [Researcher Base Resource Library](https://researcher.tw/resources/#stage-manage-citations) *(in Chinese)*.
+Limitations and cautions for each tool are in the [Researcher Base Resource Library](https://researcher.tw/en/resources/#stage-manage-citations).
 
 ## Data Analysis and Methods
 
@@ -104,7 +104,7 @@ Analysis tools for quantitative and qualitative work, and the infrastructure tha
 | [Survey Research Data Archive, SRDA (學術調查研究資料庫)](https://srda.sinica.edu.tw/) | Apply for the raw data of social science surveys in Taiwan | You want nationally representative survey data to answer your research question, and a questionnaire of your own could never reach that sample size or sampling quality | Free |
 | [Academia Sinica Human Research Ethics Governance (中央研究院人類研究倫理治理架構)](https://irb.sinica.edu.tw/) | Understand which studies need ethics review | Before interviews or surveys begin, you are not sure whether your study needs ethics review or which documents to prepare | Free |
 
-Limitations and cautions for each tool are in the [Researcher Base Resource Library](https://researcher.tw/resources/#stage-analysis-and-methods) *(in Chinese)*.
+Limitations and cautions for each tool are in the [Researcher Base Resource Library](https://researcher.tw/en/resources/#stage-analysis-and-methods).
 
 ## Figures and Data Sharing
 
@@ -118,7 +118,7 @@ Finishing the analysis does not mean you are done. Journals want readable figure
 | [Zenodo](https://zenodo.org/) | Issues DOIs for data and code | A submission requires a data availability statement and you need a URL that can be cited long term | Free |
 | [GitHub](https://github.com/) | Version control for analysis code | Your analysis script is on its eighth revision and you want to know which version produced the results you submitted | Free + paid |
 
-Limitations and cautions for each tool are in the [Researcher Base Resource Library](https://researcher.tw/resources/#stage-figures-and-data) *(in Chinese)*.
+Limitations and cautions for each tool are in the [Researcher Base Resource Library](https://researcher.tw/en/resources/#stage-figures-and-data).
 
 ## Writing and Editing
 
@@ -136,7 +136,7 @@ Turn analysis results into text that others can read through. Academic English h
 | [LanguageTool](https://languagetool.org/) | Multilingual grammar checking, self-hostable | Your manuscript is sensitive or unpublished and you don't want to upload it to a commercial editing service | Free + paid |
 | [Linggle](https://linggle.com/) | Looks up how English collocations are used | You are unsure whether to write "research on" or "research about" | Free |
 
-Limitations and cautions for each tool are in the [Researcher Base Resource Library](https://researcher.tw/resources/#stage-writing-and-editing) *(in Chinese)*.
+Limitations and cautions for each tool are in the [Researcher Base Resource Library](https://researcher.tw/en/resources/#stage-writing-and-editing).
 
 ## Submission and Defense
 
@@ -151,7 +151,7 @@ Choose the right journal, avoid the traps, and meet the formal requirements in f
 | [Elsevier JournalFinder](https://journalfinder.elsevier.com/) | Matches suitable journals from your abstract | The manuscript is written and you have not yet decided which journal to submit to | Free |
 | [Turnitin](https://www.turnitin.com/) | The standard for similarity checking of degree theses | Before the thesis defense, your department requires an originality report | Institutional license |
 | [ORCID](https://orcid.org/) | A globally unique identifier for researchers | You are submitting to an international journal for the first time and the system asks for an ORCID | Free |
-| 🏠 [AI Use Disclosure + Ethics Self-Check](https://researcher.tw/tools/ai-disclosure/) (AI 使用揭露產生器) (by the maintainer, in Chinese) | Drafts a disclosure statement based on how you actually used AI | The submission system shows a field asking you to describe your AI use and you don't know how to write it | Free |
+| 🏠 [AI Use Disclosure + Ethics Self-Check](https://researcher.tw/en/tools/ai-disclosure/) (AI 使用揭露產生器) (by the maintainer) | Drafts a disclosure statement based on how you actually used AI | The submission system shows a field asking you to describe your AI use and you don't know how to write it | Free |
 | [Stanford Agentic Reviewer](https://paperreview.ai/) | Lets AI review your manuscript once before you submit | Before the manuscript goes out, you want to know where reviewers might raise questions | Free |
 | [Open policy finder](https://openpolicyfinder.jisc.ac.uk/) | Looks up a journal's open access policy | You want to put the accepted manuscript on arXiv or an institutional repository, but are unsure whether it would breach the agreement | Free |
 | [JANE](https://jane.biosemantics.org/) | Finds biomedical journals from an abstract | Your biomedical paper is written and you want to know which journals besides the one you have in mind would be suitable | Free |
@@ -163,7 +163,7 @@ Choose the right journal, avoid the traps, and meet the formal requirements in f
 | 🏠 [Thesis Format Check Teaching Slides](https://deck.researcher.tw/decks/thesis-format-guide/) (論文格式健檢教學簡報) (by the maintainer, in Chinese) | A 200-slide illustrated guide to understanding the rules and checking your own thesis | You are starting to lay out your thesis or getting ready to upload it, and want to understand how to read the rules and what most often gets a thesis sent back | Free |
 | 🏠 [CFP Calendar](https://researcher.tw/cfp/) (徵稿曆) (by the maintainer, in Chinese) | Shows calls for papers from conferences and journals in Taiwan | You have a manuscript and want to compare deadlines, fees and eligibility across possible places to submit | Free |
 
-Limitations and cautions for each tool are in the [Researcher Base Resource Library](https://researcher.tw/resources/#stage-submission-and-defense) *(in Chinese)*.
+Limitations and cautions for each tool are in the [Researcher Base Resource Library](https://researcher.tw/en/resources/#stage-submission-and-defense).
 
 ## General-Purpose AI Assistants
 
@@ -177,4 +177,4 @@ Conversational assistants that are useful across stages. They are good at workin
 | [Claude Code](https://claude.com/product/claude-code) | A terminal AI agent that gets things done | You have repetitive data organization or figure production and want to turn it into a one-click rerunnable workflow | Paid |
 | [Perplexity](https://www.perplexity.ai/) | AI search with a source for every sentence | You need to grasp an unfamiliar concept quickly and need to see where it comes from | Free + paid |
 
-Limitations and cautions for each tool are in the [Researcher Base Resource Library](https://researcher.tw/resources/#stage-ai-assistants) *(in Chinese)*.
+Limitations and cautions for each tool are in the [Researcher Base Resource Library](https://researcher.tw/en/resources/#stage-ai-assistants).

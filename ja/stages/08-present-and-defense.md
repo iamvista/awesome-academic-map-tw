@@ -2,7 +2,7 @@
 
 # ステージ 08｜発表と口頭試問：明確に話し、質問に向き合う
 
-> 本ページは[繁体字中国語の原文](../../stages/08-present-and-defense.md)の日本語訳です。このマップは台湾の大学院生と研究者向けに作られており、リンク先の記事・無料講座・ツール・ハンドブックの多くは繁体字中国語です。
+> 本ページは[繁体字中国語の原文](../../stages/08-present-and-defense.md)の日本語訳です。このマップは台湾の大学院生と研究者向けに作られており、研究者基地へのリンクは日本語版があるページでは日本語版につながり、無料講座やハンドブックなど（中国語・繁体字）と記したリンク先は繁体字中国語です。
 
 > **このステージで解決すること**：毎週の進捗報告、学会発表、学位の口頭試問を準備し、議論が本当に議論する価値のあることに向かうようにします。
 >
@@ -12,61 +12,61 @@
 
 ## ここでつまずいていませんか
 
-研究者基地の[論文つまずきマップ](https://researcher.tw/thesis-map/)（中国語・繁体字）からの抜粋です。どの項目にも、有料の資源を一切使わず、今日からできる最初の一歩があります。
+研究者基地の[論文つまずきマップ](https://researcher.tw/ja/thesis-map/)からの抜粋です。どの項目にも、有料の資源を一切使わず、今日からできる最初の一歩があります。
 
 ### 「進捗報告の議論の時間が、『この縦軸の単位は何ですか』への回答で終わってしまう」
 
 - **本当の問題**：聞き手が必要とする情報が図に欠けています。単位、サンプルサイズ、エラーバーが何を表すかなどです。質問がそこに集まるのは自然なことです。
 - **今日の最初の一歩**：研究に関わっていない人に各図を 10 秒だけ見てもらい、この図の結論を一言で言ってもらいます。言えなかった図が、補うべき図です。
-- [つまずきマップで詳しい説明を見る](https://researcher.tw/thesis-map/#axis-question)（中国語・繁体字）
+- [つまずきマップで詳しい説明を見る](https://researcher.tw/ja/thesis-map/#axis-question)
 
 ### 「スライドは文字だらけなのに、要点を話せない」
 
 - **本当の問題**：タイトルが「研究結果」のようにテーマだけで、結論が書かれていません。
 - **今日の最初の一歩**：各ページのタイトルを、完結した結論の一文に書き換えます。タイトルだけを読んでスライド全体が理解できれば、書き換え完了です。
-- [つまずきマップで詳しい説明を見る](https://researcher.tw/thesis-map/#wordy-slides)（中国語・繁体字）
+- [つまずきマップで詳しい説明を見る](https://researcher.tw/ja/thesis-map/#wordy-slides)
 
 ### 「進捗が遅れているのを、指導教員にどう伝えればいいかわからない」
 
 - **本当の問題**：「まだ作業中です」としか言わず、どの段階で止まっていて、先生に何をしてほしいのかを伝えていません。
 - **今日の最初の一歩**：三つの文を書きます。もともと何をする計画だったか、実際にはどのデータまたはどの手順で止まっているか、先生に何を決めてほしいか、または何を提供してほしいか。
-- [つまずきマップで詳しい説明を見る](https://researcher.tw/thesis-map/#behind-schedule)（中国語・繁体字）
+- [つまずきマップで詳しい説明を見る](https://researcher.tw/ja/thesis-map/#behind-schedule)
 
 ### 「答えは確かに知っているのに、審査委員に聞かれるとしどろもどろになる」
 
 - **本当の問題**：答えを知っていることと、答えを話せることは別のことで、後者は声に出して練習しなければ身につきません。
 - **今日の最初の一歩**：最も聞かれたくない質問を三つ選び、原稿を見ずに声に出して答え、録音します。再生して確認するのは一点だけです。最初の一文が質問にそのまま答えているかどうかです。
-- [つまずきマップで詳しい説明を見る](https://researcher.tw/thesis-map/#know-but-cant-say)（中国語・繁体字）
+- [つまずきマップで詳しい説明を見る](https://researcher.tw/ja/thesis-map/#know-but-cant-say)
 
 ### 「審査委員が何を聞いてくるのかわからない」
 
 - **本当の問題**：自分の視点からだけ論文を読んでいて、審査委員の立場に立っていません。
 - **今日の最初の一歩**：研究課題、方法、主な発見、研究の限界をそれぞれ一文で書き、一文ごとに「なぜこうなのか、なぜ別のやり方ではないのか」と問います。
-- [つまずきマップで詳しい説明を見る](https://researcher.tw/thesis-map/#predict-questions)（中国語・繁体字）
+- [つまずきマップで詳しい説明を見る](https://researcher.tw/ja/thesis-map/#predict-questions)
 
 ### 「さらに突っ込んで質問されて答えられなくなると、頭が真っ白になる」
 
 - **本当の問題**：わからないときにどう言うかを、事前に考えたことがありません。
 - **今日の最初の一歩**：まず二つの動作を練習します。質問の意味がわからないときは、質問の意図を確認します。答えがわからないときは、研究でやっていないことと、データから推論できることを分けて話します。
-- [つまずきマップで詳しい説明を見る](https://researcher.tw/thesis-map/#follow-up-panic)（中国語・繁体字）
+- [つまずきマップで詳しい説明を見る](https://researcher.tw/ja/thesis-map/#follow-up-panic)
 
 ### 「口頭試問のスライドは 20 分で、どう詰め込んでも入りきらない」
 
 - **本当の問題**：最初のページから順に並べていくので、結論にたどり着く頃には時間が残っていません。
 - **今日の最初の一歩**：先に結論に何分残すかを決め、それから前に向かって配分します。方法の細部は予備スライドに移し、聞かれたらめくります。
-- [つまずきマップで詳しい説明を見る](https://researcher.tw/thesis-map/#defense-time)（中国語・繁体字）
+- [つまずきマップで詳しい説明を見る](https://researcher.tw/ja/thesis-map/#defense-time)
 
 ## まず読む（すべて無料）
 
-- 📄 [10 分間の進捗報告](https://researcher.tw/articles/progress-report-clarity/)（中国語・繁体字）
-- 📄 [学会発表は口頭試問の縮小版ではない](https://researcher.tw/articles/conference-talk-mindset/)（中国語・繁体字）
-- 📄 [12 分間の学会発表スライドの作り方](https://researcher.tw/articles/conference-talk-slide-craft/)（中国語・繁体字）
-- 📄 [登壇発表の 15 分間と、その後](https://researcher.tw/articles/conference-talk-delivery/)（中国語・繁体字）
-- 📄 [スライドの文字がどんどん増えていませんか？](https://researcher.tw/articles/slide-text-and-backup-slides/)（中国語・繁体字）
-- 📄 [論文の口頭試問の準備](https://researcher.tw/articles/thesis-defense-prep/)（中国語・繁体字）
-- 📄 [論文のフォーマットはどう確認する？ブラウザ内で大学の規定と照合する、無料の「学位論文フォーマットチェッカー」](https://researcher.tw/articles/thesis-format-check-guide/)（中国語・繁体字）
-- 📄 [論文フォーマットの規定はどう読み、どう直す？大学の規定の理解から自己チェックまで、200ページの無料スライド](https://researcher.tw/articles/thesis-format-guide/)（中国語・繁体字）
-- 📄 [研究者の学術ポスターの強い味方](https://researcher.tw/articles/paper-academic-poster-skill/)（中国語・繁体字）
+- 📄 [10 分間の進捗報告](https://researcher.tw/ja/articles/progress-report-clarity/)
+- 📄 [学会発表は口頭試問の縮小版ではない](https://researcher.tw/ja/articles/conference-talk-mindset/)
+- 📄 [12 分間の学会発表スライドの作り方](https://researcher.tw/ja/articles/conference-talk-slide-craft/)
+- 📄 [登壇発表の 15 分間と、その後](https://researcher.tw/ja/articles/conference-talk-delivery/)
+- 📄 [スライドの文字がどんどん増えていませんか？](https://researcher.tw/ja/articles/slide-text-and-backup-slides/)
+- 📄 [論文の口頭試問の準備](https://researcher.tw/ja/articles/thesis-defense-prep/)
+- 📄 [論文のフォーマットはどう確認する？ブラウザ内で大学の規定と照合する、無料の「学位論文フォーマットチェッカー」](https://researcher.tw/ja/articles/thesis-format-check-guide/)
+- 📄 [論文フォーマットの規定はどう読み、どう直す？大学の規定の理解から自己チェックまで、200ページの無料スライド](https://researcher.tw/ja/articles/thesis-format-guide/)
+- 📄 [研究者の学術ポスターの強い味方](https://researcher.tw/ja/articles/paper-academic-poster-skill/)
 - 🖥️ 授業スライド：[論文フォーマットの健康診断：規定の理解から自己チェックまで](https://deck.researcher.tw/decks/thesis-format-guide/)（中国語・繁体字）
 
 ## 役立つツール
