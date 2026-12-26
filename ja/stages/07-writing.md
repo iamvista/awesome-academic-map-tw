@@ -15,6 +15,7 @@
 - 📄 [Claude で論文を書く：8 つの工程のうち AI に任せてよいもの](https://researcher.tw/articles/claude-thesis-writing/)（中国語・繁体字）
 - 📄 [AI はなぜ存在しない文献を作り出すのか？ 120 回の実測](https://researcher.tw/articles/ai-research-prompt-tested/)（中国語・繁体字）
 - 📄 [学術文章の「AI くささ」](https://researcher.tw/articles/ai-flavor-academic-writing/)（中国語・繁体字）
+- 📄 [よい論文は書き始める前に始まっている：Nature の編集者が大学院生に贈る論文執筆の授業](https://researcher.tw/articles/first-class-paper-nature-editor/)（中国語・繁体字）
 - 📄 [論文の要旨には結局何を書くのか](https://researcher.tw/articles/abstract-writing-guide/)（中国語・繁体字）
 - 📄 [論文が「起動」の瞬間で止まってしまう](https://researcher.tw/articles/thesis-daily-five-habits/)（中国語・繁体字）
 - 📄 [論文執筆の先延ばし症のためのセルフケアガイド](https://researcher.tw/articles/thesis-procrastination-treatment/)（中国語・繁体字）

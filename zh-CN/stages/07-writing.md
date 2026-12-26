@@ -15,6 +15,7 @@
 - 📄 [用 Claude 写论文：八个环节哪些能交给 AI](https://researcher.tw/articles/claude-thesis-writing/)
 - 📄 [AI 为什么会捏造文献？120 次实测](https://researcher.tw/articles/ai-research-prompt-tested/)
 - 📄 [学术写作的 AI 味](https://researcher.tw/articles/ai-flavor-academic-writing/)
+- 📄 [好论文在动笔之前就开始了：Nature 编辑给研究生的一堂写作课](https://researcher.tw/articles/first-class-paper-nature-editor/)
 - 📄 [论文摘要到底要写什么？](https://researcher.tw/articles/abstract-writing-guide/)
 - 📄 [论文卡在开机那一刻](https://researcher.tw/articles/thesis-daily-five-habits/)
 - 📄 [论文写作拖延症疗愈手册](https://researcher.tw/articles/thesis-procrastination-treatment/)
