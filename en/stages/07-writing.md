@@ -15,6 +15,7 @@
 - 📄 [Writing a Thesis with Claude: Which of the Eight Parts Can Be Handed to AI](https://researcher.tw/articles/claude-thesis-writing/) *(in Chinese)*
 - 📄 [Why Does AI Fabricate References? 120 Test Runs](https://researcher.tw/articles/ai-research-prompt-tested/) *(in Chinese)*
 - 📄 [The "AI Flavor" in Academic Writing](https://researcher.tw/articles/ai-flavor-academic-writing/) *(in Chinese)*
+- 📄 [Good Papers Begin Before You Write: A Writing Lesson for Graduate Students from a Nature Editor](https://researcher.tw/articles/first-class-paper-nature-editor/) *(in Chinese)*
 - 📄 [What Should a Thesis Abstract Actually Say?](https://researcher.tw/articles/abstract-writing-guide/) *(in Chinese)*
 - 📄 [When Your Thesis Stalls Before You Even Begin](https://researcher.tw/articles/thesis-daily-five-habits/) *(in Chinese)*
 - 📄 [A Recovery Guide for Thesis Procrastination](https://researcher.tw/articles/thesis-procrastination-treatment/) *(in Chinese)*
