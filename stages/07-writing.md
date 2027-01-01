@@ -14,6 +14,7 @@
 - 📄 [AI 為什麼會捏造文獻？120 次實測](https://researcher.tw/articles/ai-research-prompt-tested/)
 - 📄 [學術寫作的 AI 味](https://researcher.tw/articles/ai-flavor-academic-writing/)
 - 📄 [好論文在動筆之前就開始了：Nature 編輯給研究生的一堂寫作課](https://researcher.tw/articles/first-class-paper-nature-editor/)
+- 📄 [《論文遠征隊》完整攻略：打倒 13 隻論文魔王，學會面對卡關](https://researcher.tw/articles/thesis-quest-guide/)
 - 📄 [論文摘要到底要寫什麼？](https://researcher.tw/articles/abstract-writing-guide/)
 - 📄 [論文卡在開機那一刻](https://researcher.tw/articles/thesis-daily-five-habits/)
 - 📄 [論文寫作拖延症療癒手冊](https://researcher.tw/articles/thesis-procrastination-treatment/)

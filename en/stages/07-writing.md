@@ -16,6 +16,7 @@
 - 📄 [Why Does AI Fabricate References? 120 Test Runs](https://researcher.tw/en/articles/ai-research-prompt-tested/)
 - 📄 [The "AI Flavor" in Academic Writing](https://researcher.tw/en/articles/ai-flavor-academic-writing/)
 - 📄 [Good Papers Begin Before You Write: A Writing Lesson for Graduate Students from a Nature Editor](https://researcher.tw/en/articles/first-class-paper-nature-editor/)
+- 📄 [Thesis Quest: A Complete Guide to Beating the 13 Thesis Bosses and Facing the Places You Get Stuck](https://researcher.tw/en/articles/thesis-quest-guide/)
 - 📄 [What Should a Thesis Abstract Actually Say?](https://researcher.tw/en/articles/abstract-writing-guide/)
 - 📄 [When Your Thesis Stalls Before You Even Begin](https://researcher.tw/en/articles/thesis-daily-five-habits/)
 - 📄 [A Recovery Guide for Thesis Procrastination](https://researcher.tw/en/articles/thesis-procrastination-treatment/)
