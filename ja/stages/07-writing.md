@@ -16,6 +16,7 @@
 - 📄 [AI はなぜ存在しない文献を作り出すのか？ 120 回の実測](https://researcher.tw/ja/articles/ai-research-prompt-tested/)
 - 📄 [学術文章の「AI くささ」](https://researcher.tw/ja/articles/ai-flavor-academic-writing/)
 - 📄 [よい論文は書き始める前に始まっている：Nature の編集者が大学院生に贈る論文執筆の授業](https://researcher.tw/ja/articles/first-class-paper-nature-editor/)
+- 📄 [『論文遠征隊』完全攻略：大学院生が13体の論文ボスを倒し、行き詰まりと向き合う方法](https://researcher.tw/ja/articles/thesis-quest-guide/)
 - 📄 [論文の要旨には結局何を書くのか](https://researcher.tw/ja/articles/abstract-writing-guide/)
 - 📄 [論文が「起動」の瞬間で止まってしまう](https://researcher.tw/ja/articles/thesis-daily-five-habits/)
 - 📄 [論文執筆の先延ばし症のためのセルフケアガイド](https://researcher.tw/ja/articles/thesis-procrastination-treatment/)
